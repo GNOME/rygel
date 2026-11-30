@@ -4,92 +4,86 @@
 # Joan Duran <jodufi@gmail.com>, 2010-2013.
 # Gil Forcada <gilforcada@guifi.net>, 2014.
 # Jordi Serratosa <jordis@softcatala.cat>, 2017.
-#
+# Xavi Ivars <xavi.ivars@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: rygel master\n"
-"Report-Msgid-Bugs-To: https://bugzilla.gnome.org/enter_bug.cgi?"
-"product=rygel&keywords=I18N+L10N&component=general\n"
-"POT-Creation-Date: 2017-09-18 22:06+0000\n"
-"PO-Revision-Date: 2017-03-10 18:04+0100\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/rygel/issues/\n"
+"POT-Creation-Date: 2026-09-18 00:17+0000\n"
+"PO-Revision-Date: 2026-11-30 16:29+0000\n"
 "Last-Translator: Xavi Ivars <xavi.ivars@gmail.com>\n"
 "Language-Team: Catalan <tradgnome@softcatala.org>\n"
-"Language: ca-valencia\n"
+"Language: ca@valencia\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Poedit 1.8.7.1\n"
+"X-Generator: Minairó 1.16.0\n"
 
-#: data/rygel.desktop.in.in:3
+#: data/rygel.desktop.in:2
 msgid "Rygel"
 msgstr "Rygel"
 
-#: data/rygel.desktop.in.in:4 data/rygel.desktop.in.in:5
+#: data/rygel.desktop.in:3
 msgid "UPnP/DLNA Services"
 msgstr "Serveis UPnP/DLNA"
 
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
-#: data/rygel.desktop.in.in:7
+#: data/rygel.desktop.in:5
 msgid "mediaserver;mediarenderer;share;audio;video;pictures;"
 msgstr ""
 "servidor multimèdia;renderització multimèdia;compartir;àudio;vídeo;imatges;"
 
-#: data/rygel-preferences.desktop.in.in:3 data/rygel-preferences.ui:24
+#: data/rygel-preferences.desktop.in:2 data/rygel-preferences.ui:19
 msgid "Rygel Preferences"
 msgstr "Preferències del Rygel"
 
-#: data/rygel-preferences.desktop.in.in:4
+#: data/rygel-preferences.desktop.in:3
 msgid "UPnP/DLNA Preferences"
 msgstr "Preferències UPnP/DLNA"
 
-#. Translators: Do NOT translate or transliterate this text (this is an icon file name)!
-#: data/rygel-preferences.desktop.in.in:7
-msgid "rygel"
-msgstr "rygel"
-
-#: data/rygel-preferences.ui:94
+#: data/rygel-preferences.ui:85
 msgid "Add a directory to the list of shared directories"
 msgstr "Afegiu un directori a la llista de directoris compartits"
 
-#: data/rygel-preferences.ui:95
+#: data/rygel-preferences.ui:86
 msgid "Add shared directory"
 msgstr "Afig un directori compartit"
 
-#: data/rygel-preferences.ui:107
+#: data/rygel-preferences.ui:92
 msgid "Remove a directory from the list of shared directories"
 msgstr "Suprimeix un directori de la llista de directoris compartits"
 
-#: data/rygel-preferences.ui:108
+#: data/rygel-preferences.ui:93
 msgid "Remove shared directory"
 msgstr "Suprimeix un directori compartit"
 
-#: data/rygel-preferences.ui:153
+#: data/rygel-preferences.ui:121
 msgid "_Share media through DLNA"
-msgstr "Comparteix el suport mitjançant DLNA"
+msgstr "_Comparteix el suport mitjançant DLNA"
 
-#: data/rygel-preferences.ui:230 data/rygel-preferences.ui:231
+#: data/rygel-preferences.ui:195 data/rygel-preferences.ui:196
 msgid "Add a network interface Rygel should serve files on"
 msgstr "Afig una interfície de xarxa on el Rygel servirà fitxers"
 
-#: data/rygel-preferences.ui:232
+#: data/rygel-preferences.ui:197
 msgid "Add network interface"
 msgstr "Afig una interfície de xarxa"
 
-#: data/rygel-preferences.ui:245 data/rygel-preferences.ui:246
+#: data/rygel-preferences.ui:204 data/rygel-preferences.ui:205
 msgid "Remove a network interface Rygel should no longer serve files on"
 msgstr ""
 "Suprimeix una interfície de xarxa on el Rygel deixarà de servir fitxers"
 
-#: data/rygel-preferences.ui:247
+#: data/rygel-preferences.ui:206
 msgid "Remove network interface"
 msgstr "Suprimeix una interfície de xarxa"
 
-#: data/rygel-preferences.ui:276
+#: data/rygel-preferences.ui:222
 msgid "Networks:"
 msgstr "Xarxes:"
 
-#: data/rygel-preferences.ui:335
+#: data/rygel-preferences.ui:241
 msgid "Select folders"
 msgstr "Seleccioneu les carpetes"
 
@@ -116,187 +110,113 @@ msgstr "Seleccioneu les carpetes"
 msgid "Not implemented"
 msgstr "No implementat"
 
-#: src/librygel-core/rygel-basic-management-test.vala:197
-#, c-format
-msgid "Failed to read standard output from %s: %s"
-msgstr "No s'ha pogut llegir l'eixida estàndard de %s: %s"
+#: src/librygel-core/rygel-cmdline-config.vala:47
+msgid "Display version number"
+msgstr "Mostra el número de versió"
 
-#: src/librygel-core/rygel-basic-management-test.vala:225
-#, c-format
-msgid "Failed to read error output from %s: %s"
-msgstr "No s'ha pogut llegir l'eixida d'error de %s: %s"
+#: src/librygel-core/rygel-cmdline-config.vala:49
+msgid "Network Interfaces"
+msgstr "Interfícies de xarxa"
 
-#. / No test with the specified TestID was found
-#: src/librygel-core/rygel-basic-management.vala:159
-msgid "No Such Test"
-msgstr "No existeix la comprovació"
+#: src/librygel-core/rygel-cmdline-config.vala:51
+msgid "Port"
+msgstr "Port"
 
-#. / TestID is valid but refers to the wrong test type
-#: src/librygel-core/rygel-basic-management.vala:167
-msgid "Wrong Test Type"
-msgstr "Tipus de comprovació errònia"
+#: src/librygel-core/rygel-cmdline-config.vala:53
+msgid "Disable transcoding"
+msgstr "Inhabilita la transcodificació"
 
-#. / TestID is valid but the test Results are not available
-#: src/librygel-core/rygel-basic-management.vala:175
-#, c-format
-msgid "Invalid Test State “%s”"
-msgstr "L'estat de comprovació no és vàlid «%s»"
+#: src/librygel-core/rygel-cmdline-config.vala:55
+msgid "Disallow upload"
+msgstr "Inhabilita la pujada"
 
-#. / TestID is valid but the test can't be canceled
-#: src/librygel-core/rygel-basic-management.vala:181
-#, c-format
-msgid "State “%s” Precludes Cancel"
-msgstr "L'estat «%s» exclou la cancel·lació"
+#: src/librygel-core/rygel-cmdline-config.vala:57
+msgid "Disallow deletion"
+msgstr "Inhabilita l'esborrat"
 
-#: src/librygel-core/rygel-basic-management.vala:214
-#: src/librygel-core/rygel-basic-management.vala:229
-#: src/librygel-core/rygel-basic-management.vala:256
-#: src/librygel-core/rygel-basic-management.vala:272
-#: src/librygel-core/rygel-basic-management.vala:324
-#: src/librygel-core/rygel-basic-management.vala:349
-#: src/librygel-core/rygel-basic-management.vala:365
-#: src/librygel-core/rygel-basic-management.vala:404
-#: src/librygel-core/rygel-basic-management.vala:431
-#: src/librygel-core/rygel-basic-management.vala:448
-#: src/librygel-core/rygel-basic-management.vala:487
-#: src/librygel-core/rygel-basic-management.vala:502
-#: src/librygel-core/rygel-basic-management.vala:517
-#: src/librygel-core/rygel-basic-management.vala:541
+#: src/librygel-core/rygel-cmdline-config.vala:59
+msgid "Comma-separated list of domain:level pairs. See rygel(1) for details"
+msgstr ""
+"Llistat separat per comes de parelles domini:nivell. Vegeu rygel(1) per a "
+"més informació"
+
+#: src/librygel-core/rygel-cmdline-config.vala:61
+msgid "Plugin Path"
+msgstr "Camí als connectors"
+
+#: src/librygel-core/rygel-cmdline-config.vala:63
+msgid "Engine Path"
+msgstr "Camí al motor"
+
+#: src/librygel-core/rygel-cmdline-config.vala:66
+msgid "Disable plugin"
+msgstr "Inhabilita el connector"
+
+#: src/librygel-core/rygel-cmdline-config.vala:68
+msgid "Set plugin titles"
+msgstr "Defineix els títols dels connectors"
+
+#: src/librygel-core/rygel-cmdline-config.vala:70
+msgid "Set plugin options"
+msgstr "Defineix les opcions dels connectors"
+
+#: src/librygel-core/rygel-cmdline-config.vala:72
+msgid "Use configuration file instead of user configuration"
+msgstr "Empra el fitxer de configuració en lloc de la configuració d'usuari"
+
+#: src/librygel-core/rygel-cmdline-config.vala:74
+msgid "Shut down remote Rygel reference"
+msgstr "Para la referència remota del Rygel"
+
+#: src/librygel-core/rygel-cmdline-config.vala:98
+#: src/librygel-core/rygel-cmdline-config.vala:107
+#: src/librygel-core/rygel-cmdline-config.vala:116
+#: src/librygel-core/rygel-cmdline-config.vala:125
+#: src/librygel-core/rygel-cmdline-config.vala:134
+#: src/librygel-core/rygel-cmdline-config.vala:143
+#: src/librygel-core/rygel-cmdline-config.vala:179
+#: src/librygel-core/rygel-cmdline-config.vala:192
+#: src/librygel-core/rygel-cmdline-config.vala:207
+#: src/librygel-core/rygel-cmdline-config.vala:213
+#: src/librygel-core/rygel-cmdline-config.vala:220
+#: src/librygel-core/rygel-cmdline-config.vala:224
+#: src/librygel-core/rygel-cmdline-config.vala:228
+#: src/librygel-core/rygel-cmdline-config.vala:248
+#: src/librygel-core/rygel-cmdline-config.vala:270
+#: src/librygel-core/rygel-cmdline-config.vala:274
+#: src/librygel-core/rygel-cmdline-config.vala:287
+#: src/librygel-core/rygel-environment-config.vala:100
+#: src/librygel-core/rygel-environment-config.vala:104
+#: src/librygel-core/rygel-environment-config.vala:108
+#: src/librygel-core/rygel-meta-config.vala:105
+#: src/librygel-core/rygel-meta-config.vala:125
+#: src/librygel-core/rygel-meta-config.vala:144
+#: src/librygel-core/rygel-meta-config.vala:163
+#: src/librygel-core/rygel-meta-config.vala:182
+#: src/librygel-core/rygel-meta-config.vala:201
+#: src/librygel-core/rygel-meta-config.vala:220
+#: src/librygel-core/rygel-meta-config.vala:239
+#: src/librygel-core/rygel-meta-config.vala:258
+#: src/librygel-core/rygel-meta-config.vala:277
+msgid "No value available"
+msgstr "No hi ha cap valor disponible"
+
 #: src/librygel-core/rygel-connection-manager.vala:95
 #: src/librygel-core/rygel-connection-manager.vala:109
 #: src/librygel-core/rygel-connection-manager.vala:126
-#: src/librygel-core/rygel-energy-management.vala:223
 #: src/librygel-renderer/rygel-av-transport.vala:198
 #: src/librygel-renderer/rygel-rendering-control.vala:131
-#: src/librygel-ruih/rygel-ruih-service.vala:63
 #: src/librygel-server/rygel-content-directory.vala:261
 #: src/librygel-server/rygel-content-directory.vala:289
 #: src/librygel-server/rygel-content-directory.vala:308
 #: src/librygel-server/rygel-content-directory.vala:343
 #: src/librygel-server/rygel-content-directory.vala:372
 #: src/librygel-server/rygel-content-directory.vala:397
-#: src/librygel-server/rygel-content-directory.vala:616
-#: src/librygel-server/rygel-content-directory.vala:765
+#: src/librygel-server/rygel-content-directory.vala:618
+#: src/librygel-server/rygel-content-directory.vala:767
 #: src/librygel-server/rygel-media-receiver-registrar.vala:61
 msgid "Invalid argument"
 msgstr "L'argument no és vàlid"
-
-#: src/librygel-core/rygel-basic-management.vala:255
-msgid "Cannot run “Ping” action: Host is empty"
-msgstr "No es pot executar l'acció «Ping»: l'amfitrió és buit."
-
-#: src/librygel-core/rygel-basic-management.vala:348
-msgid "Cannot run “NSLookup” action: HostName is empty"
-msgstr "No es pot executar l'acció «NSLookup»: el nom de l'amfitrió és buit."
-
-#: src/librygel-core/rygel-basic-management.vala:430
-msgid "Cannot run “Traceroute” action: Host is empty"
-msgstr "No es pot executar l'acció «Traceroute»: l'amfitrió és buit."
-
-#: src/librygel-core/rygel-cmdline-config.vala:73
-msgid "Display version number"
-msgstr "Mostra el número de versió"
-
-#: src/librygel-core/rygel-cmdline-config.vala:75
-msgid "Network Interfaces"
-msgstr "Interfícies de xarxa"
-
-#: src/librygel-core/rygel-cmdline-config.vala:77
-msgid "Port"
-msgstr "Port"
-
-#: src/librygel-core/rygel-cmdline-config.vala:79
-msgid "Disable transcoding"
-msgstr "Inhabilita la transcodificació"
-
-#: src/librygel-core/rygel-cmdline-config.vala:81
-msgid "Disallow upload"
-msgstr "Inhabilita la pujada"
-
-#: src/librygel-core/rygel-cmdline-config.vala:83
-msgid "Disallow deletion"
-msgstr "Inhabilita l'esborrat"
-
-#: src/librygel-core/rygel-cmdline-config.vala:85
-msgid "Comma-separated list of domain:level pairs. See rygel(1) for details"
-msgstr ""
-"Llistat separat per comes de parelles domini:nivell. Vegeu rygel(1) per a "
-"més informació"
-
-#: src/librygel-core/rygel-cmdline-config.vala:87
-msgid "Plugin Path"
-msgstr "Camí als connectors"
-
-#: src/librygel-core/rygel-cmdline-config.vala:89
-msgid "Engine Path"
-msgstr "Camí al motor"
-
-#: src/librygel-core/rygel-cmdline-config.vala:92
-msgid "Disable plugin"
-msgstr "Inhabilita el connector"
-
-#: src/librygel-core/rygel-cmdline-config.vala:94
-msgid "Set plugin titles"
-msgstr "Defineix els títols dels connectors"
-
-#: src/librygel-core/rygel-cmdline-config.vala:96
-msgid "Set plugin options"
-msgstr "Defineix les opcions dels connectors"
-
-#: src/librygel-core/rygel-cmdline-config.vala:98
-msgid "Use configuration file instead of user configuration"
-msgstr "Empra el fitxer de configuració en lloc de la configuració d'usuari"
-
-#: src/librygel-core/rygel-cmdline-config.vala:100
-msgid "Shut down remote Rygel reference"
-msgstr "Atura la referència remota del Rygel"
-
-#: src/librygel-core/rygel-cmdline-config.vala:102
-msgid "Replace currently running instance of Rygel"
-msgstr "Reemplaça la instància actualment en execució del Rygel"
-
-#: src/librygel-core/rygel-cmdline-config.vala:139
-msgid "Shutting down remote Rygel instance\n"
-msgstr "S'està tancant la instància remota del Rygel\n"
-
-#: src/librygel-core/rygel-cmdline-config.vala:147
-#, c-format
-msgid "Failed to shut down other Rygel instance: %s"
-msgstr "No s'ha pogut aturar l'altra instància del Rygel: %s"
-
-#: src/librygel-core/rygel-cmdline-config.vala:161
-#: src/librygel-core/rygel-cmdline-config.vala:170
-#: src/librygel-core/rygel-cmdline-config.vala:178
-#: src/librygel-core/rygel-cmdline-config.vala:186
-#: src/librygel-core/rygel-cmdline-config.vala:194
-#: src/librygel-core/rygel-cmdline-config.vala:202
-#: src/librygel-core/rygel-cmdline-config.vala:210
-#: src/librygel-core/rygel-cmdline-config.vala:249
-#: src/librygel-core/rygel-cmdline-config.vala:268
-#: src/librygel-core/rygel-cmdline-config.vala:274
-#: src/librygel-core/rygel-cmdline-config.vala:281
-#: src/librygel-core/rygel-cmdline-config.vala:285
-#: src/librygel-core/rygel-cmdline-config.vala:289
-#: src/librygel-core/rygel-cmdline-config.vala:312
-#: src/librygel-core/rygel-cmdline-config.vala:338
-#: src/librygel-core/rygel-cmdline-config.vala:367
-#: src/librygel-core/rygel-cmdline-config.vala:393
-#: src/librygel-core/rygel-cmdline-config.vala:418
-#: src/librygel-core/rygel-environment-config.vala:100
-#: src/librygel-core/rygel-environment-config.vala:104
-#: src/librygel-core/rygel-environment-config.vala:108
-#: src/librygel-core/rygel-meta-config.vala:89
-#: src/librygel-core/rygel-meta-config.vala:109
-#: src/librygel-core/rygel-meta-config.vala:128
-#: src/librygel-core/rygel-meta-config.vala:147
-#: src/librygel-core/rygel-meta-config.vala:166
-#: src/librygel-core/rygel-meta-config.vala:185
-#: src/librygel-core/rygel-meta-config.vala:204
-#: src/librygel-core/rygel-meta-config.vala:223
-#: src/librygel-core/rygel-meta-config.vala:242
-#: src/librygel-core/rygel-meta-config.vala:261
-msgid "No value available"
-msgstr "No hi ha cap valor disponible"
 
 #: src/librygel-core/rygel-connection-manager.vala:132
 msgid "Invalid connection reference"
@@ -307,51 +227,37 @@ msgstr "La referència de connexió no és vàlida"
 msgid "Failed to write modified description to %s"
 msgstr "No s'ha pogut escriure la descripció modificada a %s"
 
-#: src/librygel-core/rygel-energy-management-helper.c:55
-#, c-format
-msgid "Failed to get a socket: %s"
-msgstr "Ha fallat l'obtenció del sòcol: %s"
-
-#: src/librygel-core/rygel-energy-management-helper.c:62
-#, c-format
-msgid "Failed to get MAC address for %s: %s"
-msgstr "Ha fallat l'obtenció de l'adreça MAC per a %s: %s"
-
-#: src/librygel-core/rygel-energy-management-helper.c:104
-msgid "MAC and network type querying not implemented"
-msgstr "No s'ha implementat el tipus de consulta MAC i de xarxa"
-
 #: src/librygel-core/rygel-log-handler.vala:68
 #, c-format
 msgid "Failed to get log level from configuration: %s"
 msgstr "No s'ha pogut obtindre el nivell de registre de la configuració: %s"
 
 #. translators: "enabled" is part of the config key and must not be translated
-#: src/librygel-core/rygel-meta-config.vala:336
+#: src/librygel-core/rygel-meta-config.vala:352
 #, c-format
 msgid "No value set for “%s/enabled”"
 msgstr "No s'ha establit cap valor per a «%s/enabled»"
 
 #. translators: "title" is part of the config key and must not be translated
-#: src/librygel-core/rygel-meta-config.vala:355
+#: src/librygel-core/rygel-meta-config.vala:371
 #, c-format
 msgid "No value set for “%s/title”"
 msgstr "No s'ha establit cap valor per a «%s/title»"
 
-#: src/librygel-core/rygel-meta-config.vala:375
-#: src/librygel-core/rygel-meta-config.vala:397
-#: src/librygel-core/rygel-meta-config.vala:423
-#: src/librygel-core/rygel-meta-config.vala:445
-#: src/librygel-core/rygel-meta-config.vala:469
+#: src/librygel-core/rygel-meta-config.vala:391
+#: src/librygel-core/rygel-meta-config.vala:413
+#: src/librygel-core/rygel-meta-config.vala:439
+#: src/librygel-core/rygel-meta-config.vala:461
+#: src/librygel-core/rygel-meta-config.vala:485
 #, c-format
 msgid "No value available for “%s/%s”"
 msgstr "No hi ha cap valor disponible per a «%s/%s»"
 
-#: src/librygel-core/rygel-plugin-information.vala:59
+#: src/librygel-core/rygel-plugin-information.vala:67
 msgid "[Plugin] group not found"
 msgstr "[Connector] No s'ha trobat el grup"
 
-#: src/librygel-core/rygel-plugin-information.vala:77
+#: src/librygel-core/rygel-plugin-information.vala:79
 #, c-format
 msgid "Plugin module %s does not exist"
 msgstr "No existeix el mòdul %s del connector"
@@ -359,39 +265,46 @@ msgstr "No existeix el mòdul %s del connector"
 #: src/librygel-core/rygel-plugin-loader.vala:89
 #, c-format
 msgid "New plugin “%s” available"
-msgstr "Hi ha un connector «%s» nou disponible."
+msgstr "Hi ha un connector «%s» nou disponible"
 
 #: src/librygel-core/rygel-plugin-loader.vala:104
 #, c-format
 msgid "A module named %s is already loaded"
 msgstr "Ja està carregat el mòdul %s"
 
-#: src/librygel-core/rygel-plugin-loader.vala:113
+#: src/librygel-core/rygel-plugin-loader.vala:118
 #, c-format
 msgid "Failed to load module from path “%s”: %s"
 msgstr "No s'ha pogut carregar el mòdul del camí «%s»: %s"
 
-#: src/librygel-core/rygel-plugin-loader.vala:123
+#: src/librygel-core/rygel-plugin-loader.vala:128
 #, c-format
 msgid "Failed to find entry point function “%s” in “%s”: %s"
-msgstr "No s'ha pogut buscar el punt d'entrada de la funció «%s» a «%s»: %s"
+msgstr "No s'ha pogut cercar el punt d'entrada de la funció «%s» a «%s»: %s"
+
+#: src/librygel-core/rygel-plugin-loader.vala:156
+#, c-format
+msgid "Module '%s' conflicts with already loaded module '%s'. Skipping"
+msgstr ""
+"El mòdul «%s» entra en conflicte amb el mòdul ja carregat «%s». S'està "
+"ometent"
 
 #: src/librygel-core/rygel-recursive-module-loader.vala:70
 #, c-format
 msgid "Failed to open plugins folder: “%s”"
 msgstr "No s'ha pogut obrir la carpeta de connectors: «%s»"
 
-#: src/librygel-core/rygel-recursive-module-loader.vala:149
+#: src/librygel-core/rygel-recursive-module-loader.vala:160
 #, c-format
 msgid "Error listing contents of folder “%s”: %s"
 msgstr "S'ha produït un error en llistar el contingut de la carpeta «%s»: %s"
 
-#: src/librygel-core/rygel-recursive-module-loader.vala:193
+#: src/librygel-core/rygel-recursive-module-loader.vala:204
 #, c-format
 msgid "Could not load plugin: %s"
 msgstr "No s'ha pogut carregar el connector: %s"
 
-#: src/librygel-core/rygel-recursive-module-loader.vala:221
+#: src/librygel-core/rygel-recursive-module-loader.vala:231
 #, c-format
 msgid "Failed to query content type for “%s”"
 msgstr "No s'ha pogut consultar el tipus de contingut per a «%s»"
@@ -427,13 +340,13 @@ msgstr "S'ha produït un error en obrir la base de dades SQLite %s : %s"
 msgid "Failed to roll back transaction: %s"
 msgstr "No s'ha pogut desfer la transacció: %s"
 
-#: src/librygel-renderer-gst/rygel-playbin-player.vala:368
+#: src/librygel-renderer-gst/rygel-playbin-player.vala:370
 msgid ""
-"Your GStreamer installation seems to be missing the “playbin” element. The "
+"Your GStreamer installation seems to be missing the “playbin3” element. The "
 "Rygel GStreamer renderer implementation cannot work without it"
 msgstr ""
-"A la vostra instal·lació de la GStreamer pareix que li falta l'element "
-"«playbin». La implementació del renderitzador de la GStreamer del Rygel no "
+"A la vostra instal·lació de la GStreamer sembla que li falta l'element «"
+"playbin3». La implementació del renderitzador de la GStreamer del Rygel no "
 "pot funcionar sense ell"
 
 #: src/librygel-renderer/rygel-av-transport.vala:204
@@ -454,7 +367,7 @@ msgstr "La transició no està disponible"
 #: src/librygel-renderer/rygel-av-transport.vala:554
 #: src/librygel-renderer/rygel-av-transport.vala:584
 msgid "Seek mode not supported"
-msgstr "No admet el mode de busca"
+msgstr "No admet el mode de cerca"
 
 #: src/librygel-renderer/rygel-av-transport.vala:535
 #: src/librygel-renderer/rygel-av-transport.vala:560
@@ -462,33 +375,45 @@ msgstr "No admet el mode de busca"
 #: src/librygel-renderer/rygel-av-transport.vala:598
 #: src/librygel-renderer/rygel-av-transport.vala:610
 msgid "Illegal seek target"
-msgstr "L'objectiu de busca no és vàlid"
+msgstr "L'objectiu de cerca no és vàlid"
 
 #: src/librygel-renderer/rygel-av-transport.vala:659
 msgid "Play mode not supported"
 msgstr "No s'admet el mode de reproducció"
 
 #. FIXME: Return a more sensible error here.
-#: src/librygel-renderer/rygel-av-transport.vala:774
-#: src/librygel-renderer/rygel-av-transport.vala:789
-#: src/librygel-renderer/rygel-av-transport.vala:798
-#: src/librygel-renderer/rygel-av-transport.vala:877
+#: src/librygel-renderer/rygel-av-transport.vala:773
+#: src/librygel-renderer/rygel-av-transport.vala:779
+#: src/librygel-renderer/rygel-av-transport.vala:794
+#: src/librygel-renderer/rygel-av-transport.vala:803
+#: src/librygel-renderer/rygel-av-transport.vala:848
+#: src/librygel-renderer/rygel-av-transport.vala:875
+#: src/librygel-renderer/rygel-av-transport.vala:910
 msgid "Resource not found"
 msgstr "No s'ha trobat el recurs"
 
-#: src/librygel-renderer/rygel-av-transport.vala:787
+#: src/librygel-renderer/rygel-av-transport.vala:792
 #, c-format
 msgid "Problem parsing playlist: %s"
 msgstr "S'ha produït un error en analitzar la llista de reproducció: %s"
 
 #. TRANSLATORS: first %s is a URI, the second an explanaition of
 #. the error
-#: src/librygel-renderer/rygel-av-transport.vala:873
+#: src/librygel-renderer/rygel-av-transport.vala:845
+#, c-format
+msgid "Failed to access resource at %s: Address family mismatch."
+msgstr ""
+"No s'ha pogut accedir al recurs a %s: la família d'adreces no coincideix."
+
+#. TRANSLATORS: first %s is a URI, the second an explanaition of
+#. the error
+#: src/librygel-renderer/rygel-av-transport.vala:871
+#: src/librygel-renderer/rygel-av-transport.vala:906
 #, c-format
 msgid "Failed to access resource at %s: %s"
 msgstr "No s'ha pogut accedir al recurs a %s: %s"
 
-#: src/librygel-renderer/rygel-av-transport.vala:889
+#: src/librygel-renderer/rygel-av-transport.vala:887
 msgid "Illegal MIME-type"
 msgstr "El tipus MIME no és vàlid"
 
@@ -506,57 +431,6 @@ msgstr "El canal no és vàlid"
 msgid "Action Failed"
 msgstr "No s'ha pogut realitzar l'acció"
 
-#: src/librygel-ruih/rygel-ruih-icon-elem.vala:66
-#, c-format
-msgid "Unable to parse Icon data — unexpected node: %s"
-msgstr "No es poden analitzar les dades d'icones - node inesperat: %s"
-
-#: src/librygel-ruih/rygel-ruih-protocol-elem.vala:42
-#, c-format
-msgid "Unable to parse Protocol data — unexpected attribute: %s"
-msgstr "No es poden analitzar les dades de protocol - atribut inesperat: %s"
-
-#: src/librygel-ruih/rygel-ruih-protocol-elem.vala:63
-#, c-format
-msgid "Unable to parse Protocol data — unexpected node: %s"
-msgstr "No es poden analitzar les dades de protocol - node inesperat: %s"
-
-#: src/librygel-ruih/rygel-ruih-servicemanager.vala:90
-#, c-format
-msgid "Failed to set UIList for file %s — %s"
-msgstr "Ha fallat l'establiment de la llista d'UI per al fitxer %s - %s"
-
-#: src/librygel-ruih/rygel-ruih-servicemanager.vala:101
-#, c-format
-msgid "Failed to set initial UI list for file %s — %s"
-msgstr ""
-"Ha fallat l'establiment de la llista d'UI inicial per al fitxer %s - %s"
-
-#: src/librygel-ruih/rygel-ruih-servicemanager.vala:105
-#, c-format
-msgid "Failed to monitor the file %s — %s"
-msgstr "Ha fallat el seguiment del fitxer %s - %s"
-
-#: src/librygel-ruih/rygel-ruih-servicemanager.vala:128
-#, c-format
-msgid "Unable to parse UI list file %s"
-msgstr "No es pot analitzar el fitxer de llista d'UI %s"
-
-#: src/librygel-ruih/rygel-ruih-servicemanager.vala:156
-#, c-format
-msgid "Unable to parse device profile data: %s"
-msgstr "No es poden analitzar les dades del perfil del dispositiu: %s"
-
-#: src/librygel-ruih/rygel-ruih-servicemanager.vala:255
-#, c-format
-msgid "Invalid UI filter: %s"
-msgstr "Filtre UI invàlid: %s"
-
-#: src/librygel-ruih/rygel-ruih-ui-elem.vala:78
-#, c-format
-msgid "Unable to parse UI data — unexpected node: %s"
-msgstr "No es poden analitzar les dades d'UI - node inesperat: %s"
-
 #: src/librygel-server/rygel-browse.vala:63
 msgid "Invalid Arguments"
 msgstr "Els arguments no són vàlids"
@@ -570,11 +444,11 @@ msgstr "No es pot navegar als fills de l'element"
 msgid "Failed to browse “%s”: %s\n"
 msgstr "No s'ha pogut navegar per «%s»: %s\n"
 
-#: src/librygel-server/rygel-client-hacks.vala:149
+#: src/librygel-server/rygel-client-hacks.vala:151
 msgid "Not Applicable"
 msgstr "No és aplicable"
 
-#: src/librygel-server/rygel-content-directory.vala:637
+#: src/librygel-server/rygel-content-directory.vala:639
 msgid "No such file transfer"
 msgstr "No existeix la transferència del fitxer"
 
@@ -582,13 +456,25 @@ msgstr "No existeix la transferència del fitxer"
 msgid "No D-Bus thumbnailer service available"
 msgstr "No hi ha disponible cap servei de miniatures a través de D-Bus"
 
-#: src/librygel-server/rygel-http-get.vala:52
+#: src/librygel-server/rygel-http-byte-seek-request.vala:116
+#, c-format
+msgid "Range end value %lld is smaller than range start value %lld: '%s'"
+msgstr ""
+"El valor final de l'interval %lld és més petit que el valor inicial de "
+"l'interval %lld: «%s»"
+
+#: src/librygel-server/rygel-http-get.vala:53
 msgid "Invalid Request (only GET and HEAD supported)"
 msgstr "Petició no vàlida (només s'admeten GET i HEAD)"
 
-#: src/librygel-server/rygel-http-get.vala:60
+#: src/librygel-server/rygel-http-get.vala:61
 msgid " must be 1"
 msgstr " ha de ser 1"
+
+#: src/librygel-server/rygel-http-get.vala:91
+#, c-format
+msgid "%s transfer mode not supported for '%s'"
+msgstr "El mode de transferència %s no és compatible amb «%s»"
 
 #: src/librygel-server/rygel-http-item-uri.vala:152
 #, c-format
@@ -599,24 +485,24 @@ msgstr "L'URI «%s» no és vàlida"
 msgid "Not found"
 msgstr "No s'ha trobat"
 
-#: src/librygel-server/rygel-http-post.vala:62
-#: src/librygel-server/rygel-import-resource.vala:189
+#: src/librygel-server/rygel-http-post.vala:64
+#: src/librygel-server/rygel-import-resource.vala:228
 #, c-format
 msgid "Pushing data to non-empty item “%s” not allowed"
 msgstr "No es permet publicar dades a l'element no buit «%s»"
 
-#: src/librygel-server/rygel-http-post.vala:71
+#: src/librygel-server/rygel-http-post.vala:72
 #, c-format
 msgid "No writable URI for %s available"
 msgstr "No hi ha disponible cap URI d'escriptura per a %s"
 
 #. translators: Dotfile is the filename with prefix "."
-#: src/librygel-server/rygel-http-post.vala:186
+#: src/librygel-server/rygel-http-post.vala:187
 #, c-format
 msgid "Failed to move dotfile %s: %s"
 msgstr "No s'ha pogut moure el fitxer amb punt %s: %s"
 
-#: src/librygel-server/rygel-http-request.vala:95
+#: src/librygel-server/rygel-http-request.vala:104
 #, c-format
 msgid "Requested item “%s” not found"
 msgstr "No s'ha trobat l'element sol·licitat «%s»"
@@ -626,17 +512,17 @@ msgstr "No s'ha trobat l'element sol·licitat «%s»"
 msgid "Couldn’t create data source for %s"
 msgstr "No s'ha pogut crear la font de dades per a %s"
 
-#: src/librygel-server/rygel-import-resource.vala:124
+#: src/librygel-server/rygel-import-resource.vala:123
 #, c-format
 msgid "Failed to get original URI for “%s”: %s"
 msgstr "No s'ha pogut obtindre l'URI original per a «%s»: %s"
 
-#: src/librygel-server/rygel-import-resource.vala:186
+#: src/librygel-server/rygel-import-resource.vala:223
 #, c-format
 msgid "URI “%s” invalid for importing contents to"
-msgstr "L'URI «%s» no és vàlid per importar-hi el contingut"
+msgstr "L'URI «%s» no és vàlid per a importar-hi el contingut"
 
-#: src/librygel-server/rygel-import-resource.vala:272
+#: src/librygel-server/rygel-import-resource.vala:250
 #, c-format
 msgid "Failed to import file from %s: %s"
 msgstr "No s'ha pogut importar el fitxer des de %s: %s"
@@ -656,7 +542,7 @@ msgstr "S'ha destruït correctament l'objecte «%s»"
 msgid "Failed to destroy object “%s”: %s"
 msgstr "No s'ha pogut destruir l'objecte «%s»: %s"
 
-#: src/librygel-server/rygel-item-destroyer.vala:104
+#: src/librygel-server/rygel-item-destroyer.vala:105
 #: src/librygel-server/rygel-item-updater.vala:283
 #: src/librygel-server/rygel-media-query-action.vala:194
 #: src/librygel-server/rygel-reference-creator.vala:68
@@ -664,12 +550,12 @@ msgstr "No s'ha pogut destruir l'objecte «%s»: %s"
 msgid "No such object"
 msgstr "No existeix l'objecte"
 
-#: src/librygel-server/rygel-item-destroyer.vala:107
+#: src/librygel-server/rygel-item-destroyer.vala:108
 #, c-format
 msgid "Removal of object %s not allowed"
 msgstr "No es permet destruir l'objecte %s"
 
-#: src/librygel-server/rygel-item-destroyer.vala:110
+#: src/librygel-server/rygel-item-destroyer.vala:111
 #, c-format
 msgid "Object removal from %s not allowed"
 msgstr "No es permet destruir l'objecte de %s"
@@ -690,13 +576,13 @@ msgid "Failed to update object “%s”: %s"
 msgstr "No s'ha pogut actualitzar l'objecte «%s»: %s"
 
 #: src/librygel-server/rygel-item-updater.vala:162
-#: src/librygel-server/rygel-object-creator.vala:606
+#: src/librygel-server/rygel-object-creator.vala:614
 #, c-format
 msgid "Invalid date format: %s"
 msgstr "Format de data incorrecte: %s"
 
 #: src/librygel-server/rygel-item-updater.vala:171
-#: src/librygel-server/rygel-object-creator.vala:615
+#: src/librygel-server/rygel-object-creator.vala:623
 #, c-format
 msgid "Invalid date: %s"
 msgstr "La data no és correcta: %s"
@@ -719,7 +605,7 @@ msgstr "S'ha intentat canviar una propietat de sols-lectura."
 
 #: src/librygel-server/rygel-item-updater.vala:269
 msgid "Parameter count mismatch."
-msgstr "El número de paràmetres no coincideix."
+msgstr "El nombre de paràmetres no coincideix."
 
 #: src/librygel-server/rygel-item-updater.vala:272
 msgid "Unknown error."
@@ -756,7 +642,7 @@ msgstr "No s'ha pogut trobar l'art multimèdia per a %s: %s"
 
 #: src/librygel-server/rygel-media-container.vala:67
 msgid "Seeking not supported"
-msgstr "La busca no és implementada"
+msgstr "La cerca no és implementada"
 
 #: src/librygel-server/rygel-media-container.vala:72
 msgid "Speed not supported"
@@ -771,15 +657,16 @@ msgstr "No s'ha pogut generar la llista de reproducció"
 msgid "Unknown MediaContainer resource: %s"
 msgstr "Recurs del MediaContainer desconegut: %s"
 
-#: src/librygel-server/rygel-media-engine.vala:62
+#: src/librygel-server/rygel-media-engine.vala:63
 msgid "No media engine found."
 msgstr "No s'ha trobat cap motor multimèdia."
 
-#: src/librygel-server/rygel-media-engine.vala:73
+#: src/librygel-server/rygel-media-engine.vala:75
 msgid "MediaEngine.init was not called. Cannot continue."
 msgstr "No s'ha cridat MediaEngine.init. No es pot continuar."
 
 #: src/librygel-server/rygel-media-file-item.vala:177
+#: src/librygel-server/rygel-video-item.vala:242
 #, c-format
 msgid "Could not determine protocol for URI %s"
 msgstr "No s'ha pogut determinar un protocol per a l'URI %s"
@@ -789,7 +676,7 @@ msgstr "No s'ha pogut determinar un protocol per a l'URI %s"
 msgid "Could not determine protocol for %s"
 msgstr "No s'ha pogut determinar un protocol per a %s"
 
-#: src/librygel-server/rygel-media-object.vala:509
+#: src/librygel-server/rygel-media-object.vala:491
 #, c-format
 msgid "Bad URI: %s"
 msgstr "L'URI és incorrecte: %s"
@@ -812,86 +699,86 @@ msgid "Missing filter"
 msgstr "Falta un filtre"
 
 #: src/librygel-server/rygel-media-query-action.vala:197
-#: src/librygel-server/rygel-object-creator.vala:412
+#: src/librygel-server/rygel-object-creator.vala:414
 msgid "No such container"
 msgstr "No s'ha trobat el contenidor"
 
 #: src/librygel-server/rygel-object-creator.vala:150
 msgid "upnp:createClass value not supported"
-msgstr "No s'ha implementat este valor d'upnp:createClass"
+msgstr "No s'ha implementat aquest valor d'upnp:createClass"
 
-#: src/librygel-server/rygel-object-creator.vala:191
+#: src/librygel-server/rygel-object-creator.vala:193
 msgid "“Elements” argument missing."
 msgstr "Falta l'argument «Elements»."
 
-#: src/librygel-server/rygel-object-creator.vala:194
+#: src/librygel-server/rygel-object-creator.vala:196
 msgid "Comments not allowed in XML"
 msgstr "No es permeten comentaris en l'XML"
 
 #. Sorry we can't do anything without ContainerID
-#: src/librygel-server/rygel-object-creator.vala:200
+#: src/librygel-server/rygel-object-creator.vala:202
 msgid "Missing ContainerID argument"
 msgstr "Falta l'argument ContainerID"
 
-#: src/librygel-server/rygel-object-creator.vala:224
+#: src/librygel-server/rygel-object-creator.vala:226
 #, c-format
 msgid "No objects in DIDL-Lite from client: “%s”"
 msgstr "No s'ha trobat objectes a DIDL-Lite del client: «%s»"
 
-#: src/librygel-server/rygel-object-creator.vala:231
+#: src/librygel-server/rygel-object-creator.vala:233
 msgid "@id must be set to \"\" in CreateObject call"
 msgstr "@id ha de ser «» a la crida CreateObject"
 
-#: src/librygel-server/rygel-object-creator.vala:236
+#: src/librygel-server/rygel-object-creator.vala:238
 msgid "dc:title must not be empty in CreateObject call"
 msgstr "dc:title no pot ser buit en una crida CreateObject"
 
-#: src/librygel-server/rygel-object-creator.vala:247
+#: src/librygel-server/rygel-object-creator.vala:249
 msgid "Flags that must not be set were found in “dlnaManaged”"
 msgstr ""
 "S'han trobat senyaladors que no haurien d'estar definits a «dlnaManaged»"
 
-#: src/librygel-server/rygel-object-creator.vala:255
+#: src/librygel-server/rygel-object-creator.vala:257
 msgid "Invalid upnp:class given in CreateObject"
 msgstr "«upnp:class» no vàlida a CreateObject"
 
-#: src/librygel-server/rygel-object-creator.vala:259
+#: src/librygel-server/rygel-object-creator.vala:261
 msgid "Object is missing the @restricted attribute"
 msgstr "L'objecte ha perdut l'atribut @restringit"
 
-#: src/librygel-server/rygel-object-creator.vala:266
+#: src/librygel-server/rygel-object-creator.vala:268
 msgid "Cannot create restricted item"
 msgstr "No s'ha pogut crear l'element restringit"
 
-#: src/librygel-server/rygel-object-creator.vala:383
+#: src/librygel-server/rygel-object-creator.vala:385
 #, c-format
 msgid "UPnP class “%s” not supported"
 msgstr "No s'ha implementat la classe UPnP «%s»"
 
-#: src/librygel-server/rygel-object-creator.vala:417
-#: src/librygel-server/rygel-object-creator.vala:429
-#: src/librygel-server/rygel-object-creator.vala:715
+#: src/librygel-server/rygel-object-creator.vala:419
+#: src/librygel-server/rygel-object-creator.vala:431
+#: src/librygel-server/rygel-object-creator.vala:721
 #: src/librygel-server/rygel-reference-creator.vala:118
 #, c-format
 msgid "Object creation in %s not allowed"
 msgstr "No es permet la creació d'objectes a %s"
 
-#: src/librygel-server/rygel-object-creator.vala:474
+#: src/librygel-server/rygel-object-creator.vala:476
 #, c-format
 msgid "Failed to create item under “%s”: %s"
 msgstr "No s'ha pogut crear l'element a «%s»: %s"
 
-#: src/librygel-server/rygel-object-creator.vala:548
+#: src/librygel-server/rygel-object-creator.vala:552
 #, c-format
 msgid "DLNA profile “%s” not supported"
 msgstr "No s'ha implementat el perfil DLNA «%s»"
 
-#: src/librygel-server/rygel-object-creator.vala:648
+#: src/librygel-server/rygel-object-creator.vala:656
 #, c-format
 msgid "Cannot create object of class “%s”: Not supported"
 msgstr "No s'ha pogut crear un objecte de la classe «%s»: no implementada"
 
-#: src/librygel-server/rygel-object-creator.vala:746
+#: src/librygel-server/rygel-object-creator.vala:752
 #, c-format
 msgid ""
 "Error from container “%s” on trying to find the newly added child object "
@@ -906,7 +793,7 @@ msgstr "Falta l'argument «ContainerID»."
 
 #: src/librygel-server/rygel-reference-creator.vala:55
 msgid "“ObjectID” argument missing."
-msgstr "Falta l'argument «ObjectID»"
+msgstr "Falta l'argument «ObjectID»."
 
 #: src/librygel-server/rygel-reference-creator.vala:86
 #, c-format
@@ -915,14 +802,15 @@ msgstr "No s'ha pogut crear l'objecte a «%s»: %s"
 
 #: src/librygel-server/rygel-search.vala:70
 msgid "Invalid search criteria given"
-msgstr "El criteri de busca no és correcte"
+msgstr "El criteri de cerca no és correcte"
 
 #: src/librygel-server/rygel-search.vala:94
 #, c-format
 msgid "Failed to search in “%s”: %s"
-msgstr "No s'ha pogut buscar a «%s»: %s"
+msgstr "No s'ha pogut cercar a «%s»: %s"
 
-#: src/librygel-server/rygel-subtitle-manager.vala:92
+#: src/librygel-server/rygel-subtitle-manager.vala:49
+#: src/librygel-server/rygel-subtitle-manager.vala:96
 msgid "No subtitle available"
 msgstr "No hi ha subtítols disponibles"
 
@@ -951,83 +839,83 @@ msgstr "No hi ha cap miniatura disponible. Cal generar-ne."
 msgid "No D-Bus thumbnailer available"
 msgstr "No hi ha cap miniaturitzador a través del D-Bus disponible"
 
-#: src/media-engines/gstreamer/rygel-gst-data-source.vala:44
+#: src/media-engines/gstreamer/rygel-gst-data-source.vala:46
 #, c-format
 msgid "Could not create GstElement for URI %s"
 msgstr "No s'ha pogut crear un GstElement per l'URI %s"
 
-#: src/media-engines/gstreamer/rygel-gst-data-source.vala:72
+#: src/media-engines/gstreamer/rygel-gst-data-source.vala:78
 #: src/media-engines/simple/rygel-simple-data-source.vala:84
 msgid "Playspeed not supported"
 msgstr "No s'admet la velocitat de reproducció"
 
 #. Unknown/unsupported seek type
-#: src/media-engines/gstreamer/rygel-gst-data-source.vala:102
+#: src/media-engines/gstreamer/rygel-gst-data-source.vala:108
 #, c-format
 msgid "HTTPSeekRequest type %s unsupported"
 msgstr "No s'admet el tipus HTTPSeekRequest %s"
 
-#: src/media-engines/gstreamer/rygel-gst-data-source.vala:146
+#: src/media-engines/gstreamer/rygel-gst-data-source.vala:152
 msgid "Failed to create pipeline"
 msgstr "No s'ha pogut crear el conducte"
 
 #. static pads? easy!
-#: src/media-engines/gstreamer/rygel-gst-data-source.vala:157
-#: src/media-engines/gstreamer/rygel-gst-data-source.vala:178
+#: src/media-engines/gstreamer/rygel-gst-data-source.vala:163
+#: src/media-engines/gstreamer/rygel-gst-data-source.vala:184
 #, c-format
 msgid "Failed to link %s to %s"
 msgstr "No s'ha pogut enllaçar %s amb %s"
 
-#: src/media-engines/gstreamer/rygel-gst-data-source.vala:192
+#: src/media-engines/gstreamer/rygel-gst-data-source.vala:198
 #, c-format
 msgid "Failed to link pad %s to %s"
 msgstr "No s'ha pogut enllaçar el farciment %s amb %s"
 
-#: src/media-engines/gstreamer/rygel-gst-data-source.vala:257
+#: src/media-engines/gstreamer/rygel-gst-data-source.vala:263
 #, c-format
 msgid "Error from pipeline %s: %s"
 msgstr "S'ha produït un error en el conducte %s: %s"
 
-#: src/media-engines/gstreamer/rygel-gst-data-source.vala:264
+#: src/media-engines/gstreamer/rygel-gst-data-source.vala:270
 #, c-format
 msgid "Warning from pipeline %s: %s"
 msgstr "Avís del conducte %s: %s"
 
-#: src/media-engines/gstreamer/rygel-gst-data-source.vala:317
+#: src/media-engines/gstreamer/rygel-gst-data-source.vala:323
 msgid "Unsupported seek type"
-msgstr "Tipus de busca no compatible"
+msgstr "Tipus de cerca no compatible"
 
-#: src/media-engines/gstreamer/rygel-gst-data-source.vala:334
+#: src/media-engines/gstreamer/rygel-gst-data-source.vala:340
 #, c-format
 msgid "Failed to seek to offsets %lld:%lld"
-msgstr "No s'ha pogut buscar fins als desplaçaments %lld:%lld"
+msgstr "No s'ha pogut cercar fins als desplaçaments %lld:%lld"
 
-#: src/media-engines/gstreamer/rygel-gst-data-source.vala:336
+#: src/media-engines/gstreamer/rygel-gst-data-source.vala:342
 msgid "Failed to seek"
-msgstr "No s'ha pogut buscar"
+msgstr "No s'ha pogut cercar"
 
-#: src/media-engines/gstreamer/rygel-gst-media-engine.vala:129
+#: src/media-engines/gstreamer/rygel-gst-media-engine.vala:131
 #, c-format
 msgid "Invalid URI without prefix: %s"
 msgstr "URI invàlid sense prefix: %s"
 
-#: src/media-engines/gstreamer/rygel-gst-media-engine.vala:140
+#: src/media-engines/gstreamer/rygel-gst-media-engine.vala:142
 #, c-format
 msgid "Can’t process URI %s with protocol %s"
 msgstr "No es pot processar l'URI %s amb el protocol %s"
 
-#: src/media-engines/gstreamer/rygel-gst-media-engine.vala:242
+#: src/media-engines/gstreamer/rygel-gst-media-engine.vala:247
 #, c-format
 msgid "Failed to create GStreamer data source for %s: %s"
 msgstr "No s'ha pogut crear la font de dades GStreamer per a %s: %s"
 
-#: src/media-engines/gstreamer/rygel-gst-transcoder.vala:138
+#: src/media-engines/gstreamer/rygel-gst-transcoding-data-source.vala:29
 msgid ""
 "Could not create a transcoder configuration. Your GStreamer installation "
 "might be missing a plug-in"
 msgstr ""
 "No s'ha pogut crear la configuració del transcodificador. Pot ser que vos "
-"manque algun connector de la GStreamer"
+"falte algun connector de la GStreamer"
 
 #: src/media-engines/gstreamer/rygel-gst-utils.vala:39
 #, c-format
@@ -1038,14 +926,14 @@ msgstr "Falta l'element necessari %s"
 msgid "GStreamer element “dvdreadsrc” not found. DVD support does not work"
 msgstr ""
 "L'element «dvdreadsrc» de GStreamer no s'ha trobat. La implementació DVD no "
-"funciona."
+"funciona"
 
 #: src/media-engines/simple/rygel-simple-data-source.vala:64
 msgid "Only byte-based seek supported"
-msgstr "Només s'admet la busca basada en bytes"
+msgstr "Només s'admet la cerca basada en bytes"
 
 #: src/media-engines/simple/rygel-simple-media-engine.vala:57
-#: src/media-engines/simple/rygel-simple-media-engine.vala:98
+#: src/media-engines/simple/rygel-simple-media-engine.vala:99
 msgid "Can only process file-based MediaObjects (MediaFileItems)"
 msgstr ""
 "Només es poden processar MediaObjects basats en fitxers (MediaFileItems)"
@@ -1062,47 +950,7 @@ msgid "External provider %s did not provide mandatory property “%s”"
 msgstr ""
 "El proveïdor extern %s no ha proporcionat la propietat obligatòria «%s»"
 
-#: src/plugins/lms/rygel-lms-albums.vala:166
-#: src/plugins/tracker/rygel-tracker-albums.vala:31
-msgid "Albums"
-msgstr "Àlbums"
-
-#: src/plugins/lms/rygel-lms-all-images.vala:89
-#: src/plugins/lms/rygel-lms-all-music.vala:171
-#: src/plugins/media-export/rygel-media-export-node-query-container.vala:63
-#: src/plugins/media-export/rygel-media-export-root-container.vala:33
-msgid "All"
-msgstr "Totes"
-
-#: src/plugins/lms/rygel-lms-image-years.vala:53
-msgid "Years"
-msgstr "Anys"
-
-#: src/plugins/lms/rygel-lms-music-root.vala:35
-#: src/plugins/tracker/rygel-tracker-artists.vala:31
-msgid "Artists"
-msgstr "Artistes"
-
-#: src/plugins/lms/rygel-lms-root-container.vala:33
-msgid "Shared media"
-msgstr "Elements multimèdia compartits"
-
-#: src/plugins/lms/rygel-lms-root-container.vala:45
-#: src/plugins/media-export/rygel-media-export-root-container.vala:605
-msgid "Music"
-msgstr "Música"
-
-#: src/plugins/lms/rygel-lms-root-container.vala:49
-#: src/plugins/media-export/rygel-media-export-root-container.vala:610
-msgid "Videos"
-msgstr "Vídeos"
-
-#: src/plugins/lms/rygel-lms-root-container.vala:53
-#: src/plugins/media-export/rygel-media-export-root-container.vala:608
-msgid "Pictures"
-msgstr "Imatges"
-
-#: src/plugins/media-export/rygel-media-export-dvd-container.vala:133
+#: src/plugins/media-export/rygel-media-export-dvd-container.vala:127
 #, c-format
 msgid "Title %d"
 msgstr "Títol %d"
@@ -1111,12 +959,12 @@ msgstr "Títol %d"
 msgid ""
 "Failed to find lsdvd binary in path. DVD extraction will not be available"
 msgstr ""
-"S'ha produït un error en buscar el binari lsdvd al camí. L'extracció del DVD "
+"S'ha produït un error en cercar el binari lsdvd al camí. L'extracció del DVD "
 "no estarà disponible"
 
 #: src/plugins/media-export/rygel-media-export-extract.vala:73
 msgid "Invalid command received, ignoring"
-msgstr "Orde no vàlida rebuda, s'ignora"
+msgstr "Ordre no vàlida rebuda, s'ignora"
 
 #: src/plugins/media-export/rygel-media-export-extract.vala:90
 #, c-format
@@ -1136,70 +984,75 @@ msgstr "Ha fallat l'enviament de l'error al pare: %s"
 
 #: src/plugins/media-export/rygel-media-export-extract.vala:157
 msgid "— helper binary for Rygel to extract metadata"
-msgstr "- binari d'ajuda del Rygel per extreure metadades"
+msgstr "- binari d'ajuda del Rygel per a extraure metadades"
 
 #: src/plugins/media-export/rygel-media-export-extract.vala:164
 #, c-format
 msgid "Failed to parse commandline args: %s"
-msgstr "Ha fallat l'anàlisi dels arguments de la línia d'ordes: %s"
+msgstr "Ha fallat l'anàlisi dels arguments de la línia d'ordres: %s"
 
 #: src/plugins/media-export/rygel-media-export-generic-extractor.vala:50
 #, c-format
 msgid "Failed to create media art extractor: %s"
 msgstr "Ha fallat la creació de l'extractor de mitjans d'art: %s"
 
-#: src/plugins/media-export/rygel-media-export-harvester.vala:146
+#: src/plugins/media-export/rygel-media-export-harvester.vala:158
 #, c-format
 msgid "“%s” harvested"
 msgstr "«%s» recol·lectat"
 
-#: src/plugins/media-export/rygel-media-export-harvester.vala:202
+#: src/plugins/media-export/rygel-media-export-harvester.vala:214
 #, c-format
 msgid "Error fetching object “%s” from database: %s"
 msgstr ""
 "S'ha produït un error en recollir l'objecte «%s» de la base de dades: %s"
 
-#: src/plugins/media-export/rygel-media-export-harvester.vala:210
+#: src/plugins/media-export/rygel-media-export-harvester.vala:222
 #, c-format
 msgid "Failed to query info of a file %s: %s"
 msgstr "No s'ha pogut consultar la informació d'un fitxer %s: %s"
 
-#: src/plugins/media-export/rygel-media-export-harvester.vala:245
+#: src/plugins/media-export/rygel-media-export-harvester.vala:257
 #, c-format
 msgid "Could not find object %s or its parent. Database is inconsistent"
 msgstr ""
 "No s'ha pogut trobar l'objecte %s o el seu pare. La base de dades és "
-"inconsistent."
+"inconsistent"
 
-#: src/plugins/media-export/rygel-media-export-harvester.vala:249
+#: src/plugins/media-export/rygel-media-export-harvester.vala:261
 #, c-format
 msgid "Error removing object from database: %s"
 msgstr "S'ha produït un error en suprimir l'objecte de la base de dades: %s"
 
-#: src/plugins/media-export/rygel-media-export-harvesting-task.vala:127
+#: src/plugins/media-export/rygel-media-export-harvesting-task.vala:128
 #, c-format
 msgid "Failed to harvest file %s: %s"
 msgstr "No s'ha pogut recol·lectar el fitxer %s: %s"
 
-#: src/plugins/media-export/rygel-media-export-harvesting-task.vala:191
+#: src/plugins/media-export/rygel-media-export-harvesting-task.vala:194
 #, c-format
 msgid "Failed to query database: %s"
 msgstr "No s'ha pogut consultar la base de dades: %s"
 
-#: src/plugins/media-export/rygel-media-export-harvesting-task.vala:268
+#: src/plugins/media-export/rygel-media-export-harvesting-task.vala:275
 #, c-format
 msgid "Failed to enumerate folder “%s”: %s"
 msgstr "No s'ha pogut enumerar la carpeta «%s»: %s"
 
-#: src/plugins/media-export/rygel-media-export-harvesting-task.vala:286
+#: src/plugins/media-export/rygel-media-export-harvesting-task.vala:293
 #, c-format
 msgid "Failed to get children of container %s: %s"
 msgstr "No s'ha pogut obtindre el fill del contenidor %s: %s"
 
+#: src/plugins/media-export/rygel-media-export-harvesting-task.vala:352
+#, c-format
+msgid "Failed to extract meta-data for file %s"
+msgstr "Ha fallat l'extracció de metadades per al fitxer %s"
+
 #. error is only emitted if even the basic information extraction
 #. failed; there's not much to do here, just print the information and
 #. go to the next file
-#: src/plugins/media-export/rygel-media-export-harvesting-task.vala:358
+#: src/plugins/media-export/rygel-media-export-harvesting-task.vala:365
 #, c-format
 msgid "Skipping URI %s; extraction completely failed: %s"
 msgstr "S'omet l'URI %s; l'extracció ha fallat completament: %s"
@@ -1213,77 +1066,77 @@ msgstr ""
 #: src/plugins/media-export/rygel-media-export-media-cache-upgrader.vala:67
 #, c-format
 msgid "Failed to force reindex to fix database: %s"
-msgstr "Ha fallat forçar la reindexació per esmenar la base de dades: %s"
+msgstr "Ha fallat forçar la reindexació per a esmenar la base de dades: %s"
 
 #: src/plugins/media-export/rygel-media-export-media-cache-upgrader.vala:78
 #, c-format
 msgid "Failed to create indices: %s"
 msgstr "Ha fallat la creació d'índexs: %s"
 
-#: src/plugins/media-export/rygel-media-export-media-cache-upgrader.vala:96
+#: src/plugins/media-export/rygel-media-export-media-cache-upgrader.vala:97
 #, c-format
 msgid "Cannot upgrade from version %d"
 msgstr "No es pot actualitzar des de la versió %d"
 
-#: src/plugins/media-export/rygel-media-export-media-cache-upgrader.vala:115
+#: src/plugins/media-export/rygel-media-export-media-cache-upgrader.vala:117
 #, c-format
-msgid "Database upgrade failed: %s"
-msgstr "Ha fallat l'actualització de la base de dades: %s"
+msgid "Database upgrade to v18 failed: %s"
+msgstr "S'ha produït un error en l'actualització de la base de dades a v18: %s"
 
-#: src/plugins/media-export/rygel-media-export-media-cache.vala:134
+#: src/plugins/media-export/rygel-media-export-media-cache.vala:135
 #, c-format
 msgid "Failed to add item with ID %s: %s"
 msgstr "No s'ha pogut afegir l'element amb identificador %s: %s"
 
-#: src/plugins/media-export/rygel-media-export-media-cache.vala:217
+#: src/plugins/media-export/rygel-media-export-media-cache.vala:218
 #, c-format
 msgid "Failed to get update IDs: %s"
 msgstr "Ha fallat l'obtenció dels ID d'actualització: %s"
 
-#: src/plugins/media-export/rygel-media-export-media-cache.vala:400
+#: src/plugins/media-export/rygel-media-export-media-cache.vala:401
 #, c-format
 msgid "Inconsistent database: item %s does not have parent %s"
-msgstr "Base de dades inconsistent: l'ítem %s no té %s pare "
+msgstr "Base de dades inconsistent: l'ítem %s no té el pare %s"
 
-#: src/plugins/media-export/rygel-media-export-media-cache.vala:525
+#: src/plugins/media-export/rygel-media-export-media-cache.vala:526
 msgid "Failed to get reset token"
-msgstr "Ha fallat l'obtenció de l'indicador de reinici: %s"
+msgstr "No s'ha pogut obtindre el testimoni de reinici"
 
-#: src/plugins/media-export/rygel-media-export-media-cache.vala:537
+#: src/plugins/media-export/rygel-media-export-media-cache.vala:538
 #, c-format
 msgid "Failed to persist ServiceResetToken: %s"
 msgstr "Ha fallat persistir ServiceResetToken: %s"
 
-#: src/plugins/media-export/rygel-media-export-media-cache.vala:547
+#: src/plugins/media-export/rygel-media-export-media-cache.vala:548
 #, c-format
 msgid "Failed to remove virtual folders: %s"
 msgstr "Ha fallat la supressió de les carpetes virtuals: %s"
 
-#: src/plugins/media-export/rygel-media-export-media-cache.vala:561
+#: src/plugins/media-export/rygel-media-export-media-cache.vala:562
 #, c-format
 msgid "Failed to mark item %s as guarded (%d): %s"
 msgstr "Ha fallat marcar l'ítem %s com a protegit (%d): %s"
 
-#: src/plugins/media-export/rygel-media-export-media-cache.vala:571
+#: src/plugins/media-export/rygel-media-export-media-cache.vala:572
 msgid "Cannot create references to containers"
 msgstr "No s'han pogut crear referències als contenidors"
 
-#: src/plugins/media-export/rygel-media-export-media-cache.vala:597
+#: src/plugins/media-export/rygel-media-export-media-cache.vala:598
 #, c-format
-msgid "Failed to add %s to file blacklist: %s"
-msgstr "Ha fallat afegir el fitxer %s a la llista negra: %s"
+msgid "Failed to add %s to ignored files: %s"
+msgstr "Ha fallat en afegir %s als fitxers ignorats: %s"
 
-#: src/plugins/media-export/rygel-media-export-media-cache.vala:610
+#: src/plugins/media-export/rygel-media-export-media-cache.vala:611
 #, c-format
-msgid "Failed to get whether URI %s is blacklisted: %s"
-msgstr "Ha fallat saber si l'URI %s és a la llista negra: %s"
+msgid "Failed to get whether URI %s is ignored: %s"
+msgstr "Ha fallat en obtindre si l'URI %s és ignorat: %s"
 
-#: src/plugins/media-export/rygel-media-export-media-cache.vala:626
+#: src/plugins/media-export/rygel-media-export-media-cache.vala:627
 #, c-format
 msgid "Failed to get whether item %s is guarded: %s"
 msgstr "Ha fallat saber si l'ítem %s està protegit: %s"
 
-#: src/plugins/media-export/rygel-media-export-media-cache.vala:666
+#: src/plugins/media-export/rygel-media-export-media-cache.vala:667
 #, c-format
 msgid ""
 "The version “%d” of the detected database is newer than our supported "
@@ -1292,28 +1145,28 @@ msgstr ""
 "La versió «%d» de la base de dades detectada és més nova que la nostra "
 "versió amb suport «%d»"
 
-#: src/plugins/media-export/rygel-media-export-media-cache.vala:688
+#: src/plugins/media-export/rygel-media-export-media-cache.vala:689
 msgid "Incompatible schema… cannot proceed"
-msgstr "Esquema incompatible... no es pot continuar."
+msgstr "Esquema incompatible... no es pot continuar"
 
-#: src/plugins/media-export/rygel-media-export-media-cache.vala:694
+#: src/plugins/media-export/rygel-media-export-media-cache.vala:695
 #, c-format
 msgid "Invalid database, cannot query sqlite_master table: %s"
 msgstr "Base de dades invàlida, no es pot consultar la taula sqlite_master: %s"
 
-#: src/plugins/media-export/rygel-media-export-media-cache.vala:895
+#: src/plugins/media-export/rygel-media-export-media-cache.vala:896
 #, c-format
 msgid "Failed to create database schema: %s"
 msgstr "Ha fallat la creació de l'esquema de la base de dades: %s"
 
-#: src/plugins/media-export/rygel-media-export-media-cache.vala:1231
+#: src/plugins/media-export/rygel-media-export-media-cache.vala:1234
 #, c-format
 msgid "Skipping unsupported sort field: %s"
 msgstr "S'omet el camp de classificació no admés: %s"
 
 #: src/plugins/media-export/rygel-media-export-metadata-extractor.vala:104
 msgid "Failed to gracefully stop the process. Using KILL"
-msgstr "Ha fallat aturar el procés de manera gentil. S'usa KILL"
+msgstr "Ha fallat parar el procés de manera gentil. S'usa KILL"
 
 #. Process exitted properly -> That shouldn't really
 #. happen
@@ -1340,7 +1193,7 @@ msgstr "S'ha rebut una cadena invàlida del fill: %s"
 #: src/plugins/media-export/rygel-media-export-metadata-extractor.vala:193
 #, c-format
 msgid "Received ill-formed response string %s from child…"
-msgstr "S'ha rebut una cadena de resposta mal formada %s del fill..."
+msgstr "S'ha rebut la cadena de resposta mal formada «%s» del fill…"
 
 #. No error signalling, this was done in the part that called
 #. cancel
@@ -1352,7 +1205,12 @@ msgstr "Ha fallat la lectura del fill: %s"
 #: src/plugins/media-export/rygel-media-export-metadata-extractor.vala:270
 #, c-format
 msgid "Failed to send command to child: %s"
-msgstr "Ha fallat l'enviament de l'orde al fill: %s"
+msgstr "Ha fallat l'enviament de l'ordre al fill: %s"
+
+#: src/plugins/media-export/rygel-media-export-node-query-container.vala:63
+#: src/plugins/media-export/rygel-media-export-root-container.vala:33
+msgid "All"
+msgstr "Totes"
 
 #: src/plugins/media-export/rygel-media-export-node-query-container.vala:93
 #, c-format
@@ -1390,7 +1248,7 @@ msgstr "No es poden suprimir elements a %s"
 msgid "upnp:class not supported in %s"
 msgstr "«upnp:class» no implementat a %s"
 
-#: src/plugins/media-export/rygel-media-export-plugin.vala:52
+#: src/plugins/media-export/rygel-media-export-plugin.vala:53
 #, c-format
 msgid "Failed to load plugin %s: %s"
 msgstr "No s'ha pogut carregar el connector %s: %s"
@@ -1409,7 +1267,7 @@ msgstr "Ha fallat l'obtenció de la informació del fitxer per a %s: %s"
 #. Titles and definitions of some virtual folders,
 #. for use with QueryContainer.
 #: src/plugins/media-export/rygel-media-export-root-container.vala:32
-#: src/plugins/tracker/rygel-tracker-years.vala:33
+#: src/plugins/localsearch/localsearch-years.vala:33
 msgid "Year"
 msgstr "Any"
 
@@ -1424,7 +1282,7 @@ msgid "Album"
 msgstr "Àlbum"
 
 #: src/plugins/media-export/rygel-media-export-root-container.vala:41
-#: src/plugins/tracker/rygel-tracker-genre.vala:31
+#: src/plugins/localsearch/localsearch-genre.vala:31
 msgid "Genre"
 msgstr "Gènere"
 
@@ -1434,7 +1292,7 @@ msgstr "Fitxers i carpetes"
 
 #. translators: @REALNAME@ is substituted for user's real name and it doesn't need translation.
 #: src/plugins/media-export/rygel-media-export-root-container.vala:366
-#: src/plugins/tracker/rygel-tracker-plugin.vala:33
+#: src/plugins/localsearch/localsearch-plugin.vala:34
 msgid "@REALNAME@’s media"
 msgstr "Element multimèdia de @REALNAME@"
 
@@ -1443,6 +1301,18 @@ msgstr "Element multimèdia de @REALNAME@"
 #, c-format
 msgid "Failed to remove entry: %s"
 msgstr "No s'ha pogut suprimir l'entrada: %s"
+
+#: src/plugins/media-export/rygel-media-export-root-container.vala:605
+msgid "Music"
+msgstr "Música"
+
+#: src/plugins/media-export/rygel-media-export-root-container.vala:608
+msgid "Pictures"
+msgstr "Imatges"
+
+#: src/plugins/media-export/rygel-media-export-root-container.vala:610
+msgid "Videos"
+msgstr "Vídeos"
 
 #: src/plugins/media-export/rygel-media-export-trackable-db-container.vala:56
 #: src/plugins/media-export/rygel-media-export-trackable-db-container.vala:64
@@ -1483,56 +1353,82 @@ msgstr "Reproductor GStreamer"
 msgid "Could not create GStreamer player"
 msgstr "No s'ha pogut crear un reproductor de la GStreamer"
 
-#: src/plugins/tracker/rygel-tracker-category-all-container.vala:54
-#, c-format
-msgid "Failed to create a Tracker connection: %s"
-msgstr "No s'ha pogut crear una connexió al Tracker: %s"
+#: src/plugins/localsearch/localsearch-albums.vala:31
+msgid "Albums"
+msgstr "Àlbums"
 
-#: src/plugins/tracker/rygel-tracker-category-all-container.vala:63
+#: src/plugins/localsearch/localsearch-artists.vala:31
+msgid "Artists"
+msgstr "Artistes"
+
+#: src/plugins/localsearch/localsearch-category-all-container.vala:56
 #, c-format
 msgid "Failed to construct URI for folder “%s”: %s"
 msgstr "No s'ha pogut construir l'URI per a la carpeta «%s»: %s"
 
-#: src/plugins/tracker/rygel-tracker-category-all-container.vala:79
+#: src/plugins/localsearch/localsearch-category-all-container.vala:67
 #, c-format
-msgid "Could not subscribe to Tracker signals: %s"
-msgstr "No s'ha pogut subscriure a les senyals del Tracker: %s"
+msgid "Could not subscribe to LocalSearch signals: %s"
+msgstr "No s'ha pogut subscriure als senyals del LocalSearch: %s"
 
-#: src/plugins/tracker/rygel-tracker-category-all-container.vala:97
+#: src/plugins/localsearch/localsearch-category-all-container.vala:92
 msgid "Not supported"
 msgstr "No està implementat"
 
-#: src/plugins/tracker/rygel-tracker-metadata-container.vala:58
-#, c-format
-msgid "Failed to create Tracker connection: %s"
-msgstr "No s'ha pogut crear la connexió al Tracker: %s"
-
-#: src/plugins/tracker/rygel-tracker-metadata-container.vala:110
+#: src/plugins/localsearch/localsearch-metadata-container.vala:99
 #, c-format
 msgid "Error getting all values for “%s”: %s"
 msgstr "S'ha produït un error en obtindre tots els valors de «%s»: %s"
 
-#: src/plugins/tracker/rygel-tracker-plugin-factory.vala:35
+#: src/plugins/localsearch/localsearch-plugin-factory.vala:35
 #, c-format
-msgid "Failed to start Tracker service: %s. Plugin disabled."
+msgid "Failed to start LocalSearch service: %s. Plugin disabled."
 msgstr ""
-"No s'ha pogut iniciar el servei Tracker: %s. S'inhabilita el connector."
+"No s'ha pogut iniciar el servei LocalSearch: %s. S'inhabilita el connector."
 
-#: src/plugins/tracker/rygel-tracker-search-container.vala:104
+#: src/plugins/localsearch/localsearch-root-container.vala:46
 #, c-format
-msgid "Failed to get Tracker connection: %s"
-msgstr "No s'ha pogut obtindre la connexió al Tracker: %s"
+msgid "Could not connect to %s, falling back to old Tracker3 service"
+msgstr ""
+"No s'ha pogut connectar a %s, es farà servir el servei antic del Tracker3"
 
-#: src/plugins/tracker/rygel-tracker-search-container.vala:228
+#: src/plugins/localsearch/localsearch-search-container.vala:228
 #, c-format
 msgid "Error getting item count under category “%s”: %s"
 msgstr ""
 "S'ha produït un error en obtindre el nombre d'elements en la categoria «%s»: "
 "%s"
 
-#: src/plugins/tracker/rygel-tracker-titles.vala:58
+#: src/plugins/localsearch/localsearch-titles.vala:58
 msgid "Titles"
 msgstr "Títols"
+
+#: src/rygel/application.vala:88
+#, c-format
+msgid "Failed to load user configuration: %s"
+msgstr "No s'ha pogut carregar la configuració de l'usuari: %s"
+
+#: src/rygel/application.vala:125
+#, c-format
+msgid "No plugins found in %d second; giving up…"
+msgid_plural "No plugins found in %d seconds; giving up…"
+msgstr[0] "No s'ha trobat cap connector en %d segon, s'està cancel·lant…"
+msgstr[1] "No s'ha trobat cap connector en %d segons, s'està cancel·lant…"
+
+#: src/rygel/application.vala:154
+#, c-format
+msgid "Rygel v%s starting…"
+msgstr "S'està iniciant Rygel v%s…"
+
+#: src/rygel/application.vala:202
+#, c-format
+msgid "Failed to create RootDevice for %s. Reason: %s"
+msgstr "No s'ha pogut crear el RootDevice per a %s. El motiu és: %s"
+
+#: src/rygel/application.vala:283
+#, c-format
+msgid "Failed to create root device factory: %s"
+msgstr "No s'ha pogut crear la fàbrica del dispositiu arrel: %s"
 
 #: src/rygel/rygel-acl.vala:110
 #, c-format
@@ -1544,46 +1440,15 @@ msgstr "Ha fallat la consulta a ACL: %s"
 msgid "Error creating D-Bus proxy for ACL: %s"
 msgstr "Error en crear DBus proxy per a ACL: %s"
 
-#: src/rygel/rygel-acl.vala:143
-msgid "No ACL fallback policy found. Using “allow”"
-msgstr "No s'ha trobat política de reserva d'ACL. S'usa \"allow\""
-
 #: src/rygel/rygel-acl.vala:145
+msgid "No ACL fallback policy found. Using “allow”"
+msgstr "No s'ha trobat política de reserva d'ACL. S'usa «allow»"
+
+#: src/rygel/rygel-acl.vala:147
 msgid "No ACL fallback policy found. Using “deny”"
-msgstr "No s'ha trobat política de reserva d'ACL. S'usa \"deny\""
+msgstr "No s'ha trobat política de reserva d'ACL. S'usa «deny»"
 
-#: src/rygel/rygel-dbus-service.vala:81
-msgid "Another instance of Rygel is already running. Not starting."
-msgstr "Ja s'està executant una instància del Rygel. No s'inicia."
-
-#: src/rygel/rygel-main.vala:85
-#, c-format
-msgid "Rygel v%s starting…"
-msgstr "S'està iniciant Rygel v%s…"
-
-#: src/rygel/rygel-main.vala:113
-#, c-format
-msgid "No plugins found in %d second; giving up…"
-msgid_plural "No plugins found in %d seconds; giving up…"
-msgstr[0] "No s'ha trobat cap connector en %d segon, s'està cancel·lant..."
-msgstr[1] "No s'ha trobat cap connector en %d segons, s'està cancel·lant..."
-
-#: src/rygel/rygel-main.vala:177
-#, c-format
-msgid "Failed to create root device factory: %s"
-msgstr "No s'ha pogut crear la fàbrica del dispositiu arrel: %s"
-
-#: src/rygel/rygel-main.vala:235
-#, c-format
-msgid "Failed to create RootDevice for %s. Reason: %s"
-msgstr "No s'ha pogut crear el RootDevice per a %s. El motiu és: %s"
-
-#: src/rygel/rygel-main.vala:272
-#, c-format
-msgid "Failed to load user configuration: %s"
-msgstr "No s'ha pogut carregar la configuració de l'usuari: %s"
-
-#: src/ui/rygel-preferences-dialog.vala:109
+#: src/ui/rygel-preferences-dialog.vala:100
 #, c-format
 msgid "Failed to create preferences dialog: %s"
 msgstr "No s'ha pogut crear el diàleg de preferències: %s"
@@ -1601,85 +1466,4 @@ msgstr "No s'ha pogut iniciar el servei Rygel: %s"
 #: src/ui/rygel-writable-user-config.vala:216
 #, c-format
 msgid "Failed to stop Rygel service: %s"
-msgstr "No s'ha pogut aturar el servei Rygel: %s"
-
-#~ msgid "column"
-#~ msgstr "columna"
-
-#~ msgid "Failed to probe protocol for URI %s. Assuming '%s'"
-#~ msgstr "No s'ha pogut explorar el protocol per a l'URI %s. S'assumeix «%s»"
-
-#~ msgid "'ObjectID' argument missing."
-#~ msgstr "Falta l'argument «ObjectID»."
-
-#~ msgid "Can't process non-file URI %s"
-#~ msgstr "No es pot processar l'URI sense fitxer %s"
-
-#~ msgid "Failed to extract basic metadata from %s: %s"
-#~ msgstr "Ha fallat l'extracció de metadades bàsiques des de %s: %s"
-
-#~ msgid "Failed to start metadata discoverer: %s"
-#~ msgstr "Ha fallat l'inici del descobridor de metadades: %s"
-
-#~ msgid "Invalid metadata serialisation, cannot process %s"
-#~ msgstr "Serialització invàlida de metadades, no es pot processar %s"
-
-#~ msgid "Invalid metadata serialisation: expected 7 children, got %d"
-#~ msgid_plural "Invalid metadata serialisation: expected 7 children, got %d"
-#~ msgstr[0] ""
-#~ "Serialització invàlida de metadades: s'esperaven 7 fills, se n'han "
-#~ "obtingut %d"
-#~ msgstr[1] ""
-#~ "Serialització invàlida de metadades: s'esperaven 7 fills, se n'han "
-#~ "obtingut %d"
-
-#~ msgid "Invalid metadata serialisation of metadata; %s"
-#~ msgstr "Serialització invàlida de metadades de metadades;  %s"
-
-#~ msgid "Invalid metadata serialisation of video info; %s"
-#~ msgstr "Serialització invàlida de metadades d'informació de vídeo; %s"
-
-#~ msgid "Invalid metadata serialisation of audio info; %s"
-#~ msgstr "Serialització invàlida de metadades d'informació d'àudio; %s"
-
-#~ msgid "Invalid metadata serialisation of general info"
-#~ msgstr "Serialització invàlida de metadades d'informació general"
-
-#~ msgid "Invalid metadata serialisation of DLNA profile %s"
-#~ msgstr "Serialització invàlida de metadades del perfil DLNA %s"
-
-#~ msgid "Invalid metadata serialisation of file info %s"
-#~ msgstr "Serialització invàlida de metadades d'informació de fitxer %s"
-
-#~ msgid "Invalid metadata serialisation of file info"
-#~ msgstr "Serialització invàlida de metadades d'informació de fitxer"
-
-#~ msgid "Child failed fatally. Last uri was %s"
-#~ msgstr "El fill ha fallat fatalment. L'últim uri era %s"
-
-#~ msgid "Reading from child's error stream failed: %s"
-#~ msgstr "Ha fallat la lectura del flux d'error del fill: %s"
-
-#~ msgid "Could not determine protocol for uri %s"
-#~ msgstr "No s'ha pogut determinar un protocol per a l'URI %s"
-
-#~ msgid "Disable UPnP (streaming-only)"
-#~ msgstr "Inhabilita l'UPnP (només per fluxos)"
-
-#~ msgid "Rygel is running in streaming-only mode."
-#~ msgstr "Rygel s'està executant en mode de només flux."
-
-#~ msgid "Invalid Range '%s'"
-#~ msgstr "El rang no és vàlid «%s»"
-
-#~ msgid "Invalid Request"
-#~ msgstr "La sol·licitud no és vàlida"
-
-#~ msgid "Out Of Range Start '%ld'"
-#~ msgstr "Inici del fora de rang «%ld»"
-
-#~ msgid "Out Of Range Stop '%ld'"
-#~ msgstr "Fi del fora de rang «%ld»"
-
-#~ msgid "No transcoder available for target format '%s'"
-#~ msgstr "No hi ha cap transcodificador disponible pel format objectiu «%s»"
+msgstr "No s'ha pogut parar el servei Rygel: %s"
