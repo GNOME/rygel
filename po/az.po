@@ -2,21 +2,21 @@
 # Copyright (C) 2026 rygel's COPYRIGHT HOLDER
 # This file is distributed under the same license as the rygel package.
 # Nicat Xalid <nicat.m@pm.me>, 2026.
+# Ramal Rahimov <jhonaluman@gmail.com>, 2026.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: rygel rygel-46\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/rygel/issues/\n"
 "POT-Creation-Date: 2026-09-18 00:17+0000\n"
-"PO-Revision-Date: 2026-11-18 11:10+0400\n"
-"Last-Translator: \n"
-"Language-Team: Azerbaijani <Azerbaijani>\n"
+"PO-Revision-Date: 2026-12-26 05:20+0300\n"
+"Last-Translator: Ramal Rahimov <jhonaluman@gmail.com>\n"
+"Language-Team: Azerbaijan Linux Community <https://azelinux.com>\n"
 "Language: az\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 3.10\n"
 
 #: data/rygel.desktop.in:2
 msgid "Rygel"
@@ -24,24 +24,24 @@ msgstr "Rygel"
 
 #: data/rygel.desktop.in:3
 msgid "UPnP/DLNA Services"
-msgstr "UPnP/DLNA servisləri"
+msgstr "UPnP/DLNA xidmətləri"
 
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
 #: data/rygel.desktop.in:5
 msgid "mediaserver;mediarenderer;share;audio;video;pictures;"
-msgstr ""
+msgstr "mediaserver;mediarenderer;share;audio;video;pictures;mediaserveri;paylaş;səs;şəkillər;"
 
 #: data/rygel-preferences.desktop.in:2 data/rygel-preferences.ui:19
 msgid "Rygel Preferences"
-msgstr "Rygel tərcihləri"
+msgstr "Rygel seçimləri"
 
 #: data/rygel-preferences.desktop.in:3
 msgid "UPnP/DLNA Preferences"
-msgstr ""
+msgstr "UPnP/DLNA seçimləri"
 
 #: data/rygel-preferences.ui:85
 msgid "Add a directory to the list of shared directories"
-msgstr ""
+msgstr "Paylaşılan kataloqlar siyahısına kataloq əlavə et"
 
 #: data/rygel-preferences.ui:86
 msgid "Add shared directory"
@@ -49,31 +49,31 @@ msgstr "Paylaşılan kataloq əlavə et"
 
 #: data/rygel-preferences.ui:92
 msgid "Remove a directory from the list of shared directories"
-msgstr ""
+msgstr "Paylaşılan kataloqlar siyahısından kataloqu sil"
 
 #: data/rygel-preferences.ui:93
 msgid "Remove shared directory"
-msgstr "Paylaşılmış kataloqu yığışdır"
+msgstr "Paylaşılan kataloqu sil"
 
 #: data/rygel-preferences.ui:121
 msgid "_Share media through DLNA"
-msgstr ""
+msgstr "Medianı DLNA ilə _paylaş"
 
 #: data/rygel-preferences.ui:195 data/rygel-preferences.ui:196
 msgid "Add a network interface Rygel should serve files on"
-msgstr ""
+msgstr "Rygel-in faylları təqdim edəcəyi şəbəkə interfeysini əlavə et"
 
 #: data/rygel-preferences.ui:197
 msgid "Add network interface"
-msgstr ""
+msgstr "Şəbəkə interfeysi əlavə et"
 
 #: data/rygel-preferences.ui:204 data/rygel-preferences.ui:205
 msgid "Remove a network interface Rygel should no longer serve files on"
-msgstr ""
+msgstr "Rygel-in artıq fayl təqdim etməyəcəyi şəbəkə interfeysini sil"
 
 #: data/rygel-preferences.ui:206
 msgid "Remove network interface"
-msgstr "Şəbəkə araüzünü yığışdır"
+msgstr "Şəbəkə interfeysini sil"
 
 #: data/rygel-preferences.ui:222
 msgid "Networks:"
@@ -81,30 +81,11 @@ msgstr "Şəbəkələr:"
 
 #: data/rygel-preferences.ui:241
 msgid "Select folders"
-msgstr "Qovluq seç"
+msgstr "Qovluqlar seçin"
 
-#: src/librygel-core/rygel-base-configuration.vala:30
-#: src/librygel-core/rygel-base-configuration.vala:35
-#: src/librygel-core/rygel-base-configuration.vala:39
-#: src/librygel-core/rygel-base-configuration.vala:43
-#: src/librygel-core/rygel-base-configuration.vala:47
-#: src/librygel-core/rygel-base-configuration.vala:51
-#: src/librygel-core/rygel-base-configuration.vala:55
-#: src/librygel-core/rygel-base-configuration.vala:59
-#: src/librygel-core/rygel-base-configuration.vala:63
-#: src/librygel-core/rygel-base-configuration.vala:67
-#: src/librygel-core/rygel-base-configuration.vala:71
-#: src/librygel-core/rygel-base-configuration.vala:75
-#: src/librygel-core/rygel-base-configuration.vala:79
-#: src/librygel-core/rygel-base-configuration.vala:83
-#: src/librygel-core/rygel-base-configuration.vala:87
-#: src/librygel-core/rygel-base-configuration.vala:93
-#: src/librygel-core/rygel-base-configuration.vala:99
-#: src/librygel-core/rygel-base-configuration.vala:107
-#: src/librygel-core/rygel-base-configuration.vala:113
-#: src/librygel-core/rygel-base-configuration.vala:119
+#: src/librygel-core/rygel-base-configuration.vala:30 src/librygel-core/rygel-base-configuration.vala:35 src/librygel-core/rygel-base-configuration.vala:39 src/librygel-core/rygel-base-configuration.vala:43 src/librygel-core/rygel-base-configuration.vala:47 src/librygel-core/rygel-base-configuration.vala:51 src/librygel-core/rygel-base-configuration.vala:55 src/librygel-core/rygel-base-configuration.vala:59 src/librygel-core/rygel-base-configuration.vala:63 src/librygel-core/rygel-base-configuration.vala:67 src/librygel-core/rygel-base-configuration.vala:71 src/librygel-core/rygel-base-configuration.vala:75 src/librygel-core/rygel-base-configuration.vala:79 src/librygel-core/rygel-base-configuration.vala:83 src/librygel-core/rygel-base-configuration.vala:87 src/librygel-core/rygel-base-configuration.vala:93 src/librygel-core/rygel-base-configuration.vala:99 src/librygel-core/rygel-base-configuration.vala:107 src/librygel-core/rygel-base-configuration.vala:113 src/librygel-core/rygel-base-configuration.vala:119
 msgid "Not implemented"
-msgstr ""
+msgstr "Reallaşdırılmayıb"
 
 #: src/librygel-core/rygel-cmdline-config.vala:47
 msgid "Display version number"
@@ -112,7 +93,7 @@ msgstr "Versiya nömrəsini göstər"
 
 #: src/librygel-core/rygel-cmdline-config.vala:49
 msgid "Network Interfaces"
-msgstr "Şəbəkə araüzləri"
+msgstr "Şəbəkə interfeysləri"
 
 #: src/librygel-core/rygel-cmdline-config.vala:51
 msgid "Port"
@@ -120,559 +101,483 @@ msgstr "Port"
 
 #: src/librygel-core/rygel-cmdline-config.vala:53
 msgid "Disable transcoding"
-msgstr ""
+msgstr "Yenidən kodlamanı deaktivləşdir"
 
 #: src/librygel-core/rygel-cmdline-config.vala:55
 msgid "Disallow upload"
-msgstr ""
+msgstr "Yükləməyə icazə vermə"
 
 #: src/librygel-core/rygel-cmdline-config.vala:57
 msgid "Disallow deletion"
-msgstr ""
+msgstr "Silməyə icazə vermə"
 
 #: src/librygel-core/rygel-cmdline-config.vala:59
 msgid "Comma-separated list of domain:level pairs. See rygel(1) for details"
-msgstr ""
+msgstr "Vergüllə ayrılmış domen:səviyyə cütlərinin siyahısı. Təfərrüatlar üçün rygel(1) səhifəsinə baxın"
 
 #: src/librygel-core/rygel-cmdline-config.vala:61
 msgid "Plugin Path"
-msgstr "Qoşma yolu"
+msgstr "Plagin yolu"
 
 #: src/librygel-core/rygel-cmdline-config.vala:63
 msgid "Engine Path"
-msgstr ""
+msgstr "Mühərrikin yolu"
 
 #: src/librygel-core/rygel-cmdline-config.vala:66
 msgid "Disable plugin"
-msgstr ""
+msgstr "Plagini deaktivləşdir"
 
 #: src/librygel-core/rygel-cmdline-config.vala:68
 msgid "Set plugin titles"
-msgstr ""
+msgstr "Plagin başlıqlarını təyin et"
 
 #: src/librygel-core/rygel-cmdline-config.vala:70
 msgid "Set plugin options"
-msgstr ""
+msgstr "Plagin seçimlərini təyin et"
 
 #: src/librygel-core/rygel-cmdline-config.vala:72
 msgid "Use configuration file instead of user configuration"
-msgstr ""
+msgstr "İstifadəçi konfiqurasiyası əvəzinə konfiqurasiya faylından istifadə et"
 
 #: src/librygel-core/rygel-cmdline-config.vala:74
 msgid "Shut down remote Rygel reference"
-msgstr ""
+msgstr "Uzaq Rygel nüsxəsini söndür"
 
-#: src/librygel-core/rygel-cmdline-config.vala:98
-#: src/librygel-core/rygel-cmdline-config.vala:107
-#: src/librygel-core/rygel-cmdline-config.vala:116
-#: src/librygel-core/rygel-cmdline-config.vala:125
-#: src/librygel-core/rygel-cmdline-config.vala:134
-#: src/librygel-core/rygel-cmdline-config.vala:143
-#: src/librygel-core/rygel-cmdline-config.vala:179
-#: src/librygel-core/rygel-cmdline-config.vala:192
-#: src/librygel-core/rygel-cmdline-config.vala:207
-#: src/librygel-core/rygel-cmdline-config.vala:213
-#: src/librygel-core/rygel-cmdline-config.vala:220
-#: src/librygel-core/rygel-cmdline-config.vala:224
-#: src/librygel-core/rygel-cmdline-config.vala:228
-#: src/librygel-core/rygel-cmdline-config.vala:248
-#: src/librygel-core/rygel-cmdline-config.vala:270
-#: src/librygel-core/rygel-cmdline-config.vala:274
-#: src/librygel-core/rygel-cmdline-config.vala:287
-#: src/librygel-core/rygel-environment-config.vala:100
-#: src/librygel-core/rygel-environment-config.vala:104
-#: src/librygel-core/rygel-environment-config.vala:108
-#: src/librygel-core/rygel-meta-config.vala:105
-#: src/librygel-core/rygel-meta-config.vala:125
-#: src/librygel-core/rygel-meta-config.vala:144
-#: src/librygel-core/rygel-meta-config.vala:163
-#: src/librygel-core/rygel-meta-config.vala:182
-#: src/librygel-core/rygel-meta-config.vala:201
-#: src/librygel-core/rygel-meta-config.vala:220
-#: src/librygel-core/rygel-meta-config.vala:239
-#: src/librygel-core/rygel-meta-config.vala:258
-#: src/librygel-core/rygel-meta-config.vala:277
+#: src/librygel-core/rygel-cmdline-config.vala:98 src/librygel-core/rygel-cmdline-config.vala:107 src/librygel-core/rygel-cmdline-config.vala:116 src/librygel-core/rygel-cmdline-config.vala:125 src/librygel-core/rygel-cmdline-config.vala:134 src/librygel-core/rygel-cmdline-config.vala:143 src/librygel-core/rygel-cmdline-config.vala:179 src/librygel-core/rygel-cmdline-config.vala:192 src/librygel-core/rygel-cmdline-config.vala:207 src/librygel-core/rygel-cmdline-config.vala:213 src/librygel-core/rygel-cmdline-config.vala:220 src/librygel-core/rygel-cmdline-config.vala:224 src/librygel-core/rygel-cmdline-config.vala:228 src/librygel-core/rygel-cmdline-config.vala:248 src/librygel-core/rygel-cmdline-config.vala:270 src/librygel-core/rygel-cmdline-config.vala:274 src/librygel-core/rygel-cmdline-config.vala:287 src/librygel-core/rygel-environment-config.vala:100 src/librygel-core/rygel-environment-config.vala:104 src/librygel-core/rygel-environment-config.vala:108 src/librygel-core/rygel-meta-config.vala:105 src/librygel-core/rygel-meta-config.vala:125 src/librygel-core/rygel-meta-config.vala:144 src/librygel-core/rygel-meta-config.vala:163 src/librygel-core/rygel-meta-config.vala:182 src/librygel-core/rygel-meta-config.vala:201 src/librygel-core/rygel-meta-config.vala:220 src/librygel-core/rygel-meta-config.vala:239 src/librygel-core/rygel-meta-config.vala:258 src/librygel-core/rygel-meta-config.vala:277
 msgid "No value available"
-msgstr ""
+msgstr "Dəyər yoxdur"
 
-#: src/librygel-core/rygel-connection-manager.vala:95
-#: src/librygel-core/rygel-connection-manager.vala:109
-#: src/librygel-core/rygel-connection-manager.vala:126
-#: src/librygel-renderer/rygel-av-transport.vala:198
-#: src/librygel-renderer/rygel-rendering-control.vala:131
-#: src/librygel-server/rygel-content-directory.vala:261
-#: src/librygel-server/rygel-content-directory.vala:289
-#: src/librygel-server/rygel-content-directory.vala:308
-#: src/librygel-server/rygel-content-directory.vala:343
-#: src/librygel-server/rygel-content-directory.vala:372
-#: src/librygel-server/rygel-content-directory.vala:397
-#: src/librygel-server/rygel-content-directory.vala:618
-#: src/librygel-server/rygel-content-directory.vala:767
-#: src/librygel-server/rygel-media-receiver-registrar.vala:61
+#: src/librygel-core/rygel-connection-manager.vala:95 src/librygel-core/rygel-connection-manager.vala:109 src/librygel-core/rygel-connection-manager.vala:126 src/librygel-renderer/rygel-av-transport.vala:198 src/librygel-renderer/rygel-rendering-control.vala:131 src/librygel-server/rygel-content-directory.vala:261 src/librygel-server/rygel-content-directory.vala:289 src/librygel-server/rygel-content-directory.vala:308 src/librygel-server/rygel-content-directory.vala:343 src/librygel-server/rygel-content-directory.vala:372 src/librygel-server/rygel-content-directory.vala:397 src/librygel-server/rygel-content-directory.vala:618 src/librygel-server/rygel-content-directory.vala:767 src/librygel-server/rygel-media-receiver-registrar.vala:61
 msgid "Invalid argument"
 msgstr "Etibarsız arqument"
 
 #: src/librygel-core/rygel-connection-manager.vala:132
 msgid "Invalid connection reference"
-msgstr ""
+msgstr "Etibarsız bağlantı istinadı"
 
 #: src/librygel-core/rygel-description-file.vala:494
 #, c-format
 msgid "Failed to write modified description to %s"
-msgstr ""
+msgstr "Dəyişdirilmiş təsviri %s faylına yazmaq mümkün olmadı"
 
 #: src/librygel-core/rygel-log-handler.vala:68
 #, c-format
 msgid "Failed to get log level from configuration: %s"
-msgstr ""
+msgstr "Jurnal səviyyəsini konfiqurasiyadan almaq mümkün olmadı: %s"
 
 #. translators: "enabled" is part of the config key and must not be translated
 #: src/librygel-core/rygel-meta-config.vala:352
 #, c-format
 msgid "No value set for “%s/enabled”"
-msgstr ""
+msgstr "“%s/enabled” üçün dəyər təyin edilməyib"
 
 #. translators: "title" is part of the config key and must not be translated
 #: src/librygel-core/rygel-meta-config.vala:371
 #, c-format
 msgid "No value set for “%s/title”"
-msgstr ""
+msgstr "“%s/title” üçün dəyər təyin edilməyib"
 
-#: src/librygel-core/rygel-meta-config.vala:391
-#: src/librygel-core/rygel-meta-config.vala:413
-#: src/librygel-core/rygel-meta-config.vala:439
-#: src/librygel-core/rygel-meta-config.vala:461
-#: src/librygel-core/rygel-meta-config.vala:485
+#: src/librygel-core/rygel-meta-config.vala:391 src/librygel-core/rygel-meta-config.vala:413 src/librygel-core/rygel-meta-config.vala:439 src/librygel-core/rygel-meta-config.vala:461 src/librygel-core/rygel-meta-config.vala:485
 #, c-format
 msgid "No value available for “%s/%s”"
-msgstr ""
+msgstr "“%s/%s” üçün dəyər yoxdur"
 
 #: src/librygel-core/rygel-plugin-information.vala:67
 msgid "[Plugin] group not found"
-msgstr ""
+msgstr "[Plugin] qrupu tapılmadı"
 
 #: src/librygel-core/rygel-plugin-information.vala:79
 #, c-format
 msgid "Plugin module %s does not exist"
-msgstr ""
+msgstr "%s plagin modulu mövcud deyil"
 
 #: src/librygel-core/rygel-plugin-loader.vala:89
 #, c-format
 msgid "New plugin “%s” available"
-msgstr ""
+msgstr "Yeni “%s” plagini əlçatandır"
 
 #: src/librygel-core/rygel-plugin-loader.vala:104
 #, c-format
 msgid "A module named %s is already loaded"
-msgstr ""
+msgstr "%s adlı modul artıq yüklənib"
 
 #: src/librygel-core/rygel-plugin-loader.vala:118
 #, c-format
 msgid "Failed to load module from path “%s”: %s"
-msgstr ""
+msgstr "Modulu “%s” yolundan yükləmək mümkün olmadı: %s"
 
 #: src/librygel-core/rygel-plugin-loader.vala:128
 #, c-format
 msgid "Failed to find entry point function “%s” in “%s”: %s"
-msgstr ""
+msgstr "“%s” giriş nöqtəsi funksiyasını “%s” daxilində tapmaq mümkün olmadı: %s"
 
 #: src/librygel-core/rygel-plugin-loader.vala:156
 #, c-format
 msgid "Module '%s' conflicts with already loaded module '%s'. Skipping"
-msgstr ""
+msgstr "'%s' modulu artıq yüklənmiş '%s' modulu ilə ziddiyyət təşkil edir. Ötürülür"
 
 #: src/librygel-core/rygel-recursive-module-loader.vala:70
 #, c-format
 msgid "Failed to open plugins folder: “%s”"
-msgstr ""
+msgstr "Plaginlər qovluğunu açmaq mümkün olmadı: “%s”"
 
 #: src/librygel-core/rygel-recursive-module-loader.vala:160
 #, c-format
 msgid "Error listing contents of folder “%s”: %s"
-msgstr ""
+msgstr "“%s” qovluğunun məzmunu sadalanarkən xəta: %s"
 
 #: src/librygel-core/rygel-recursive-module-loader.vala:204
 #, c-format
 msgid "Could not load plugin: %s"
-msgstr ""
+msgstr "Plagini yükləmək mümkün olmadı: %s"
 
 #: src/librygel-core/rygel-recursive-module-loader.vala:231
 #, c-format
 msgid "Failed to query content type for “%s”"
-msgstr ""
+msgstr "“%s” üçün məzmun növünü sorğulamaq mümkün olmadı"
 
 #. TRANSLATORS: First %s is the file's path, second is the error message
 #: src/librygel-core/rygel-user-config.vala:246
 #, c-format
 msgid "Failed to load user configuration from file “%s”: %s"
-msgstr ""
+msgstr "İstifadəçi konfiqurasiyasını “%s” faylından yükləmək mümkün olmadı: %s"
 
 #: src/librygel-core/rygel-user-config.vala:299
 #, c-format
 msgid "No value available for “%s”"
-msgstr ""
+msgstr "“%s” üçün dəyər yoxdur"
 
 #: src/librygel-core/rygel-user-config.vala:370
 #, c-format
 msgid "Value of “%s” out of range"
-msgstr ""
+msgstr "“%s” dəyəri aralıqdan kənardır"
 
 #: src/librygel-db/database-cursor.vala:99
 #, c-format
 msgid "Unsupported type %s"
-msgstr "Dəstəklənməyən %s tipi"
+msgstr "Dəstəklənməyən növ: %s"
 
 #: src/librygel-db/database.vala:175
 #, c-format
 msgid "Error while opening SQLite database %s: %s"
-msgstr ""
+msgstr "%s SQLite verilənlər bazası açılarkən xəta: %s"
 
 #: src/librygel-db/database.vala:306
 #, c-format
 msgid "Failed to roll back transaction: %s"
-msgstr ""
+msgstr "Tranzaksiyanı geri qaytarmaq mümkün olmadı: %s"
 
 #: src/librygel-renderer-gst/rygel-playbin-player.vala:370
-msgid ""
-"Your GStreamer installation seems to be missing the “playbin3” element. The "
-"Rygel GStreamer renderer implementation cannot work without it"
-msgstr ""
+msgid "Your GStreamer installation seems to be missing the “playbin3” element. The Rygel GStreamer renderer implementation cannot work without it"
+msgstr "GStreamer quraşdırmanızda “playbin3” elementi yoxdur. Rygel-in GStreamer göstəricisi onsuz işləyə bilməz"
 
-#: src/librygel-renderer/rygel-av-transport.vala:204
-#: src/librygel-renderer/rygel-rendering-control.vala:137
+#: src/librygel-renderer/rygel-av-transport.vala:204 src/librygel-renderer/rygel-rendering-control.vala:137
 msgid "Invalid InstanceID"
-msgstr ""
+msgstr "Etibarsız InstanceID"
 
 #: src/librygel-renderer/rygel-av-transport.vala:474
 msgid "Play speed not supported"
-msgstr ""
+msgstr "Oxutma sürəti dəstəklənmir"
 
-#: src/librygel-renderer/rygel-av-transport.vala:481
-#: src/librygel-renderer/rygel-av-transport.vala:499
+#: src/librygel-renderer/rygel-av-transport.vala:481 src/librygel-renderer/rygel-av-transport.vala:499
 msgid "Transition not available"
-msgstr ""
+msgstr "Keçid əlçatan deyil"
 
-#: src/librygel-renderer/rygel-av-transport.vala:529
-#: src/librygel-renderer/rygel-av-transport.vala:554
-#: src/librygel-renderer/rygel-av-transport.vala:584
+#: src/librygel-renderer/rygel-av-transport.vala:529 src/librygel-renderer/rygel-av-transport.vala:554 src/librygel-renderer/rygel-av-transport.vala:584
 msgid "Seek mode not supported"
-msgstr ""
+msgstr "Mövqe dəyişmə rejimi dəstəklənmir"
 
-#: src/librygel-renderer/rygel-av-transport.vala:535
-#: src/librygel-renderer/rygel-av-transport.vala:560
-#: src/librygel-renderer/rygel-av-transport.vala:573
-#: src/librygel-renderer/rygel-av-transport.vala:598
-#: src/librygel-renderer/rygel-av-transport.vala:610
+#: src/librygel-renderer/rygel-av-transport.vala:535 src/librygel-renderer/rygel-av-transport.vala:560 src/librygel-renderer/rygel-av-transport.vala:573 src/librygel-renderer/rygel-av-transport.vala:598 src/librygel-renderer/rygel-av-transport.vala:610
 msgid "Illegal seek target"
-msgstr ""
+msgstr "İcazəsiz mövqe hədəfi"
 
 #: src/librygel-renderer/rygel-av-transport.vala:659
 msgid "Play mode not supported"
-msgstr ""
+msgstr "Oxutma rejimi dəstəklənmir"
 
 #. FIXME: Return a more sensible error here.
-#: src/librygel-renderer/rygel-av-transport.vala:773
-#: src/librygel-renderer/rygel-av-transport.vala:779
-#: src/librygel-renderer/rygel-av-transport.vala:794
-#: src/librygel-renderer/rygel-av-transport.vala:803
-#: src/librygel-renderer/rygel-av-transport.vala:848
-#: src/librygel-renderer/rygel-av-transport.vala:875
-#: src/librygel-renderer/rygel-av-transport.vala:910
+#: src/librygel-renderer/rygel-av-transport.vala:773 src/librygel-renderer/rygel-av-transport.vala:779 src/librygel-renderer/rygel-av-transport.vala:794 src/librygel-renderer/rygel-av-transport.vala:803 src/librygel-renderer/rygel-av-transport.vala:848 src/librygel-renderer/rygel-av-transport.vala:875 src/librygel-renderer/rygel-av-transport.vala:910
 msgid "Resource not found"
-msgstr ""
+msgstr "Resurs tapılmadı"
 
 #: src/librygel-renderer/rygel-av-transport.vala:792
 #, c-format
 msgid "Problem parsing playlist: %s"
-msgstr ""
+msgstr "Pleylist təhlil edilərkən problem: %s"
 
 #. TRANSLATORS: first %s is a URI, the second an explanaition of
 #. the error
 #: src/librygel-renderer/rygel-av-transport.vala:845
 #, c-format
 msgid "Failed to access resource at %s: Address family mismatch."
-msgstr ""
+msgstr "%s ünvanındakı resursa müraciət mümkün olmadı: ünvan ailəsi uyğun gəlmir."
 
 #. TRANSLATORS: first %s is a URI, the second an explanaition of
 #. the error
-#: src/librygel-renderer/rygel-av-transport.vala:871
-#: src/librygel-renderer/rygel-av-transport.vala:906
+#: src/librygel-renderer/rygel-av-transport.vala:871 src/librygel-renderer/rygel-av-transport.vala:906
 #, c-format
 msgid "Failed to access resource at %s: %s"
-msgstr ""
+msgstr "%s ünvanındakı resursa müraciət mümkün olmadı: %s"
 
 #: src/librygel-renderer/rygel-av-transport.vala:887
 msgid "Illegal MIME-type"
-msgstr ""
+msgstr "İcazəsiz MIME növü"
 
 #: src/librygel-renderer/rygel-rendering-control.vala:168
 msgid "Invalid Name"
-msgstr ""
+msgstr "Etibarsız ad"
 
 #: src/librygel-renderer/rygel-rendering-control.vala:182
 msgid "Invalid Channel"
 msgstr "Etibarsız kanal"
 
-#: src/librygel-renderer/rygel-rendering-control.vala:218
-#: src/librygel-renderer/rygel-rendering-control.vala:260
-#: src/librygel-renderer/rygel-rendering-control.vala:269
+#: src/librygel-renderer/rygel-rendering-control.vala:218 src/librygel-renderer/rygel-rendering-control.vala:260 src/librygel-renderer/rygel-rendering-control.vala:269
 msgid "Action Failed"
-msgstr ""
+msgstr "Gedişat uğursuz oldu"
 
 #: src/librygel-server/rygel-browse.vala:63
 msgid "Invalid Arguments"
-msgstr ""
+msgstr "Etibarsız arqumentlər"
 
 #: src/librygel-server/rygel-browse.vala:94
 msgid "Cannot browse children on item"
-msgstr ""
+msgstr "Elementin alt elementlərinə baxmaq olmur"
 
 #: src/librygel-server/rygel-browse.vala:134
 #, c-format
 msgid "Failed to browse “%s”: %s\n"
-msgstr ""
+msgstr "“%s” obyektinə baxmaq mümkün olmadı: %s\n"
 
 #: src/librygel-server/rygel-client-hacks.vala:151
 msgid "Not Applicable"
-msgstr ""
+msgstr "Tətbiq olunmur"
 
 #: src/librygel-server/rygel-content-directory.vala:639
 msgid "No such file transfer"
-msgstr ""
+msgstr "Belə fayl köçürməsi yoxdur"
 
 #: src/librygel-server/rygel-dbus-thumbnailer.vala:116
 msgid "No D-Bus thumbnailer service available"
-msgstr ""
+msgstr "D-Bus miniatür xidməti yoxdur"
 
 #: src/librygel-server/rygel-http-byte-seek-request.vala:116
 #, c-format
 msgid "Range end value %lld is smaller than range start value %lld: '%s'"
-msgstr ""
+msgstr "Aralığın son dəyəri %lld başlanğıc dəyəri %lld-dən kiçikdir: '%s'"
 
 #: src/librygel-server/rygel-http-get.vala:53
 msgid "Invalid Request (only GET and HEAD supported)"
-msgstr ""
+msgstr "Etibarsız sorğu (yalnız GET və HEAD dəstəklənir)"
 
 #: src/librygel-server/rygel-http-get.vala:61
 msgid " must be 1"
-msgstr ""
+msgstr " 1 olmalıdır"
 
 #: src/librygel-server/rygel-http-get.vala:91
 #, c-format
 msgid "%s transfer mode not supported for '%s'"
-msgstr ""
+msgstr "%s köçürmə rejimi '%s' üçün dəstəklənmir"
 
 #: src/librygel-server/rygel-http-item-uri.vala:152
 #, c-format
 msgid "Invalid URI “%s”"
-msgstr ""
+msgstr "Etibarsız URI “%s”"
 
 #: src/librygel-server/rygel-http-item-uri.vala:192
 msgid "Not found"
-msgstr ""
+msgstr "Tapılmadı"
 
-#: src/librygel-server/rygel-http-post.vala:64
-#: src/librygel-server/rygel-import-resource.vala:228
+#: src/librygel-server/rygel-http-post.vala:64 src/librygel-server/rygel-import-resource.vala:228
 #, c-format
 msgid "Pushing data to non-empty item “%s” not allowed"
-msgstr ""
+msgstr "Verilənləri boş olmayan “%s” elementinə göndərməyə icazə verilmir"
 
 #: src/librygel-server/rygel-http-post.vala:72
 #, c-format
 msgid "No writable URI for %s available"
-msgstr ""
+msgstr "%s üçün yazıla bilən URI yoxdur"
 
 #. translators: Dotfile is the filename with prefix "."
 #: src/librygel-server/rygel-http-post.vala:187
 #, c-format
 msgid "Failed to move dotfile %s: %s"
-msgstr ""
+msgstr "%s gizli faylını köçürmək mümkün olmadı: %s"
 
 #: src/librygel-server/rygel-http-request.vala:104
 #, c-format
 msgid "Requested item “%s” not found"
-msgstr ""
+msgstr "Sorğulanan “%s” elementi tapılmadı"
 
 #: src/librygel-server/rygel-http-resource-handler.vala:91
 #, c-format
 msgid "Couldn’t create data source for %s"
-msgstr ""
+msgstr "%s üçün verilənlər mənbəyi yaratmaq mümkün olmadı"
 
 #: src/librygel-server/rygel-import-resource.vala:123
 #, c-format
 msgid "Failed to get original URI for “%s”: %s"
-msgstr ""
+msgstr "“%s” üçün orijinal URI-ni almaq mümkün olmadı: %s"
 
 #: src/librygel-server/rygel-import-resource.vala:223
 #, c-format
 msgid "URI “%s” invalid for importing contents to"
-msgstr ""
+msgstr "“%s” URI-si məzmunun idxalı üçün etibarsızdır"
 
 #: src/librygel-server/rygel-import-resource.vala:250
 #, c-format
 msgid "Failed to import file from %s: %s"
-msgstr ""
+msgstr "Faylı %s ünvanından idxal etmək mümkün olmadı: %s"
 
 #. Sorry we can't do anything without the ID
 #: src/librygel-server/rygel-item-destroyer.vala:53
 msgid "ContainerID missing"
-msgstr ""
+msgstr "ContainerID çatışmır"
 
 #: src/librygel-server/rygel-item-destroyer.vala:60
 #, c-format
 msgid "Successfully destroyed object “%s”"
-msgstr ""
+msgstr "“%s” obyekti uğurla məhv edildi"
 
 #: src/librygel-server/rygel-item-destroyer.vala:68
 #, c-format
 msgid "Failed to destroy object “%s”: %s"
-msgstr ""
+msgstr "“%s” obyektini məhv etmək mümkün olmadı: %s"
 
-#: src/librygel-server/rygel-item-destroyer.vala:105
-#: src/librygel-server/rygel-item-updater.vala:283
-#: src/librygel-server/rygel-media-query-action.vala:194
-#: src/librygel-server/rygel-reference-creator.vala:68
-#: src/librygel-server/rygel-reference-creator.vala:115
+#: src/librygel-server/rygel-item-destroyer.vala:105 src/librygel-server/rygel-item-updater.vala:283 src/librygel-server/rygel-media-query-action.vala:194 src/librygel-server/rygel-reference-creator.vala:68 src/librygel-server/rygel-reference-creator.vala:115
 msgid "No such object"
-msgstr ""
+msgstr "Belə obyekt yoxdur"
 
 #: src/librygel-server/rygel-item-destroyer.vala:108
 #, c-format
 msgid "Removal of object %s not allowed"
-msgstr ""
+msgstr "%s obyektini silməyə icazə verilmir"
 
 #: src/librygel-server/rygel-item-destroyer.vala:111
 #, c-format
 msgid "Object removal from %s not allowed"
-msgstr ""
+msgstr "%s daxilindən obyekt silməyə icazə verilmir"
 
 #. Sorry we can't do anything without the ID
 #: src/librygel-server/rygel-item-updater.vala:74
 msgid "Object ID missing"
-msgstr ""
+msgstr "Obyekt ID-si çatışmır"
 
 #: src/librygel-server/rygel-item-updater.vala:81
 #, c-format
 msgid "Successfully updated object “%s”"
-msgstr ""
+msgstr "“%s” obyekti uğurla yeniləndi"
 
 #: src/librygel-server/rygel-item-updater.vala:89
 #, c-format
 msgid "Failed to update object “%s”: %s"
-msgstr ""
+msgstr "“%s” obyektini yeniləmək mümkün olmadı: %s"
 
-#: src/librygel-server/rygel-item-updater.vala:162
-#: src/librygel-server/rygel-object-creator.vala:614
+#: src/librygel-server/rygel-item-updater.vala:162 src/librygel-server/rygel-object-creator.vala:614
 #, c-format
 msgid "Invalid date format: %s"
-msgstr ""
+msgstr "Etibarsız tarix formatı: %s"
 
-#: src/librygel-server/rygel-item-updater.vala:171
-#: src/librygel-server/rygel-object-creator.vala:623
+#: src/librygel-server/rygel-item-updater.vala:171 src/librygel-server/rygel-object-creator.vala:623
 #, c-format
 msgid "Invalid date: %s"
-msgstr ""
+msgstr "Etibarsız tarix: %s"
 
 #: src/librygel-server/rygel-item-updater.vala:256
 msgid "Bad current tag value."
-msgstr ""
+msgstr "Cari etiket dəyəri yanlışdır."
 
 #: src/librygel-server/rygel-item-updater.vala:260
 msgid "Bad new tag value."
-msgstr ""
+msgstr "Yeni etiket dəyəri yanlışdır."
 
 #: src/librygel-server/rygel-item-updater.vala:263
 msgid "Tried to delete required tag."
-msgstr ""
+msgstr "Məcburi etiketi silməyə cəhd edildi."
 
 #: src/librygel-server/rygel-item-updater.vala:266
 msgid "Tried to change read-only property."
-msgstr ""
+msgstr "Yalnız oxunan xüsusiyyəti dəyişməyə cəhd edildi."
 
 #: src/librygel-server/rygel-item-updater.vala:269
 msgid "Parameter count mismatch."
-msgstr ""
+msgstr "Parametrlərin sayı uyğun gəlmir."
 
 #: src/librygel-server/rygel-item-updater.vala:272
 msgid "Unknown error."
-msgstr ""
+msgstr "Naməlum xəta."
 
 #: src/librygel-server/rygel-item-updater.vala:285
 #, c-format
 msgid "Metadata modification of object %s not allowed"
-msgstr ""
+msgstr "%s obyektinin metaməlumatlarını dəyişməyə icazə verilmir"
 
 #: src/librygel-server/rygel-item-updater.vala:290
 #, c-format
-msgid ""
-"Metadata modification of object %s being a child of restricted object %s not "
-"allowed"
-msgstr ""
+msgid "Metadata modification of object %s being a child of restricted object %s not allowed"
+msgstr "%s obyektinin metaməlumatlarını dəyişməyə icazə verilmir, çünki o, məhdudlaşdırılmış %s obyektinin alt obyektidir"
 
-#: src/librygel-server/rygel-m3u-playlist.vala:67
-#: src/librygel-server/rygel-m3u-playlist.vala:70
+#: src/librygel-server/rygel-m3u-playlist.vala:67 src/librygel-server/rygel-m3u-playlist.vala:70
 msgid "Unknown"
-msgstr ""
+msgstr "Naməlum"
 
 #: src/librygel-server/rygel-media-art-store.vala:111
 #, c-format
 msgid "Failed to add album art for %s: %s"
-msgstr ""
+msgstr "%s üçün albom üzlüyü əlavə etmək mümkün olmadı: %s"
 
 #: src/librygel-server/rygel-media-art-store.vala:125
 #, c-format
 msgid "Failed to find media art for %s: %s"
-msgstr ""
+msgstr "%s üçün media üzlüyü tapmaq mümkün olmadı: %s"
 
 #: src/librygel-server/rygel-media-container.vala:67
 msgid "Seeking not supported"
-msgstr ""
+msgstr "Mövqe dəyişmə dəstəklənmir"
 
 #: src/librygel-server/rygel-media-container.vala:72
 msgid "Speed not supported"
-msgstr ""
+msgstr "Sürət dəstəklənmir"
 
 #: src/librygel-server/rygel-media-container.vala:123
 msgid "Failed to generate playlist"
-msgstr ""
+msgstr "Pleylist yaratmaq mümkün olmadı"
 
 #: src/librygel-server/rygel-media-container.vala:472
 #, c-format
 msgid "Unknown MediaContainer resource: %s"
-msgstr ""
+msgstr "Naməlum MediaContainer resursu: %s"
 
 #: src/librygel-server/rygel-media-engine.vala:63
 msgid "No media engine found."
-msgstr ""
+msgstr "Media mühərriki tapılmadı."
 
 #: src/librygel-server/rygel-media-engine.vala:75
 msgid "MediaEngine.init was not called. Cannot continue."
-msgstr ""
+msgstr "MediaEngine.init çağırılmayıb. Davam etmək olmur."
 
-#: src/librygel-server/rygel-media-file-item.vala:177
-#: src/librygel-server/rygel-video-item.vala:242
+#: src/librygel-server/rygel-media-file-item.vala:177 src/librygel-server/rygel-video-item.vala:242
 #, c-format
 msgid "Could not determine protocol for URI %s"
-msgstr ""
+msgstr "%s URI-si üçün protokolu müəyyən etmək mümkün olmadı"
 
 #: src/librygel-server/rygel-media-object.vala:284
 #, c-format
 msgid "Could not determine protocol for %s"
-msgstr ""
+msgstr "%s üçün protokolu müəyyən etmək mümkün olmadı"
 
 #: src/librygel-server/rygel-media-object.vala:491
 #, c-format
 msgid "Bad URI: %s"
-msgstr ""
+msgstr "Yanlış URI: %s"
 
 #: src/librygel-server/rygel-media-query-action.vala:100
 msgid "Invalid number of arguments"
-msgstr ""
+msgstr "Arqumentlərin sayı etibarsızdır"
 
 #. Sorry we can't do anything without ObjectID
 #: src/librygel-server/rygel-media-query-action.vala:122
 msgid "ObjectID argument missing"
-msgstr ""
+msgstr "ObjectID arqumenti çatışmır"
 
 #: src/librygel-server/rygel-media-query-action.vala:127
 msgid "Invalid range"
@@ -680,344 +585,327 @@ msgstr "Etibarsız aralıq"
 
 #: src/librygel-server/rygel-media-query-action.vala:131
 msgid "Missing filter"
-msgstr ""
+msgstr "Süzgəc çatışmır"
 
-#: src/librygel-server/rygel-media-query-action.vala:197
-#: src/librygel-server/rygel-object-creator.vala:414
+#: src/librygel-server/rygel-media-query-action.vala:197 src/librygel-server/rygel-object-creator.vala:414
 msgid "No such container"
-msgstr ""
+msgstr "Belə konteyner yoxdur"
 
 #: src/librygel-server/rygel-object-creator.vala:150
 msgid "upnp:createClass value not supported"
-msgstr ""
+msgstr "upnp:createClass dəyəri dəstəklənmir"
 
 #: src/librygel-server/rygel-object-creator.vala:193
 msgid "“Elements” argument missing."
-msgstr ""
+msgstr "“Elements” arqumenti çatışmır."
 
 #: src/librygel-server/rygel-object-creator.vala:196
 msgid "Comments not allowed in XML"
-msgstr ""
+msgstr "XML-də şərhlərə icazə verilmir"
 
 #. Sorry we can't do anything without ContainerID
 #: src/librygel-server/rygel-object-creator.vala:202
 msgid "Missing ContainerID argument"
-msgstr ""
+msgstr "ContainerID arqumenti çatışmır"
 
 #: src/librygel-server/rygel-object-creator.vala:226
 #, c-format
 msgid "No objects in DIDL-Lite from client: “%s”"
-msgstr ""
+msgstr "Müştəridən gələn DIDL-Lite daxilində obyekt yoxdur: “%s”"
 
 #: src/librygel-server/rygel-object-creator.vala:233
 msgid "@id must be set to \"\" in CreateObject call"
-msgstr ""
+msgstr "CreateObject çağırışında @id \"\" olaraq təyin edilməlidir"
 
 #: src/librygel-server/rygel-object-creator.vala:238
 msgid "dc:title must not be empty in CreateObject call"
-msgstr ""
+msgstr "CreateObject çağırışında dc:title boş olmamalıdır"
 
 #: src/librygel-server/rygel-object-creator.vala:249
 msgid "Flags that must not be set were found in “dlnaManaged”"
-msgstr ""
+msgstr "“dlnaManaged” daxilində təyin edilməməli olan bayraqlar tapıldı"
 
 #: src/librygel-server/rygel-object-creator.vala:257
 msgid "Invalid upnp:class given in CreateObject"
-msgstr ""
+msgstr "CreateObject daxilində etibarsız upnp:class verilib"
 
 #: src/librygel-server/rygel-object-creator.vala:261
 msgid "Object is missing the @restricted attribute"
-msgstr ""
+msgstr "Obyektdə @restricted atributu çatışmır"
 
 #: src/librygel-server/rygel-object-creator.vala:268
 msgid "Cannot create restricted item"
-msgstr ""
+msgstr "Məhdudlaşdırılmış element yaratmaq olmur"
 
 #: src/librygel-server/rygel-object-creator.vala:385
 #, c-format
 msgid "UPnP class “%s” not supported"
-msgstr ""
+msgstr "“%s” UPnP sinfi dəstəklənmir"
 
-#: src/librygel-server/rygel-object-creator.vala:419
-#: src/librygel-server/rygel-object-creator.vala:431
-#: src/librygel-server/rygel-object-creator.vala:721
-#: src/librygel-server/rygel-reference-creator.vala:118
+#: src/librygel-server/rygel-object-creator.vala:419 src/librygel-server/rygel-object-creator.vala:431 src/librygel-server/rygel-object-creator.vala:721 src/librygel-server/rygel-reference-creator.vala:118
 #, c-format
 msgid "Object creation in %s not allowed"
-msgstr ""
+msgstr "%s daxilində obyekt yaratmağa icazə verilmir"
 
 #: src/librygel-server/rygel-object-creator.vala:476
 #, c-format
 msgid "Failed to create item under “%s”: %s"
-msgstr ""
+msgstr "“%s” altında element yaratmaq mümkün olmadı: %s"
 
 #: src/librygel-server/rygel-object-creator.vala:552
 #, c-format
 msgid "DLNA profile “%s” not supported"
-msgstr ""
+msgstr "“%s” DLNA profili dəstəklənmir"
 
 #: src/librygel-server/rygel-object-creator.vala:656
 #, c-format
 msgid "Cannot create object of class “%s”: Not supported"
-msgstr ""
+msgstr "“%s” sinfindən obyekt yaratmaq olmur: dəstəklənmir"
 
 #: src/librygel-server/rygel-object-creator.vala:752
 #, c-format
-msgid ""
-"Error from container “%s” on trying to find the newly added child object "
-"“%s” in it: %s"
-msgstr ""
+msgid "Error from container “%s” on trying to find the newly added child object “%s” in it: %s"
+msgstr "“%s” konteynerində yeni əlavə edilmiş “%s” alt obyekti axtarılarkən xəta: %s"
 
 #: src/librygel-server/rygel-reference-creator.vala:50
 msgid "“ContainerID” agument missing."
-msgstr ""
+msgstr "“ContainerID” arqumenti çatışmır."
 
 #: src/librygel-server/rygel-reference-creator.vala:55
 msgid "“ObjectID” argument missing."
-msgstr ""
+msgstr "“ObjectID” arqumenti çatışmır."
 
 #: src/librygel-server/rygel-reference-creator.vala:86
 #, c-format
 msgid "Failed to create object under “%s”: %s"
-msgstr ""
+msgstr "“%s” altında obyekt yaratmaq mümkün olmadı: %s"
 
 #: src/librygel-server/rygel-search.vala:70
 msgid "Invalid search criteria given"
-msgstr ""
+msgstr "Etibarsız axtarış meyarı verilib"
 
 #: src/librygel-server/rygel-search.vala:94
 #, c-format
 msgid "Failed to search in “%s”: %s"
-msgstr ""
+msgstr "“%s” daxilində axtarmaq mümkün olmadı: %s"
 
-#: src/librygel-server/rygel-subtitle-manager.vala:49
-#: src/librygel-server/rygel-subtitle-manager.vala:96
+#: src/librygel-server/rygel-subtitle-manager.vala:49 src/librygel-server/rygel-subtitle-manager.vala:96
 msgid "No subtitle available"
-msgstr ""
+msgstr "Altyazı yoxdur"
 
 #: src/librygel-server/rygel-thumbnailer.vala:61
 #, c-format
 msgid "No thumbnailer available: %s"
-msgstr ""
+msgstr "Miniatür yaradıcısı yoxdur: %s"
 
 #: src/librygel-server/rygel-thumbnailer.vala:74
 msgid "Thumbnailing not supported"
-msgstr ""
+msgstr "Miniatür yaratma dəstəklənmir"
 
 #. Thumbnailing failed previously, so there's no current thumbnail
 #. and it doesn't make any sense to request one.
-#: src/librygel-server/rygel-thumbnailer.vala:88
-#: src/librygel-server/rygel-thumbnailer.vala:102
-#: src/librygel-server/rygel-thumbnailer.vala:113
+#: src/librygel-server/rygel-thumbnailer.vala:88 src/librygel-server/rygel-thumbnailer.vala:102 src/librygel-server/rygel-thumbnailer.vala:113
 msgid "No thumbnail available"
-msgstr ""
+msgstr "Miniatür yoxdur"
 
 #: src/librygel-server/rygel-thumbnailer.vala:97
 msgid "No thumbnail available. Generation requested."
-msgstr ""
+msgstr "Miniatür yoxdur. Yaradılması tələb edildi."
 
 #: src/librygel-server/rygel-thumbnailer.vala:132
 msgid "No D-Bus thumbnailer available"
-msgstr ""
+msgstr "D-Bus miniatür yaradıcısı yoxdur"
 
 #: src/media-engines/gstreamer/rygel-gst-data-source.vala:46
 #, c-format
 msgid "Could not create GstElement for URI %s"
-msgstr ""
+msgstr "%s URI-si üçün GstElement yaratmaq mümkün olmadı"
 
-#: src/media-engines/gstreamer/rygel-gst-data-source.vala:78
-#: src/media-engines/simple/rygel-simple-data-source.vala:84
+#: src/media-engines/gstreamer/rygel-gst-data-source.vala:78 src/media-engines/simple/rygel-simple-data-source.vala:84
 msgid "Playspeed not supported"
-msgstr ""
+msgstr "Oxutma sürəti dəstəklənmir"
 
 #. Unknown/unsupported seek type
 #: src/media-engines/gstreamer/rygel-gst-data-source.vala:108
 #, c-format
 msgid "HTTPSeekRequest type %s unsupported"
-msgstr ""
+msgstr "%s HTTPSeekRequest növü dəstəklənmir"
 
 #: src/media-engines/gstreamer/rygel-gst-data-source.vala:152
 msgid "Failed to create pipeline"
-msgstr ""
+msgstr "Emal zənciri yaratmaq mümkün olmadı"
 
 #. static pads? easy!
-#: src/media-engines/gstreamer/rygel-gst-data-source.vala:163
-#: src/media-engines/gstreamer/rygel-gst-data-source.vala:184
+#: src/media-engines/gstreamer/rygel-gst-data-source.vala:163 src/media-engines/gstreamer/rygel-gst-data-source.vala:184
 #, c-format
 msgid "Failed to link %s to %s"
-msgstr ""
+msgstr "%s elementini %s elementinə bağlamaq mümkün olmadı"
 
 #: src/media-engines/gstreamer/rygel-gst-data-source.vala:198
 #, c-format
 msgid "Failed to link pad %s to %s"
-msgstr ""
+msgstr "%s birləşmə nöqtəsini %s elementinə bağlamaq mümkün olmadı"
 
 #: src/media-engines/gstreamer/rygel-gst-data-source.vala:263
 #, c-format
 msgid "Error from pipeline %s: %s"
-msgstr ""
+msgstr "%s emal zəncirindən xəta: %s"
 
 #: src/media-engines/gstreamer/rygel-gst-data-source.vala:270
 #, c-format
 msgid "Warning from pipeline %s: %s"
-msgstr ""
+msgstr "%s emal zəncirindən xəbərdarlıq: %s"
 
 #: src/media-engines/gstreamer/rygel-gst-data-source.vala:323
 msgid "Unsupported seek type"
-msgstr ""
+msgstr "Dəstəklənməyən mövqe dəyişmə növü"
 
 #: src/media-engines/gstreamer/rygel-gst-data-source.vala:340
 #, c-format
 msgid "Failed to seek to offsets %lld:%lld"
-msgstr ""
+msgstr "%lld:%lld mövqelərinə keçmək mümkün olmadı"
 
 #: src/media-engines/gstreamer/rygel-gst-data-source.vala:342
 msgid "Failed to seek"
-msgstr ""
+msgstr "Mövqeyi dəyişmək mümkün olmadı"
 
 #: src/media-engines/gstreamer/rygel-gst-media-engine.vala:131
 #, c-format
 msgid "Invalid URI without prefix: %s"
-msgstr ""
+msgstr "Prefiksi olmayan etibarsız URI: %s"
 
 #: src/media-engines/gstreamer/rygel-gst-media-engine.vala:142
 #, c-format
 msgid "Can’t process URI %s with protocol %s"
-msgstr ""
+msgstr "%s URI-sini %s protokolu ilə emal etmək olmur"
 
 #: src/media-engines/gstreamer/rygel-gst-media-engine.vala:247
 #, c-format
 msgid "Failed to create GStreamer data source for %s: %s"
-msgstr ""
+msgstr "%s üçün GStreamer verilənlər mənbəyi yaratmaq mümkün olmadı: %s"
 
 #: src/media-engines/gstreamer/rygel-gst-transcoding-data-source.vala:29
-msgid ""
-"Could not create a transcoder configuration. Your GStreamer installation "
-"might be missing a plug-in"
-msgstr ""
+msgid "Could not create a transcoder configuration. Your GStreamer installation might be missing a plug-in"
+msgstr "Yenidən kodlayıcı konfiqurasiyası yaratmaq mümkün olmadı. GStreamer quraşdırmanızda plagin çatışmaya bilər"
 
 #: src/media-engines/gstreamer/rygel-gst-utils.vala:39
 #, c-format
 msgid "Required element %s missing"
-msgstr ""
+msgstr "Tələb olunan %s elementi çatışmır"
 
 #: src/media-engines/gstreamer/rygel-gst-utils.vala:58
 msgid "GStreamer element “dvdreadsrc” not found. DVD support does not work"
-msgstr ""
+msgstr "“dvdreadsrc” GStreamer elementi tapılmadı. DVD dəstəyi işləmir"
 
 #: src/media-engines/simple/rygel-simple-data-source.vala:64
 msgid "Only byte-based seek supported"
-msgstr ""
+msgstr "Yalnız bayta əsaslanan mövqe dəyişmə dəstəklənir"
 
-#: src/media-engines/simple/rygel-simple-media-engine.vala:57
-#: src/media-engines/simple/rygel-simple-media-engine.vala:99
+#: src/media-engines/simple/rygel-simple-media-engine.vala:57 src/media-engines/simple/rygel-simple-media-engine.vala:99
 msgid "Can only process file-based MediaObjects (MediaFileItems)"
-msgstr ""
+msgstr "Yalnız fayla əsaslanan MediaObject-ləri (MediaFileItem) emal etmək olar"
 
-#: src/plugins/external/rygel-external-plugin-factory.vala:35
-#: src/plugins/mpris/rygel-mpris-plugin-factory.vala:35
+#: src/plugins/external/rygel-external-plugin-factory.vala:35 src/plugins/mpris/rygel-mpris-plugin-factory.vala:35
 #, c-format
 msgid "Module “%s” could not connect to D-Bus session bus. Ignoring…"
-msgstr ""
+msgstr "“%s” modulu D-Bus seans şininə qoşula bilmədi. Nəzərə alınmır…"
 
 #: src/plugins/external/rygel-external-variant-util.vala:23
 #, c-format
 msgid "External provider %s did not provide mandatory property “%s”"
-msgstr ""
+msgstr "%s xarici təminatçısı məcburi “%s” xüsusiyyətini təqdim etmədi"
 
 #: src/plugins/media-export/rygel-media-export-dvd-container.vala:127
 #, c-format
 msgid "Title %d"
-msgstr ""
+msgstr "Başlıq %d"
 
 #: src/plugins/media-export/rygel-media-export-dvd-parser.vala:39
-msgid ""
-"Failed to find lsdvd binary in path. DVD extraction will not be available"
-msgstr ""
+msgid "Failed to find lsdvd binary in path. DVD extraction will not be available"
+msgstr "lsdvd ikili faylı yolda tapılmadı. DVD çıxarma əlçatan olmayacaq"
 
 #: src/plugins/media-export/rygel-media-export-extract.vala:73
 msgid "Invalid command received, ignoring"
-msgstr ""
+msgstr "Etibarsız əmr alındı, nəzərə alınmır"
 
 #: src/plugins/media-export/rygel-media-export-extract.vala:90
 #, c-format
 msgid "Failed to discover URI %s: %s"
-msgstr ""
+msgstr "%s URI-sini aşkarlamaq mümkün olmadı: %s"
 
 #: src/plugins/media-export/rygel-media-export-extract.vala:105
 #, c-format
 msgid "Failed to read from pipe: %s"
-msgstr ""
+msgstr "Kanaldan oxumaq mümkün olmadı: %s"
 
-#: src/plugins/media-export/rygel-media-export-extract.vala:132
-#: src/plugins/media-export/rygel-media-export-extract.vala:144
+#: src/plugins/media-export/rygel-media-export-extract.vala:132 src/plugins/media-export/rygel-media-export-extract.vala:144
 #, c-format
 msgid "Failed to send error to parent: %s"
-msgstr ""
+msgstr "Xətanı ana prosesə göndərmək mümkün olmadı: %s"
 
 #: src/plugins/media-export/rygel-media-export-extract.vala:157
 msgid "— helper binary for Rygel to extract metadata"
-msgstr ""
+msgstr "— Rygel üçün metaməlumatları çıxaran köməkçi ikili fayl"
 
 #: src/plugins/media-export/rygel-media-export-extract.vala:164
 #, c-format
 msgid "Failed to parse commandline args: %s"
-msgstr ""
+msgstr "Əmr sətri arqumentlərini təhlil etmək mümkün olmadı: %s"
 
 #: src/plugins/media-export/rygel-media-export-generic-extractor.vala:50
 #, c-format
 msgid "Failed to create media art extractor: %s"
-msgstr ""
+msgstr "Media üzlüyü çıxarıcısını yaratmaq mümkün olmadı: %s"
 
 #: src/plugins/media-export/rygel-media-export-harvester.vala:158
 #, c-format
 msgid "“%s” harvested"
-msgstr ""
+msgstr "“%s” toplandı"
 
 #: src/plugins/media-export/rygel-media-export-harvester.vala:214
 #, c-format
 msgid "Error fetching object “%s” from database: %s"
-msgstr ""
+msgstr "“%s” obyekti verilənlər bazasından alınarkən xəta: %s"
 
 #: src/plugins/media-export/rygel-media-export-harvester.vala:222
 #, c-format
 msgid "Failed to query info of a file %s: %s"
-msgstr ""
+msgstr "%s faylının məlumatını sorğulamaq mümkün olmadı: %s"
 
 #: src/plugins/media-export/rygel-media-export-harvester.vala:257
 #, c-format
 msgid "Could not find object %s or its parent. Database is inconsistent"
-msgstr ""
+msgstr "%s obyektini və ya onun ana obyektini tapmaq mümkün olmadı. Verilənlər bazası ziddiyyətlidir"
 
 #: src/plugins/media-export/rygel-media-export-harvester.vala:261
 #, c-format
 msgid "Error removing object from database: %s"
-msgstr ""
+msgstr "Obyekt verilənlər bazasından silinərkən xəta: %s"
 
 #: src/plugins/media-export/rygel-media-export-harvesting-task.vala:128
 #, c-format
 msgid "Failed to harvest file %s: %s"
-msgstr ""
+msgstr "%s faylını toplamaq mümkün olmadı: %s"
 
 #: src/plugins/media-export/rygel-media-export-harvesting-task.vala:194
 #, c-format
 msgid "Failed to query database: %s"
-msgstr ""
+msgstr "Verilənlər bazasını sorğulamaq mümkün olmadı: %s"
 
 #: src/plugins/media-export/rygel-media-export-harvesting-task.vala:275
 #, c-format
 msgid "Failed to enumerate folder “%s”: %s"
-msgstr ""
+msgstr "“%s” qovluğunu sadalamaq mümkün olmadı: %s"
 
 #: src/plugins/media-export/rygel-media-export-harvesting-task.vala:293
 #, c-format
 msgid "Failed to get children of container %s: %s"
-msgstr ""
+msgstr "%s konteynerinin alt elementlərini almaq mümkün olmadı: %s"
 
 #: src/plugins/media-export/rygel-media-export-harvesting-task.vala:352
 #, c-format
 msgid "Failed to extract meta-data for file %s"
-msgstr ""
+msgstr "%s faylının metaməlumatlarını çıxarmaq mümkün olmadı"
 
 #. error is only emitted if even the basic information extraction
 #. failed; there's not much to do here, just print the information and
@@ -1025,216 +913,210 @@ msgstr ""
 #: src/plugins/media-export/rygel-media-export-harvesting-task.vala:365
 #, c-format
 msgid "Skipping URI %s; extraction completely failed: %s"
-msgstr ""
+msgstr "%s URI-si ötürülür; çıxarma tamamilə uğursuz oldu: %s"
 
 #: src/plugins/media-export/rygel-media-export-leaf-query-container.vala:62
 #, c-format
 msgid "Failed to get child count of query container: %s"
-msgstr ""
+msgstr "Sorğu konteynerinin alt element sayını almaq mümkün olmadı: %s"
 
 #: src/plugins/media-export/rygel-media-export-media-cache-upgrader.vala:67
 #, c-format
 msgid "Failed to force reindex to fix database: %s"
-msgstr ""
+msgstr "Verilənlər bazasını düzəltmək üçün yenidən indeksləməni məcburi etmək mümkün olmadı: %s"
 
 #: src/plugins/media-export/rygel-media-export-media-cache-upgrader.vala:78
 #, c-format
 msgid "Failed to create indices: %s"
-msgstr ""
+msgstr "İndeksləri yaratmaq mümkün olmadı: %s"
 
 #: src/plugins/media-export/rygel-media-export-media-cache-upgrader.vala:97
 #, c-format
 msgid "Cannot upgrade from version %d"
-msgstr ""
+msgstr "%d versiyasından təkmilləşdirmək olmur"
 
 #: src/plugins/media-export/rygel-media-export-media-cache-upgrader.vala:117
 #, c-format
 msgid "Database upgrade to v18 failed: %s"
-msgstr ""
+msgstr "Verilənlər bazasını v18-ə təkmilləşdirmək mümkün olmadı: %s"
 
 #: src/plugins/media-export/rygel-media-export-media-cache.vala:135
 #, c-format
 msgid "Failed to add item with ID %s: %s"
-msgstr ""
+msgstr "%s ID-li elementi əlavə etmək mümkün olmadı: %s"
 
 #: src/plugins/media-export/rygel-media-export-media-cache.vala:218
 #, c-format
 msgid "Failed to get update IDs: %s"
-msgstr ""
+msgstr "Yeniləmə ID-lərini almaq mümkün olmadı: %s"
 
 #: src/plugins/media-export/rygel-media-export-media-cache.vala:401
 #, c-format
 msgid "Inconsistent database: item %s does not have parent %s"
-msgstr ""
+msgstr "Ziddiyyətli verilənlər bazası: %s elementinin %s ana elementi yoxdur"
 
 #: src/plugins/media-export/rygel-media-export-media-cache.vala:526
 msgid "Failed to get reset token"
-msgstr ""
+msgstr "Sıfırlama tokenini almaq mümkün olmadı"
 
 #: src/plugins/media-export/rygel-media-export-media-cache.vala:538
 #, c-format
 msgid "Failed to persist ServiceResetToken: %s"
-msgstr ""
+msgstr "ServiceResetToken-i yadda saxlamaq mümkün olmadı: %s"
 
 #: src/plugins/media-export/rygel-media-export-media-cache.vala:548
 #, c-format
 msgid "Failed to remove virtual folders: %s"
-msgstr ""
+msgstr "Virtual qovluqları silmək mümkün olmadı: %s"
 
 #: src/plugins/media-export/rygel-media-export-media-cache.vala:562
 #, c-format
 msgid "Failed to mark item %s as guarded (%d): %s"
-msgstr ""
+msgstr "%s elementini qorunan kimi işarələmək mümkün olmadı (%d): %s"
 
 #: src/plugins/media-export/rygel-media-export-media-cache.vala:572
 msgid "Cannot create references to containers"
-msgstr ""
+msgstr "Konteynerlərə istinad yaratmaq olmur"
 
 #: src/plugins/media-export/rygel-media-export-media-cache.vala:598
 #, c-format
 msgid "Failed to add %s to ignored files: %s"
-msgstr ""
+msgstr "%s faylını nəzərə alınmayan fayllara əlavə etmək mümkün olmadı: %s"
 
 #: src/plugins/media-export/rygel-media-export-media-cache.vala:611
 #, c-format
 msgid "Failed to get whether URI %s is ignored: %s"
-msgstr ""
+msgstr "%s URI-sinin nəzərə alınıb-alınmadığını öyrənmək mümkün olmadı: %s"
 
 #: src/plugins/media-export/rygel-media-export-media-cache.vala:627
 #, c-format
 msgid "Failed to get whether item %s is guarded: %s"
-msgstr ""
+msgstr "%s elementinin qorunub-qorunmadığını öyrənmək mümkün olmadı: %s"
 
 #: src/plugins/media-export/rygel-media-export-media-cache.vala:667
 #, c-format
-msgid ""
-"The version “%d” of the detected database is newer than our supported "
-"version “%d”"
-msgstr ""
+msgid "The version “%d” of the detected database is newer than our supported version “%d”"
+msgstr "Aşkarlanmış verilənlər bazasının “%d” versiyası dəstəklədiyimiz “%d” versiyasından yenidir"
 
 #: src/plugins/media-export/rygel-media-export-media-cache.vala:689
 msgid "Incompatible schema… cannot proceed"
-msgstr ""
+msgstr "Uyğun olmayan sxem… davam etmək olmur"
 
 #: src/plugins/media-export/rygel-media-export-media-cache.vala:695
 #, c-format
 msgid "Invalid database, cannot query sqlite_master table: %s"
-msgstr ""
+msgstr "Etibarsız verilənlər bazası, sqlite_master cədvəlini sorğulamaq olmur: %s"
 
 #: src/plugins/media-export/rygel-media-export-media-cache.vala:896
 #, c-format
 msgid "Failed to create database schema: %s"
-msgstr ""
+msgstr "Verilənlər bazası sxemini yaratmaq mümkün olmadı: %s"
 
 #: src/plugins/media-export/rygel-media-export-media-cache.vala:1234
 #, c-format
 msgid "Skipping unsupported sort field: %s"
-msgstr ""
+msgstr "Dəstəklənməyən sıralama sahəsi ötürülür: %s"
 
 #: src/plugins/media-export/rygel-media-export-metadata-extractor.vala:104
 msgid "Failed to gracefully stop the process. Using KILL"
-msgstr ""
+msgstr "Prosesi rəvan dayandırmaq mümkün olmadı. KILL istifadə olunur"
 
 #. Process exitted properly -> That shouldn't really
 #. happen
 #: src/plugins/media-export/rygel-media-export-metadata-extractor.vala:152
 #, c-format
 msgid "Process check_async failed: %s"
-msgstr ""
+msgstr "check_async prosesi uğursuz oldu: %s"
 
 #: src/plugins/media-export/rygel-media-export-metadata-extractor.vala:158
 #, c-format
 msgid "Process died while handling URI %s"
-msgstr ""
+msgstr "Proses %s URI-si emal edilərkən dayandı"
 
 #: src/plugins/media-export/rygel-media-export-metadata-extractor.vala:164
 #, c-format
 msgid "Setting up extraction subprocess failed: %s"
-msgstr ""
+msgstr "Çıxarma alt prosesini qurmaq mümkün olmadı: %s"
 
 #: src/plugins/media-export/rygel-media-export-metadata-extractor.vala:186
 #, c-format
 msgid "Received invalid string from child: %s"
-msgstr ""
+msgstr "Alt prosesdən etibarsız sətir alındı: %s"
 
 #: src/plugins/media-export/rygel-media-export-metadata-extractor.vala:193
 #, c-format
 msgid "Received ill-formed response string %s from child…"
-msgstr ""
+msgstr "Alt prosesdən yanlış formalı %s cavab sətri alındı…"
 
 #. No error signalling, this was done in the part that called
 #. cancel
 #: src/plugins/media-export/rygel-media-export-metadata-extractor.vala:243
 #, c-format
 msgid "Read from child failed: %s"
-msgstr ""
+msgstr "Alt prosesdən oxumaq mümkün olmadı: %s"
 
 #: src/plugins/media-export/rygel-media-export-metadata-extractor.vala:270
 #, c-format
 msgid "Failed to send command to child: %s"
-msgstr ""
+msgstr "Əmri alt prosesə göndərmək mümkün olmadı: %s"
 
-#: src/plugins/media-export/rygel-media-export-node-query-container.vala:63
-#: src/plugins/media-export/rygel-media-export-root-container.vala:33
+#: src/plugins/media-export/rygel-media-export-node-query-container.vala:63 src/plugins/media-export/rygel-media-export-root-container.vala:33
 msgid "All"
 msgstr "Hamısı"
 
 #: src/plugins/media-export/rygel-media-export-node-query-container.vala:93
 #, c-format
 msgid "Failed to get child count: %s"
-msgstr ""
+msgstr "Alt elementlərin sayını almaq mümkün olmadı: %s"
 
-#: src/plugins/media-export/rygel-media-export-playlist-container.vala:70
-#: src/plugins/media-export/rygel-media-export-playlist-root-container.vala:75
+#: src/plugins/media-export/rygel-media-export-playlist-container.vala:70 src/plugins/media-export/rygel-media-export-playlist-root-container.vala:75
 #, c-format
 msgid "Can’t create items in %s"
-msgstr ""
+msgstr "%s daxilində element yaratmaq olmur"
 
 #: src/plugins/media-export/rygel-media-export-playlist-container.vala:91
 #, c-format
 msgid "Can’t add containers in %s"
-msgstr ""
+msgstr "%s daxilinə konteyner əlavə etmək olmur"
 
 #: src/plugins/media-export/rygel-media-export-playlist-container.vala:99
 #, c-format
 msgid "Can’t remove containers in %s"
-msgstr ""
+msgstr "%s daxilindən konteyner silmək olmur"
 
-#: src/plugins/media-export/rygel-media-export-playlist-root-container.vala:43
-#: src/plugins/media-export/rygel-media-export-root-container.vala:612
+#: src/plugins/media-export/rygel-media-export-playlist-root-container.vala:43 src/plugins/media-export/rygel-media-export-root-container.vala:612
 msgid "Playlists"
-msgstr ""
+msgstr "Pleylistlər"
 
 #: src/plugins/media-export/rygel-media-export-playlist-root-container.vala:83
 #, c-format
 msgid "Can’t remove items in %s"
-msgstr ""
+msgstr "%s daxilindən element silmək olmur"
 
 #: src/plugins/media-export/rygel-media-export-playlist-root-container.vala:93
 #, c-format
 msgid "upnp:class not supported in %s"
-msgstr ""
+msgstr "upnp:class %s daxilində dəstəklənmir"
 
 #: src/plugins/media-export/rygel-media-export-plugin.vala:53
 #, c-format
 msgid "Failed to load plugin %s: %s"
-msgstr ""
+msgstr "%s plaginini yükləmək mümkün olmadı: %s"
 
 #: src/plugins/media-export/rygel-media-export-recursive-file-monitor.vala:36
 msgid "Will not monitor file changes"
-msgstr ""
+msgstr "Fayl dəyişiklikləri izlənilməyəcək"
 
 #. Avoid warning when file is removed in the meantime, e.g. in
 #. upload case.
 #: src/plugins/media-export/rygel-media-export-recursive-file-monitor.vala:105
 #, c-format
 msgid "Failed to setup up file monitor for %s: %s"
-msgstr ""
+msgstr "%s üçün fayl izləyicisini qurmaq mümkün olmadı: %s"
 
 #. Titles and definitions of some virtual folders,
 #. for use with QueryContainer.
-#: src/plugins/media-export/rygel-media-export-root-container.vala:32
-#: src/plugins/localsearch/localsearch-years.vala:33
+#: src/plugins/media-export/rygel-media-export-root-container.vala:32 src/plugins/localsearch/localsearch-years.vala:33
 msgid "Year"
 msgstr "İl"
 
@@ -1242,32 +1124,29 @@ msgstr "İl"
 #. for use with QueryContainer.
 #: src/plugins/media-export/rygel-media-export-root-container.vala:39
 msgid "Artist"
-msgstr ""
+msgstr "İfaçı"
 
 #: src/plugins/media-export/rygel-media-export-root-container.vala:40
 msgid "Album"
 msgstr "Albom"
 
-#: src/plugins/media-export/rygel-media-export-root-container.vala:41
-#: src/plugins/localsearch/localsearch-genre.vala:31
+#: src/plugins/media-export/rygel-media-export-root-container.vala:41 src/plugins/localsearch/localsearch-genre.vala:31
 msgid "Genre"
 msgstr "Janr"
 
 #: src/plugins/media-export/rygel-media-export-root-container.vala:56
 msgid "Files & Folders"
-msgstr ""
+msgstr "Fayllar və qovluqlar"
 
 #. translators: @REALNAME@ is substituted for user's real name and it doesn't need translation.
-#: src/plugins/media-export/rygel-media-export-root-container.vala:366
-#: src/plugins/localsearch/localsearch-plugin.vala:34
+#: src/plugins/media-export/rygel-media-export-root-container.vala:366 src/plugins/localsearch/localsearch-plugin.vala:34
 msgid "@REALNAME@’s media"
-msgstr ""
+msgstr "@REALNAME@ adlı istifadəçinin mediası"
 
-#: src/plugins/media-export/rygel-media-export-root-container.vala:457
-#: src/plugins/media-export/rygel-media-export-root-container.vala:524
+#: src/plugins/media-export/rygel-media-export-root-container.vala:457 src/plugins/media-export/rygel-media-export-root-container.vala:524
 #, c-format
 msgid "Failed to remove entry: %s"
-msgstr ""
+msgstr "Girişi silmək mümkün olmadı: %s"
 
 #: src/plugins/media-export/rygel-media-export-root-container.vala:605
 msgid "Music"
@@ -1281,86 +1160,85 @@ msgstr "Şəkillər"
 msgid "Videos"
 msgstr "Videolar"
 
-#: src/plugins/media-export/rygel-media-export-trackable-db-container.vala:56
-#: src/plugins/media-export/rygel-media-export-trackable-db-container.vala:64
+#: src/plugins/media-export/rygel-media-export-trackable-db-container.vala:56 src/plugins/media-export/rygel-media-export-trackable-db-container.vala:64
 #, c-format
 msgid "Failed to save object: %s"
-msgstr ""
+msgstr "Obyekti saxlamaq mümkün olmadı: %s"
 
 #: src/plugins/media-export/rygel-media-export-trackable-db-container.vala:79
 #, c-format
 msgid "Failed to add object: %s"
-msgstr ""
+msgstr "Obyekti əlavə etmək mümkün olmadı: %s"
 
 #: src/plugins/media-export/rygel-media-export-trackable-db-container.vala:87
 #, c-format
 msgid "Failed to remove object: %s"
-msgstr ""
+msgstr "Obyekti silmək mümkün olmadı: %s"
 
 #: src/plugins/media-export/rygel-media-export-writable-db-container.vala:108
 #, c-format
 msgid "Failed to remove file %s: %s"
-msgstr "%s faylı yığışdırıla bilmədi: %s"
+msgstr "%s faylını silmək mümkün olmadı: %s"
 
 #: src/plugins/media-export/rygel-media-export-writable-db-container.vala:120
 #, c-format
 msgid "Could not find object %d in cache"
-msgstr ""
+msgstr "%d obyektini keşdə tapmaq mümkün olmadı"
 
 #: src/plugins/mpris/rygel-mpris-plugin-factory.vala:131
 #, c-format
 msgid "MPRIS interface at %s is read-only. Ignoring."
-msgstr ""
+msgstr "%s ünvanındakı MPRIS interfeysi yalnız oxunandır. Nəzərə alınmır."
 
 #: src/plugins/playbin/rygel-playbin-plugin.vala:35
 msgid "GStreamer Player"
-msgstr ""
+msgstr "GStreamer oxuducusu"
 
 #: src/plugins/playbin/rygel-playbin-plugin.vala:43
 msgid "Could not create GStreamer player"
-msgstr ""
+msgstr "GStreamer oxuducusunu yaratmaq mümkün olmadı"
 
 #: src/plugins/localsearch/localsearch-albums.vala:31
 msgid "Albums"
-msgstr ""
+msgstr "Albomlar"
 
 #: src/plugins/localsearch/localsearch-artists.vala:31
 msgid "Artists"
-msgstr ""
+msgstr "İfaçılar"
 
 #: src/plugins/localsearch/localsearch-category-all-container.vala:56
 #, c-format
 msgid "Failed to construct URI for folder “%s”: %s"
-msgstr ""
+msgstr "“%s” qovluğu üçün URI qurmaq mümkün olmadı: %s"
 
 #: src/plugins/localsearch/localsearch-category-all-container.vala:67
 #, c-format
 msgid "Could not subscribe to LocalSearch signals: %s"
-msgstr ""
+msgstr "LocalSearch siqnallarına abunə olmaq mümkün olmadı: %s"
 
 #: src/plugins/localsearch/localsearch-category-all-container.vala:92
 msgid "Not supported"
-msgstr ""
+msgstr "Dəstəklənmir"
 
 #: src/plugins/localsearch/localsearch-metadata-container.vala:99
 #, c-format
 msgid "Error getting all values for “%s”: %s"
-msgstr ""
+msgstr "“%s” üçün bütün dəyərlər alınarkən xəta: %s"
 
 #: src/plugins/localsearch/localsearch-plugin-factory.vala:35
 #, c-format
 msgid "Failed to start LocalSearch service: %s. Plugin disabled."
-msgstr ""
+msgstr "LocalSearch xidmətini başlatmaq mümkün olmadı: %s. Plagin deaktivləşdirildi."
 
 #: src/plugins/localsearch/localsearch-root-container.vala:46
 #, c-format
 msgid "Could not connect to %s, falling back to old Tracker3 service"
-msgstr ""
+msgstr "%s xidmətinə qoşulmaq mümkün olmadı, köhnə Tracker3 xidmətinə qayıdılır"
 
 #: src/plugins/localsearch/localsearch-search-container.vala:228
 #, c-format
 msgid "Error getting item count under category “%s”: %s"
-msgstr ""
+msgstr "“%s” kateqoriyasındakı elementlərin sayı alınarkən xəta: %s"
 
 #: src/plugins/localsearch/localsearch-titles.vala:58
 msgid "Titles"
@@ -1369,64 +1247,64 @@ msgstr "Başlıqlar"
 #: src/rygel/application.vala:88
 #, c-format
 msgid "Failed to load user configuration: %s"
-msgstr ""
+msgstr "İstifadəçi konfiqurasiyasını yükləmək mümkün olmadı: %s"
 
 #: src/rygel/application.vala:125
 #, c-format
 msgid "No plugins found in %d second; giving up…"
 msgid_plural "No plugins found in %d seconds; giving up…"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d saniyə ərzində plagin tapılmadı; imtina edilir…"
+msgstr[1] "%d saniyə ərzində plagin tapılmadı; imtina edilir…"
 
 #: src/rygel/application.vala:154
 #, c-format
 msgid "Rygel v%s starting…"
-msgstr ""
+msgstr "Rygel v%s başlayır…"
 
 #: src/rygel/application.vala:202
 #, c-format
 msgid "Failed to create RootDevice for %s. Reason: %s"
-msgstr ""
+msgstr "%s üçün RootDevice yaratmaq mümkün olmadı. Səbəb: %s"
 
 #: src/rygel/application.vala:283
 #, c-format
 msgid "Failed to create root device factory: %s"
-msgstr ""
+msgstr "Kök cihaz yaradıcısını hazırlamaq mümkün olmadı: %s"
 
 #: src/rygel/rygel-acl.vala:110
 #, c-format
 msgid "Failed to query ACL: %s"
-msgstr ""
+msgstr "ACL-i sorğulamaq mümkün olmadı: %s"
 
 #: src/rygel/rygel-acl.vala:127
 #, c-format
 msgid "Error creating D-Bus proxy for ACL: %s"
-msgstr ""
+msgstr "ACL üçün D-Bus proksisi yaradılarkən xəta: %s"
 
 #: src/rygel/rygel-acl.vala:145
 msgid "No ACL fallback policy found. Using “allow”"
-msgstr ""
+msgstr "ACL ehtiyat siyasəti tapılmadı. “allow” istifadə olunur"
 
 #: src/rygel/rygel-acl.vala:147
 msgid "No ACL fallback policy found. Using “deny”"
-msgstr ""
+msgstr "ACL ehtiyat siyasəti tapılmadı. “deny” istifadə olunur"
 
 #: src/ui/rygel-preferences-dialog.vala:100
 #, c-format
 msgid "Failed to create preferences dialog: %s"
-msgstr ""
+msgstr "Seçimlər dialoq pəncərəsini yaratmaq mümkün olmadı: %s"
 
 #: src/ui/rygel-writable-user-config.vala:119
 #, c-format
 msgid "Failed to save configuration data to file “%s”: %s"
-msgstr ""
+msgstr "Konfiqurasiya verilənlərini “%s” faylına saxlamaq mümkün olmadı: %s"
 
 #: src/ui/rygel-writable-user-config.vala:214
 #, c-format
 msgid "Failed to start Rygel service: %s"
-msgstr ""
+msgstr "Rygel xidmətini başlatmaq mümkün olmadı: %s"
 
 #: src/ui/rygel-writable-user-config.vala:216
 #, c-format
 msgid "Failed to stop Rygel service: %s"
-msgstr ""
+msgstr "Rygel xidmətini dayandırmaq mümkün olmadı: %s"
