@@ -4,192 +4,91 @@
 #
 # Rūdolfs Mazurs <rudolfs.mazurs@gmail.com>, 2011.
 # Rūdofls Mazurs <rudolfs.mazurs@gmail.com>, 2011, 2012, 2013, 2014, 2016, 2017, 2020, 2022.
+# Rihards Priedītis <rprieditis@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/rygel/issues\n"
-"POT-Creation-Date: 2022-07-09 09:23+0000\n"
-"PO-Revision-Date: 2022-09-03 20:54+0300\n"
-"Last-Translator: Rūdolfs Mazurs <rudolfs.mazurs@gmail.com>\n"
-"Language-Team: Latvian <lata-l10n@googlegroups.com>\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/rygel/issues/\n"
+"POT-Creation-Date: 2026-11-25 04:14+0000\n"
+"PO-Revision-Date: 2026-12-28 17:30+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
+"Language-Team: Latvian <translation-team-lv@googlegroups.com>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 :"
-" 2);\n"
-"X-Generator: Lokalize 21.12.3\n"
+"Plural-Forms: nplurals=3; plural=(n%10==0 || (n%100>=11 && n%100<=19) ? 0 : n%10==1 && n%100!=11 ? 1 : 2);\n"
+"X-Generator: Poedit 3.10\n"
 
-#: data/rygel.desktop.in.in:3
+#: data/rygel.desktop.in:2
 msgid "Rygel"
 msgstr "Rygel"
 
-#: data/rygel.desktop.in.in:4
+#: data/rygel.desktop.in:3
 msgid "UPnP/DLNA Services"
-msgstr "UPnP/DLNA servisi"
+msgstr "UPnP/DLNA pakalpojumi"
 
-#. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
-#: data/rygel.desktop.in.in:6
+#. Translators: Search terms to find this application. Do NOT translate or
+#. localize the semicolons! The list MUST also end with a semicolon!
+#: data/rygel.desktop.in:5
 msgid "mediaserver;mediarenderer;share;audio;video;pictures;"
-msgstr ""
-"mediju serveris;mediju renderētājs;mediju attēlotājs;koplietot;audio;video;"
-"attēli;"
+msgstr "mediju serveris;mediju renderētājs;mediju attēlotājs;koplietot;audio;video;attēli;"
 
-#: data/rygel-preferences.desktop.in.in:3 data/rygel-preferences.ui:24
+#: data/rygel-preferences.desktop.in:2 data/rygel-preferences.ui:19
 msgid "Rygel Preferences"
 msgstr "Rygel iestatījumi"
 
-#: data/rygel-preferences.desktop.in.in:4
+#: data/rygel-preferences.desktop.in:3
 msgid "UPnP/DLNA Preferences"
 msgstr "UPnP/DLNA iestatījumi"
 
-#: data/rygel-preferences.ui:94
+#: data/rygel-preferences.ui:85
 msgid "Add a directory to the list of shared directories"
-msgstr "Pievieno direktoriju pie koplietoto direktoriju saraksta"
+msgstr "Pievienot mapi koplietoto mapju sarakstam"
 
-#: data/rygel-preferences.ui:95
+#: data/rygel-preferences.ui:86
 msgid "Add shared directory"
-msgstr "Pievienot koplietotu direktoriju"
+msgstr "Pievienot koplietotu mapi"
 
-#: data/rygel-preferences.ui:107
+#: data/rygel-preferences.ui:92
 msgid "Remove a directory from the list of shared directories"
-msgstr "Izņemt direktoriju no koplietoto direktoriju saraksta"
+msgstr "Noņemt mapi no koplietoto mapju saraksta"
 
-#: data/rygel-preferences.ui:108
+#: data/rygel-preferences.ui:93
 msgid "Remove shared directory"
-msgstr "Izņemt koplietotu direktoriju"
+msgstr "Noņemt koplietotu mapi"
 
-#: data/rygel-preferences.ui:153
+#: data/rygel-preferences.ui:121
 msgid "_Share media through DLNA"
-msgstr "Koplietot multimediju_s izmantojot DLNA"
+msgstr "_Koplietot multividi, izmantojot DLNA"
 
-#: data/rygel-preferences.ui:230 data/rygel-preferences.ui:231
+#: data/rygel-preferences.ui:195 data/rygel-preferences.ui:196
 msgid "Add a network interface Rygel should serve files on"
-msgstr "Pievienot tīkla saskarni, uz kuras Rygel vajadzētu pasniegt datnes"
+msgstr "Pievienot tīkla saskarni, kurā Rygel piedāvās datnes"
 
-#: data/rygel-preferences.ui:232
+#: data/rygel-preferences.ui:197
 msgid "Add network interface"
 msgstr "Pievienot tīkla saskarni"
 
-#: data/rygel-preferences.ui:245 data/rygel-preferences.ui:246
+#: data/rygel-preferences.ui:204 data/rygel-preferences.ui:205
 msgid "Remove a network interface Rygel should no longer serve files on"
-msgstr ""
-"Izņemt tīkla saskarni, uz kuras Rygel vairs nevajadzētu pasniegt datnes"
+msgstr "Noņemt tīkla saskarni, kurā Rygel vairs nepiedāvās datnes"
 
-#: data/rygel-preferences.ui:247
+#: data/rygel-preferences.ui:206
 msgid "Remove network interface"
-msgstr "Izņemt tīkla saskarni"
+msgstr "Noņemt tīkla saskarni"
 
-#: data/rygel-preferences.ui:276
+#: data/rygel-preferences.ui:222
 msgid "Networks:"
 msgstr "Tīkli:"
 
-#: data/rygel-preferences.ui:335
+#: data/rygel-preferences.ui:241
 msgid "Select folders"
-msgstr "Izvēlieties mapi"
+msgstr "Izvēlieties mapes"
 
-#: src/librygel-core/rygel-base-configuration.vala:30
-#: src/librygel-core/rygel-base-configuration.vala:35
-#: src/librygel-core/rygel-base-configuration.vala:39
-#: src/librygel-core/rygel-base-configuration.vala:43
-#: src/librygel-core/rygel-base-configuration.vala:47
-#: src/librygel-core/rygel-base-configuration.vala:51
-#: src/librygel-core/rygel-base-configuration.vala:55
-#: src/librygel-core/rygel-base-configuration.vala:59
-#: src/librygel-core/rygel-base-configuration.vala:63
-#: src/librygel-core/rygel-base-configuration.vala:67
-#: src/librygel-core/rygel-base-configuration.vala:71
-#: src/librygel-core/rygel-base-configuration.vala:75
-#: src/librygel-core/rygel-base-configuration.vala:79
-#: src/librygel-core/rygel-base-configuration.vala:83
-#: src/librygel-core/rygel-base-configuration.vala:87
-#: src/librygel-core/rygel-base-configuration.vala:93
-#: src/librygel-core/rygel-base-configuration.vala:99
-#: src/librygel-core/rygel-base-configuration.vala:107
-#: src/librygel-core/rygel-base-configuration.vala:113
-#: src/librygel-core/rygel-base-configuration.vala:119
+#: src/librygel-core/rygel-base-configuration.vala:30 src/librygel-core/rygel-base-configuration.vala:35 src/librygel-core/rygel-base-configuration.vala:39 src/librygel-core/rygel-base-configuration.vala:43 src/librygel-core/rygel-base-configuration.vala:47 src/librygel-core/rygel-base-configuration.vala:51 src/librygel-core/rygel-base-configuration.vala:55 src/librygel-core/rygel-base-configuration.vala:59 src/librygel-core/rygel-base-configuration.vala:63 src/librygel-core/rygel-base-configuration.vala:67 src/librygel-core/rygel-base-configuration.vala:71 src/librygel-core/rygel-base-configuration.vala:75 src/librygel-core/rygel-base-configuration.vala:79 src/librygel-core/rygel-base-configuration.vala:83 src/librygel-core/rygel-base-configuration.vala:87 src/librygel-core/rygel-base-configuration.vala:93 src/librygel-core/rygel-base-configuration.vala:99 src/librygel-core/rygel-base-configuration.vala:107 src/librygel-core/rygel-base-configuration.vala:113 src/librygel-core/rygel-base-configuration.vala:119
 msgid "Not implemented"
 msgstr "Nav ieviests"
-
-#: src/librygel-core/rygel-basic-management-test.vala:197
-#, c-format
-msgid "Failed to read standard output from %s: %s"
-msgstr "Neizdevās ielasīt standarta izvadi no %s: %s"
-
-#: src/librygel-core/rygel-basic-management-test.vala:225
-#, c-format
-msgid "Failed to read error output from %s: %s"
-msgstr "Neizdevās ielasīt kļūdas izvadi no %s: %s"
-
-#. / No test with the specified TestID was found
-#: src/librygel-core/rygel-basic-management.vala:158
-msgid "No Such Test"
-msgstr "Nav tāda testa"
-
-#. / TestID is valid but refers to the wrong test type
-#: src/librygel-core/rygel-basic-management.vala:166
-#: src/librygel-core/rygel-basic-management.vala:283
-#: src/librygel-core/rygel-basic-management.vala:382
-#: src/librygel-core/rygel-basic-management.vala:471
-msgid "Wrong Test Type"
-msgstr "Nepareizs testa tips"
-
-#. / TestID is valid but the test Results are not available
-#: src/librygel-core/rygel-basic-management.vala:174
-#, c-format
-msgid "Invalid Test State “%s”"
-msgstr "Nederīgs testa stāvoklis “%s”"
-
-#. / TestID is valid but the test can't be canceled
-#: src/librygel-core/rygel-basic-management.vala:180
-#, c-format
-msgid "State “%s” Precludes Cancel"
-msgstr "Stāvoklis “%s” izslēdz atcelšanu"
-
-#: src/librygel-core/rygel-basic-management.vala:213
-#: src/librygel-core/rygel-basic-management.vala:228
-#: src/librygel-core/rygel-basic-management.vala:255
-#: src/librygel-core/rygel-basic-management.vala:271
-#: src/librygel-core/rygel-basic-management.vala:328
-#: src/librygel-core/rygel-basic-management.vala:353
-#: src/librygel-core/rygel-basic-management.vala:369
-#: src/librygel-core/rygel-basic-management.vala:414
-#: src/librygel-core/rygel-basic-management.vala:441
-#: src/librygel-core/rygel-basic-management.vala:458
-#: src/librygel-core/rygel-basic-management.vala:503
-#: src/librygel-core/rygel-basic-management.vala:518
-#: src/librygel-core/rygel-basic-management.vala:533
-#: src/librygel-core/rygel-basic-management.vala:557
-#: src/librygel-core/rygel-connection-manager.vala:95
-#: src/librygel-core/rygel-connection-manager.vala:109
-#: src/librygel-core/rygel-connection-manager.vala:126
-#: src/librygel-core/rygel-energy-management.vala:223
-#: src/librygel-renderer/rygel-av-transport.vala:198
-#: src/librygel-renderer/rygel-rendering-control.vala:131
-#: src/librygel-ruih/rygel-ruih-service.vala:63
-#: src/librygel-server/rygel-content-directory.vala:261
-#: src/librygel-server/rygel-content-directory.vala:289
-#: src/librygel-server/rygel-content-directory.vala:308
-#: src/librygel-server/rygel-content-directory.vala:343
-#: src/librygel-server/rygel-content-directory.vala:372
-#: src/librygel-server/rygel-content-directory.vala:397
-#: src/librygel-server/rygel-content-directory.vala:618
-#: src/librygel-server/rygel-content-directory.vala:767
-#: src/librygel-server/rygel-media-receiver-registrar.vala:61
-msgid "Invalid argument"
-msgstr "Nederīgs parametrs"
-
-#: src/librygel-core/rygel-basic-management.vala:254
-msgid "Cannot run “Ping” action: Host is empty"
-msgstr "Nevar izpildīt “Ping” darbību: Host ir tukšs"
-
-#: src/librygel-core/rygel-basic-management.vala:352
-msgid "Cannot run “NSLookup” action: HostName is empty"
-msgstr "Nevar izpildīt “NSLookup” darbību: HostName ir tukšs"
-
-#: src/librygel-core/rygel-basic-management.vala:440
-msgid "Cannot run “Traceroute” action: Host is empty"
-msgstr "Nevar izpildīt “Traceroute” darbību: Host ir tukšs"
 
 #: src/librygel-core/rygel-cmdline-config.vala:47
 msgid "Display version number"
@@ -205,7 +104,7 @@ msgstr "Ports"
 
 #: src/librygel-core/rygel-cmdline-config.vala:53
 msgid "Disable transcoding"
-msgstr "Neļaut pārkodēt"
+msgstr "Atspējot pārkodēšanu"
 
 #: src/librygel-core/rygel-cmdline-config.vala:55
 msgid "Disallow upload"
@@ -217,9 +116,7 @@ msgstr "Neļaut dzēst"
 
 #: src/librygel-core/rygel-cmdline-config.vala:59
 msgid "Comma-separated list of domain:level pairs. See rygel(1) for details"
-msgstr ""
-"Ar komatiem atdalīts domain:level pāru saraksts. Lai uzzinātu vairāk, "
-"skatiet rygel(1)"
+msgstr "Ar komatiem atdalīts domain:level pāru saraksts. Lai uzzinātu vairāk, skatiet rygel(1)"
 
 #: src/librygel-core/rygel-cmdline-config.vala:61
 msgid "Plugin Path"
@@ -231,7 +128,7 @@ msgstr "Dziņa ceļš"
 
 #: src/librygel-core/rygel-cmdline-config.vala:66
 msgid "Disable plugin"
-msgstr "Deaktivēt spraudni"
+msgstr "Atspējot spraudni"
 
 #: src/librygel-core/rygel-cmdline-config.vala:68
 msgid "Set plugin titles"
@@ -247,40 +144,15 @@ msgstr "Lietot konfigurācijas datni, nevis lietotāja konfigurāciju"
 
 #: src/librygel-core/rygel-cmdline-config.vala:74
 msgid "Shut down remote Rygel reference"
-msgstr "Izslēgt attālināto Rygel norādi"
+msgstr "Izslēgt attālo Rygel atsauci"
 
-#: src/librygel-core/rygel-cmdline-config.vala:98
-#: src/librygel-core/rygel-cmdline-config.vala:107
-#: src/librygel-core/rygel-cmdline-config.vala:116
-#: src/librygel-core/rygel-cmdline-config.vala:125
-#: src/librygel-core/rygel-cmdline-config.vala:134
-#: src/librygel-core/rygel-cmdline-config.vala:143
-#: src/librygel-core/rygel-cmdline-config.vala:179
-#: src/librygel-core/rygel-cmdline-config.vala:192
-#: src/librygel-core/rygel-cmdline-config.vala:207
-#: src/librygel-core/rygel-cmdline-config.vala:213
-#: src/librygel-core/rygel-cmdline-config.vala:220
-#: src/librygel-core/rygel-cmdline-config.vala:224
-#: src/librygel-core/rygel-cmdline-config.vala:228
-#: src/librygel-core/rygel-cmdline-config.vala:248
-#: src/librygel-core/rygel-cmdline-config.vala:270
-#: src/librygel-core/rygel-cmdline-config.vala:274
-#: src/librygel-core/rygel-cmdline-config.vala:287
-#: src/librygel-core/rygel-environment-config.vala:100
-#: src/librygel-core/rygel-environment-config.vala:104
-#: src/librygel-core/rygel-environment-config.vala:108
-#: src/librygel-core/rygel-meta-config.vala:105
-#: src/librygel-core/rygel-meta-config.vala:125
-#: src/librygel-core/rygel-meta-config.vala:144
-#: src/librygel-core/rygel-meta-config.vala:163
-#: src/librygel-core/rygel-meta-config.vala:182
-#: src/librygel-core/rygel-meta-config.vala:201
-#: src/librygel-core/rygel-meta-config.vala:220
-#: src/librygel-core/rygel-meta-config.vala:239
-#: src/librygel-core/rygel-meta-config.vala:258
-#: src/librygel-core/rygel-meta-config.vala:277
+#: src/librygel-core/rygel-cmdline-config.vala:98 src/librygel-core/rygel-cmdline-config.vala:107 src/librygel-core/rygel-cmdline-config.vala:116 src/librygel-core/rygel-cmdline-config.vala:125 src/librygel-core/rygel-cmdline-config.vala:134 src/librygel-core/rygel-cmdline-config.vala:143 src/librygel-core/rygel-cmdline-config.vala:179 src/librygel-core/rygel-cmdline-config.vala:192 src/librygel-core/rygel-cmdline-config.vala:207 src/librygel-core/rygel-cmdline-config.vala:213 src/librygel-core/rygel-cmdline-config.vala:220 src/librygel-core/rygel-cmdline-config.vala:224 src/librygel-core/rygel-cmdline-config.vala:228 src/librygel-core/rygel-cmdline-config.vala:248 src/librygel-core/rygel-cmdline-config.vala:270 src/librygel-core/rygel-cmdline-config.vala:274 src/librygel-core/rygel-cmdline-config.vala:287 src/librygel-core/rygel-environment-config.vala:100 src/librygel-core/rygel-environment-config.vala:104 src/librygel-core/rygel-environment-config.vala:108 src/librygel-core/rygel-meta-config.vala:105 src/librygel-core/rygel-meta-config.vala:125 src/librygel-core/rygel-meta-config.vala:144 src/librygel-core/rygel-meta-config.vala:163 src/librygel-core/rygel-meta-config.vala:182 src/librygel-core/rygel-meta-config.vala:201 src/librygel-core/rygel-meta-config.vala:220 src/librygel-core/rygel-meta-config.vala:239 src/librygel-core/rygel-meta-config.vala:258 src/librygel-core/rygel-meta-config.vala:277
 msgid "No value available"
 msgstr "Nav pieejama vērtība"
+
+#: src/librygel-core/rygel-connection-manager.vala:95 src/librygel-core/rygel-connection-manager.vala:109 src/librygel-core/rygel-connection-manager.vala:126 src/librygel-renderer/rygel-av-transport.vala:198 src/librygel-renderer/rygel-rendering-control.vala:131 src/librygel-server/rygel-content-directory.vala:261 src/librygel-server/rygel-content-directory.vala:289 src/librygel-server/rygel-content-directory.vala:308 src/librygel-server/rygel-content-directory.vala:343 src/librygel-server/rygel-content-directory.vala:372 src/librygel-server/rygel-content-directory.vala:397 src/librygel-server/rygel-content-directory.vala:618 src/librygel-server/rygel-content-directory.vala:767 src/librygel-server/rygel-media-receiver-registrar.vala:61
+msgid "Invalid argument"
+msgstr "Nederīgs parametrs"
 
 #: src/librygel-core/rygel-connection-manager.vala:132
 msgid "Invalid connection reference"
@@ -289,61 +161,43 @@ msgstr "Nederīga savienojuma norāde"
 #: src/librygel-core/rygel-description-file.vala:494
 #, c-format
 msgid "Failed to write modified description to %s"
-msgstr "Neizdevās %s ierakstīt mainītos aprakstus"
-
-#: src/librygel-core/rygel-energy-management-helper.c:55
-#, c-format
-msgid "Failed to get a socket: %s"
-msgstr "Neizdevās saņemt ligzdu — %s"
-
-#: src/librygel-core/rygel-energy-management-helper.c:62
-#, c-format
-msgid "Failed to get MAC address for %s: %s"
-msgstr "Neizdevās saņemt %s MAC adresi: %s"
-
-#: src/librygel-core/rygel-energy-management-helper.c:104
-msgid "MAC and network type querying not implemented"
-msgstr "MAC un tīkla tipa vaicāšana nav ieviesta"
+msgstr "Neizdevās ierakstīt mainīto aprakstu datnē %s"
 
 #: src/librygel-core/rygel-log-handler.vala:68
 #, c-format
 msgid "Failed to get log level from configuration: %s"
-msgstr "Neizdevās saņemt reģistrēšanas līmeni no konfigurācijas: %s"
+msgstr "Neizdevās iegūt žurnalēšanas līmeni no konfigurācijas: %s"
 
 #. translators: "enabled" is part of the config key and must not be translated
 #: src/librygel-core/rygel-meta-config.vala:352
 #, c-format
 msgid "No value set for “%s/enabled”"
-msgstr "“%s/enabled” nav iestatīta vērtība"
+msgstr "„%s/enabled” nav iestatīta vērtība"
 
 #. translators: "title" is part of the config key and must not be translated
 #: src/librygel-core/rygel-meta-config.vala:371
 #, c-format
 msgid "No value set for “%s/title”"
-msgstr "“%s/title” nav iestatīta vērtība"
+msgstr "„%s/title” nav iestatīta vērtība"
 
-#: src/librygel-core/rygel-meta-config.vala:391
-#: src/librygel-core/rygel-meta-config.vala:413
-#: src/librygel-core/rygel-meta-config.vala:439
-#: src/librygel-core/rygel-meta-config.vala:461
-#: src/librygel-core/rygel-meta-config.vala:485
+#: src/librygel-core/rygel-meta-config.vala:391 src/librygel-core/rygel-meta-config.vala:413 src/librygel-core/rygel-meta-config.vala:439 src/librygel-core/rygel-meta-config.vala:461 src/librygel-core/rygel-meta-config.vala:485
 #, c-format
 msgid "No value available for “%s/%s”"
-msgstr "“%s/%s” nav pieejama vērtība"
+msgstr "„%s/%s” nav pieejama vērtība"
 
 #: src/librygel-core/rygel-plugin-information.vala:67
 msgid "[Plugin] group not found"
-msgstr "[Spraudnis] grupa nav atrasta"
+msgstr "Grupa [Plugin] nav atrasta"
 
 #: src/librygel-core/rygel-plugin-information.vala:79
 #, c-format
 msgid "Plugin module %s does not exist"
-msgstr "Spraudņa modulis %s neeksistē"
+msgstr "Spraudņa modulis %s nepastāv"
 
 #: src/librygel-core/rygel-plugin-loader.vala:89
 #, c-format
 msgid "New plugin “%s” available"
-msgstr "Ir pieejams jauns spraudnis “%s”"
+msgstr "Ir pieejams jauns spraudnis „%s”"
 
 #: src/librygel-core/rygel-plugin-loader.vala:104
 #, c-format
@@ -353,27 +207,27 @@ msgstr "Modulis %s ir jau ielādēts"
 #: src/librygel-core/rygel-plugin-loader.vala:118
 #, c-format
 msgid "Failed to load module from path “%s”: %s"
-msgstr "Neizdevās ielādēt moduli no ceļa “%s”: %s"
+msgstr "Neizdevās ielādēt moduli no ceļa „%s”: %s"
 
 #: src/librygel-core/rygel-plugin-loader.vala:128
 #, c-format
 msgid "Failed to find entry point function “%s” in “%s”: %s"
-msgstr "Neizdevās atrast ievades punktu funkcijai “%s” iekš “%s”: %s"
+msgstr "Neizdevās atrast ieejas punkta funkciju „%s” modulī „%s”: %s"
 
 #: src/librygel-core/rygel-plugin-loader.vala:156
 #, c-format
 msgid "Module '%s' conflicts with already loaded module '%s'. Skipping"
-msgstr "Modulis “%s” konfliktē ar jau ielādētu moduli “%s”. Izlaiž"
+msgstr "Modulis „%s” konfliktē ar jau ielādētu moduli „%s”. Izlaiž"
 
 #: src/librygel-core/rygel-recursive-module-loader.vala:70
 #, c-format
 msgid "Failed to open plugins folder: “%s”"
-msgstr "Neizdevās atvērt spraudņu mapi — “%s”"
+msgstr "Neizdevās atvērt spraudņu mapi — „%s”"
 
 #: src/librygel-core/rygel-recursive-module-loader.vala:160
 #, c-format
 msgid "Error listing contents of folder “%s”: %s"
-msgstr "Kļūda, uzskaitot mapes “%s” saturu — %s"
+msgstr "Kļūda, uzskaitot mapes „%s” saturu — %s"
 
 #: src/librygel-core/rygel-recursive-module-loader.vala:204
 #, c-format
@@ -383,23 +237,33 @@ msgstr "Nevarēja ielādēt spraudni — %s"
 #: src/librygel-core/rygel-recursive-module-loader.vala:231
 #, c-format
 msgid "Failed to query content type for “%s”"
-msgstr "Neizdevās vaicāt “%s” satura tipu"
+msgstr "Neizdevās vaicāt „%s” satura tipu"
+
+#: src/librygel-core/rygel-user-config.vala:225
+msgid "No configuration file found, using defaults"
+msgstr "Nav atrasta neviena konfigurācijas datne; lieto noklusējuma vērtības"
 
 #. TRANSLATORS: First %s is the file's path, second is the error message
 #: src/librygel-core/rygel-user-config.vala:246
 #, c-format
-msgid "Failed to load user configuration from file “%s”: %s"
-msgstr "Neizdevās ielādēt lietotāja konfigurāciju no datnes “%s” — %s"
+msgid "Failed to load system configuration from file “%s”: %s"
+msgstr "Neizdevās ielādēt sistēmas konfigurāciju no datnes „%s” — %s"
 
-#: src/librygel-core/rygel-user-config.vala:299
+#. TRANSLATORS: First %s is the file's path, second is the error message
+#: src/librygel-core/rygel-user-config.vala:268
+#, c-format
+msgid "Failed to load user configuration from file “%s”: %s"
+msgstr "Neizdevās ielādēt lietotāja konfigurāciju no datnes „%s” — %s"
+
+#: src/librygel-core/rygel-user-config.vala:321
 #, c-format
 msgid "No value available for “%s”"
-msgstr "“%s” nav pieejama vērtība"
+msgstr "„%s” nav pieejama vērtība"
 
-#: src/librygel-core/rygel-user-config.vala:370
+#: src/librygel-core/rygel-user-config.vala:392
 #, c-format
 msgid "Value of “%s” out of range"
-msgstr "“%s” vērtība ir ārpus apgabala"
+msgstr "„%s” vērtība ir ārpus diapazona"
 
 #: src/librygel-db/database-cursor.vala:99
 #, c-format
@@ -417,15 +281,10 @@ msgid "Failed to roll back transaction: %s"
 msgstr "Neizdevās atsaukt transakciju: %s"
 
 #: src/librygel-renderer-gst/rygel-playbin-player.vala:370
-msgid ""
-"Your GStreamer installation seems to be missing the “playbin3” element. The "
-"Rygel GStreamer renderer implementation cannot work without it"
-msgstr ""
-"Izskatās, ka GStreamer instalācijai trūkst elements “playbin3”. Bez tā nevar "
-"strādāt Rygel GStreamer attēlotājs."
+msgid "Your GStreamer installation seems to be missing the “playbin3” element. The Rygel GStreamer renderer implementation cannot work without it"
+msgstr "Izskatās, ka GStreamer instalācijai trūkst elementa „playbin3”. Bez tā Rygel GStreamer attēlotājs nevar darboties"
 
-#: src/librygel-renderer/rygel-av-transport.vala:204
-#: src/librygel-renderer/rygel-rendering-control.vala:137
+#: src/librygel-renderer/rygel-av-transport.vala:204 src/librygel-renderer/rygel-rendering-control.vala:137
 msgid "Invalid InstanceID"
 msgstr "Nederīgs InstanceID"
 
@@ -433,22 +292,15 @@ msgstr "Nederīgs InstanceID"
 msgid "Play speed not supported"
 msgstr "Atskaņošanas ātrums nav atbalstīts"
 
-#: src/librygel-renderer/rygel-av-transport.vala:481
-#: src/librygel-renderer/rygel-av-transport.vala:499
+#: src/librygel-renderer/rygel-av-transport.vala:481 src/librygel-renderer/rygel-av-transport.vala:499
 msgid "Transition not available"
 msgstr "Pāreja nav pieejama"
 
-#: src/librygel-renderer/rygel-av-transport.vala:529
-#: src/librygel-renderer/rygel-av-transport.vala:554
-#: src/librygel-renderer/rygel-av-transport.vala:584
+#: src/librygel-renderer/rygel-av-transport.vala:529 src/librygel-renderer/rygel-av-transport.vala:554 src/librygel-renderer/rygel-av-transport.vala:584
 msgid "Seek mode not supported"
 msgstr "Pozicionēšanas režīms nav atbalstīts"
 
-#: src/librygel-renderer/rygel-av-transport.vala:535
-#: src/librygel-renderer/rygel-av-transport.vala:560
-#: src/librygel-renderer/rygel-av-transport.vala:573
-#: src/librygel-renderer/rygel-av-transport.vala:598
-#: src/librygel-renderer/rygel-av-transport.vala:610
+#: src/librygel-renderer/rygel-av-transport.vala:535 src/librygel-renderer/rygel-av-transport.vala:560 src/librygel-renderer/rygel-av-transport.vala:573 src/librygel-renderer/rygel-av-transport.vala:598 src/librygel-renderer/rygel-av-transport.vala:610
 msgid "Illegal seek target"
 msgstr "Neatļauts pozicionēšanas mērķis"
 
@@ -457,29 +309,30 @@ msgid "Play mode not supported"
 msgstr "Atskaņošanas režīms nav atbalstīts"
 
 #. FIXME: Return a more sensible error here.
-#: src/librygel-renderer/rygel-av-transport.vala:773
-#: src/librygel-renderer/rygel-av-transport.vala:779
-#: src/librygel-renderer/rygel-av-transport.vala:794
-#: src/librygel-renderer/rygel-av-transport.vala:803
-#: src/librygel-renderer/rygel-av-transport.vala:863
-#: src/librygel-renderer/rygel-av-transport.vala:898
+#: src/librygel-renderer/rygel-av-transport.vala:783 src/librygel-renderer/rygel-av-transport.vala:789 src/librygel-renderer/rygel-av-transport.vala:809 src/librygel-renderer/rygel-av-transport.vala:818 src/librygel-renderer/rygel-av-transport.vala:863 src/librygel-renderer/rygel-av-transport.vala:890 src/librygel-renderer/rygel-av-transport.vala:930
 msgid "Resource not found"
 msgstr "Resurss nav atrasts"
 
-#: src/librygel-renderer/rygel-av-transport.vala:792
+#: src/librygel-renderer/rygel-av-transport.vala:807
 #, c-format
 msgid "Problem parsing playlist: %s"
-msgstr "Kļūda, analizējot repertuāru — %s"
+msgstr "Kļūda, analizējot atskaņošanas sarakstu — %s"
 
 #. TRANSLATORS: first %s is a URI, the second an explanaition of
 #. the error
-#: src/librygel-renderer/rygel-av-transport.vala:859
-#: src/librygel-renderer/rygel-av-transport.vala:894
+#: src/librygel-renderer/rygel-av-transport.vala:860
+#, c-format
+msgid "Failed to access resource at %s: Address family mismatch."
+msgstr "Neizdevās piekļūt resursam %s: adrešu saimes neatbilstība."
+
+#. TRANSLATORS: first %s is a URI, the second an explanaition of
+#. the error
+#: src/librygel-renderer/rygel-av-transport.vala:886 src/librygel-renderer/rygel-av-transport.vala:926
 #, c-format
 msgid "Failed to access resource at %s: %s"
 msgstr "Neizdevās piekļūt %s resursam: %s"
 
-#: src/librygel-renderer/rygel-av-transport.vala:875
+#: src/librygel-renderer/rygel-av-transport.vala:906
 msgid "Illegal MIME-type"
 msgstr "Neatļauts MIME tips"
 
@@ -491,61 +344,9 @@ msgstr "Nederīgs nosaukums"
 msgid "Invalid Channel"
 msgstr "Nederīgs kanāls"
 
-#: src/librygel-renderer/rygel-rendering-control.vala:218
-#: src/librygel-renderer/rygel-rendering-control.vala:260
-#: src/librygel-renderer/rygel-rendering-control.vala:269
+#: src/librygel-renderer/rygel-rendering-control.vala:218 src/librygel-renderer/rygel-rendering-control.vala:260 src/librygel-renderer/rygel-rendering-control.vala:269
 msgid "Action Failed"
 msgstr "Darbība neizdevās"
-
-#: src/librygel-ruih/rygel-ruih-icon-elem.vala:66
-#, c-format
-msgid "Unable to parse Icon data — unexpected node: %s"
-msgstr "Nevar parsēt ikonas datus — negaidīts mezgls: %s"
-
-#: src/librygel-ruih/rygel-ruih-protocol-elem.vala:42
-#, c-format
-msgid "Unable to parse Protocol data — unexpected attribute: %s"
-msgstr "Nevar parsēt protokola datus — negaidīts atribūts: %s"
-
-#: src/librygel-ruih/rygel-ruih-protocol-elem.vala:63
-#, c-format
-msgid "Unable to parse Protocol data — unexpected node: %s"
-msgstr "Nevar parsēt protokola datus — negaidīts mezgls: %s"
-
-#: src/librygel-ruih/rygel-ruih-servicemanager.vala:90
-#, c-format
-msgid "Failed to set UIList for file %s — %s"
-msgstr "Neizdevās iestatīt UIList datni %s — %s"
-
-#: src/librygel-ruih/rygel-ruih-servicemanager.vala:101
-#, c-format
-msgid "Failed to set initial UI list for file %s — %s"
-msgstr "Neizdevās iestatīt sākotnējo UI sarakstu datnei %s — %s"
-
-#: src/librygel-ruih/rygel-ruih-servicemanager.vala:105
-#, c-format
-msgid "Failed to monitor the file %s — %s"
-msgstr "Neizdevās pārraudzīt datni %s — %s"
-
-#: src/librygel-ruih/rygel-ruih-servicemanager.vala:128
-#, c-format
-msgid "Unable to parse UI list file %s"
-msgstr "Neizdevās parsēt UI saraksta datni %s"
-
-#: src/librygel-ruih/rygel-ruih-servicemanager.vala:156
-#, c-format
-msgid "Unable to parse device profile data: %s"
-msgstr "Neizdevās ierīces profila datus — %s"
-
-#: src/librygel-ruih/rygel-ruih-servicemanager.vala:255
-#, c-format
-msgid "Invalid UI filter: %s"
-msgstr "Nederīgs UI filtrs — %s"
-
-#: src/librygel-ruih/rygel-ruih-ui-elem.vala:78
-#, c-format
-msgid "Unable to parse UI data — unexpected node: %s"
-msgstr "Nevar parsēt UI datus — negaidīts mezgls: %s"
 
 #: src/librygel-server/rygel-browse.vala:63
 msgid "Invalid Arguments"
@@ -553,29 +354,29 @@ msgstr "Nederīgi parametri"
 
 #: src/librygel-server/rygel-browse.vala:94
 msgid "Cannot browse children on item"
-msgstr "Nevar pārlūkot bērnus vienumam"
+msgstr "Nevar pārlūkot vienuma bērnus"
 
 #: src/librygel-server/rygel-browse.vala:134
 #, c-format
 msgid "Failed to browse “%s”: %s\n"
-msgstr "Neizdevās pārlūkot “%s”: %s\n"
+msgstr "Neizdevās pārlūkot „%s”: %s\n"
 
-#: src/librygel-server/rygel-client-hacks.vala:147
+#: src/librygel-server/rygel-client-hacks.vala:151
 msgid "Not Applicable"
 msgstr "Nav piemērojams"
 
 #: src/librygel-server/rygel-content-directory.vala:639
 msgid "No such file transfer"
-msgstr "Nav tāda datnes pārraide"
+msgstr "Nav tādas datnes pārraides"
 
 #: src/librygel-server/rygel-dbus-thumbnailer.vala:116
 msgid "No D-Bus thumbnailer service available"
-msgstr "Nav pieejama D-Bus sīktēla veidotāja serviss"
+msgstr "Nav pieejams D-Bus sīktēlu veidotāja pakalpojums"
 
 #: src/librygel-server/rygel-http-byte-seek-request.vala:116
 #, c-format
 msgid "Range end value %lld is smaller than range start value %lld: '%s'"
-msgstr "Intervāla beigu vērta %lld ir mazāka nekā sākuma vērtība %lld: “%s”"
+msgstr "Intervāla beigu vērtība %lld ir mazāka nekā sākuma vērtība %lld: „%s”"
 
 #: src/librygel-server/rygel-http-get.vala:53
 msgid "Invalid Request (only GET and HEAD supported)"
@@ -587,24 +388,22 @@ msgstr " jābūt 1"
 
 #: src/librygel-server/rygel-http-get.vala:91
 #, c-format
-#| msgid "Seek mode not supported"
 msgid "%s transfer mode not supported for '%s'"
-msgstr "%s pārsūtīšanas režīms nav atbalstīts priekš “%s”"
+msgstr "%s pārsūtīšanas režīms nav atbalstīts vienumam „%s”"
 
 #: src/librygel-server/rygel-http-item-uri.vala:152
 #, c-format
 msgid "Invalid URI “%s”"
-msgstr "Nederīgs URI “%s”"
+msgstr "Nederīgs URI „%s”"
 
 #: src/librygel-server/rygel-http-item-uri.vala:192
 msgid "Not found"
 msgstr "Nav atrasts"
 
-#: src/librygel-server/rygel-http-post.vala:64
-#: src/librygel-server/rygel-import-resource.vala:215
+#: src/librygel-server/rygel-http-post.vala:64 src/librygel-server/rygel-import-resource.vala:228
 #, c-format
 msgid "Pushing data to non-empty item “%s” not allowed"
-msgstr "Datu grūšana netukšā vienumā “%s” nav atļauta"
+msgstr "Datu nosūtīšana uz netukšu vienumu „%s” nav atļauta"
 
 #: src/librygel-server/rygel-http-post.vala:72
 #, c-format
@@ -620,27 +419,27 @@ msgstr "Neizdevās pārvietot slēpto datni %s — %s"
 #: src/librygel-server/rygel-http-request.vala:104
 #, c-format
 msgid "Requested item “%s” not found"
-msgstr "Pieprasītais vienums “%s” nav atrasts"
+msgstr "Pieprasītais vienums „%s” nav atrasts"
 
 #: src/librygel-server/rygel-http-resource-handler.vala:91
 #, c-format
 msgid "Couldn’t create data source for %s"
-msgstr "Neizdevās izveidot “%s” datu avotu"
+msgstr "Neizdevās izveidot „%s” datu avotu"
 
 #: src/librygel-server/rygel-import-resource.vala:123
 #, c-format
 msgid "Failed to get original URI for “%s”: %s"
-msgstr "Neizdevās iegūt “%s” sākotnējo URI: %s"
+msgstr "Neizdevās iegūt „%s” sākotnējo URI: %s"
 
-#: src/librygel-server/rygel-import-resource.vala:210
+#: src/librygel-server/rygel-import-resource.vala:223
 #, c-format
 msgid "URI “%s” invalid for importing contents to"
-msgstr "URI “%s” nav derīgi, lai tajos importētu saturu"
+msgstr "URI „%s” nav derīgs satura importēšanai"
 
-#: src/librygel-server/rygel-import-resource.vala:237
+#: src/librygel-server/rygel-import-resource.vala:250
 #, c-format
 msgid "Failed to import file from %s: %s"
-msgstr "Neizdevās importēt datni no “%s” — %s"
+msgstr "Neizdevās importēt datni no „%s” — %s"
 
 #. Sorry we can't do anything without the ID
 #: src/librygel-server/rygel-item-destroyer.vala:53
@@ -650,30 +449,26 @@ msgstr "Trūkst ContainerID"
 #: src/librygel-server/rygel-item-destroyer.vala:60
 #, c-format
 msgid "Successfully destroyed object “%s”"
-msgstr "Veiksmīgi iznīcināts objekts “%s”"
+msgstr "Veiksmīgi iznīcināts objekts „%s”"
 
 #: src/librygel-server/rygel-item-destroyer.vala:68
 #, c-format
 msgid "Failed to destroy object “%s”: %s"
-msgstr "Neizdevās iznīcināt objektu “%s”: %s"
+msgstr "Neizdevās iznīcināt objektu „%s”: %s"
 
-#: src/librygel-server/rygel-item-destroyer.vala:105
-#: src/librygel-server/rygel-item-updater.vala:283
-#: src/librygel-server/rygel-media-query-action.vala:194
-#: src/librygel-server/rygel-reference-creator.vala:68
-#: src/librygel-server/rygel-reference-creator.vala:115
+#: src/librygel-server/rygel-item-destroyer.vala:105 src/librygel-server/rygel-item-updater.vala:283 src/librygel-server/rygel-media-query-action.vala:194 src/librygel-server/rygel-reference-creator.vala:68 src/librygel-server/rygel-reference-creator.vala:115
 msgid "No such object"
 msgstr "Nav tāda objekta"
 
 #: src/librygel-server/rygel-item-destroyer.vala:108
 #, c-format
 msgid "Removal of object %s not allowed"
-msgstr "Objekta %s izņemšana nav atļauta"
+msgstr "Objekta %s noņemšana nav atļauta"
 
 #: src/librygel-server/rygel-item-destroyer.vala:111
 #, c-format
 msgid "Object removal from %s not allowed"
-msgstr "Objekta izņemšana no %s nav atļauta"
+msgstr "Objekta noņemšana no %s nav atļauta"
 
 #. Sorry we can't do anything without the ID
 #: src/librygel-server/rygel-item-updater.vala:74
@@ -683,21 +478,19 @@ msgstr "Trūkst objekta ID"
 #: src/librygel-server/rygel-item-updater.vala:81
 #, c-format
 msgid "Successfully updated object “%s”"
-msgstr "Veiksmīgi atjaunināts objekts “%s”"
+msgstr "Veiksmīgi atjaunināts objekts „%s”"
 
 #: src/librygel-server/rygel-item-updater.vala:89
 #, c-format
 msgid "Failed to update object “%s”: %s"
-msgstr "Neizdevās atjaunināt objektu “%s” — %s"
+msgstr "Neizdevās atjaunināt objektu „%s” — %s"
 
-#: src/librygel-server/rygel-item-updater.vala:162
-#: src/librygel-server/rygel-object-creator.vala:614
+#: src/librygel-server/rygel-item-updater.vala:162 src/librygel-server/rygel-object-creator.vala:614
 #, c-format
 msgid "Invalid date format: %s"
 msgstr "Nederīgs datuma formāts — %s"
 
-#: src/librygel-server/rygel-item-updater.vala:171
-#: src/librygel-server/rygel-object-creator.vala:623
+#: src/librygel-server/rygel-item-updater.vala:171 src/librygel-server/rygel-object-creator.vala:623
 #, c-format
 msgid "Invalid date: %s"
 msgstr "Nederīgs datums — %s"
@@ -720,7 +513,7 @@ msgstr "Mēģināja mainīt tikai lasāmu īpašību."
 
 #: src/librygel-server/rygel-item-updater.vala:269
 msgid "Parameter count mismatch."
-msgstr "Parametru skaita nesakritība."
+msgstr "Parametru skaita neatbilstība."
 
 #: src/librygel-server/rygel-item-updater.vala:272
 msgid "Unknown error."
@@ -733,15 +526,10 @@ msgstr "Objektam %s metadatu modificēšana nav atļauta"
 
 #: src/librygel-server/rygel-item-updater.vala:290
 #, c-format
-msgid ""
-"Metadata modification of object %s being a child of restricted object %s not "
-"allowed"
-msgstr ""
-"Objektam %s, kā ierobežotā objekta %s bērnam, metadatu modificēšana nav "
-"atļauta"
+msgid "Metadata modification of object %s being a child of restricted object %s not allowed"
+msgstr "Objektam %s, kā ierobežotā objekta %s bērnam, metadatu modificēšana nav atļauta"
 
-#: src/librygel-server/rygel-m3u-playlist.vala:67
-#: src/librygel-server/rygel-m3u-playlist.vala:70
+#: src/librygel-server/rygel-m3u-playlist.vala:67 src/librygel-server/rygel-m3u-playlist.vala:70
 msgid "Unknown"
 msgstr "Nezināms"
 
@@ -765,7 +553,7 @@ msgstr "Ātrums nav atbalstīts"
 
 #: src/librygel-server/rygel-media-container.vala:123
 msgid "Failed to generate playlist"
-msgstr "Neizdevās izveidot repertuāru"
+msgstr "Neizdevās izveidot atskaņošanas sarakstu"
 
 #: src/librygel-server/rygel-media-container.vala:472
 #, c-format
@@ -774,17 +562,16 @@ msgstr "Nezināms MediaContainer resurss — %s"
 
 #: src/librygel-server/rygel-media-engine.vala:63
 msgid "No media engine found."
-msgstr "Nav atrasts datu nesēja dzinis."
+msgstr "Nav atrasts multivides dzinis."
 
 #: src/librygel-server/rygel-media-engine.vala:75
 msgid "MediaEngine.init was not called. Cannot continue."
 msgstr "MediaEngine.init netika izsaukts. Nevar turpināt."
 
-#: src/librygel-server/rygel-media-file-item.vala:177
-#: src/librygel-server/rygel-video-item.vala:242
+#: src/librygel-server/rygel-media-file-item.vala:177 src/librygel-server/rygel-video-item.vala:242
 #, c-format
 msgid "Could not determine protocol for URI %s"
-msgstr "Neizdevās noteikt URI protokolu %s"
+msgstr "Neizdevās noteikt URI %s protokolu"
 
 #: src/librygel-server/rygel-media-object.vala:284
 #, c-format
@@ -813,8 +600,7 @@ msgstr "Nederīgs diapazons"
 msgid "Missing filter"
 msgstr "Trūkst filtra"
 
-#: src/librygel-server/rygel-media-query-action.vala:197
-#: src/librygel-server/rygel-object-creator.vala:414
+#: src/librygel-server/rygel-media-query-action.vala:197 src/librygel-server/rygel-object-creator.vala:414
 msgid "No such container"
 msgstr "Nav tāda konteinera"
 
@@ -824,7 +610,7 @@ msgstr "nav atbalstīta upnp:createClass vērtība"
 
 #: src/librygel-server/rygel-object-creator.vala:193
 msgid "“Elements” argument missing."
-msgstr "Trūkst “Elements” parametra."
+msgstr "Trūkst „Elements” parametra."
 
 #: src/librygel-server/rygel-object-creator.vala:196
 msgid "Comments not allowed in XML"
@@ -838,11 +624,11 @@ msgstr "Trūkst ContainerID parametra"
 #: src/librygel-server/rygel-object-creator.vala:226
 #, c-format
 msgid "No objects in DIDL-Lite from client: “%s”"
-msgstr "Nav DIDL-Lite objektu no klienta — “%s”"
+msgstr "Nav DIDL-Lite objektu no klienta — „%s”"
 
 #: src/librygel-server/rygel-object-creator.vala:233
 msgid "@id must be set to \"\" in CreateObject call"
-msgstr "@id jābūt iestatītam uz ”“ CreateObject izsaukumā"
+msgstr "@id CreateObject izsaukumā jābūt iestatītam uz \"\""
 
 #: src/librygel-server/rygel-object-creator.vala:238
 msgid "dc:title must not be empty in CreateObject call"
@@ -850,7 +636,7 @@ msgstr "dc:title nedrīkst būt tukšs CreateObject izsaukumā"
 
 #: src/librygel-server/rygel-object-creator.vala:249
 msgid "Flags that must not be set were found in “dlnaManaged”"
-msgstr "“dlnaManaged” ir atrasti karogi, kurus nedrīkst iestatīt"
+msgstr "„dlnaManaged” ir atrasti karogi, kurus nedrīkst iestatīt"
 
 #: src/librygel-server/rygel-object-creator.vala:257
 msgid "Invalid upnp:class given in CreateObject"
@@ -858,7 +644,7 @@ msgstr "CreateObject ir dots nederīgs upnp:class"
 
 #: src/librygel-server/rygel-object-creator.vala:261
 msgid "Object is missing the @restricted attribute"
-msgstr "Objektam pietrūkst atribūts @restricted"
+msgstr "Objektam trūkst atribūta @restricted"
 
 #: src/librygel-server/rygel-object-creator.vala:268
 msgid "Cannot create restricted item"
@@ -867,52 +653,45 @@ msgstr "Nevar izveidot ierobežotu vienumu"
 #: src/librygel-server/rygel-object-creator.vala:385
 #, c-format
 msgid "UPnP class “%s” not supported"
-msgstr "Nav atbalstīta UPnP klase “%s”"
+msgstr "Nav atbalstīta UPnP klase „%s”"
 
-#: src/librygel-server/rygel-object-creator.vala:419
-#: src/librygel-server/rygel-object-creator.vala:431
-#: src/librygel-server/rygel-object-creator.vala:721
-#: src/librygel-server/rygel-reference-creator.vala:118
+#: src/librygel-server/rygel-object-creator.vala:419 src/librygel-server/rygel-object-creator.vala:431 src/librygel-server/rygel-object-creator.vala:721 src/librygel-server/rygel-reference-creator.vala:118
 #, c-format
 msgid "Object creation in %s not allowed"
-msgstr "Objekta izveidošana iekš %s nav atļauta"
+msgstr "Objektu izveide konteinerā %s nav atļauta"
 
 #: src/librygel-server/rygel-object-creator.vala:476
 #, c-format
 msgid "Failed to create item under “%s”: %s"
-msgstr "Neizdevās izveidot vienumu zem “%s” — %s"
+msgstr "Neizdevās izveidot vienumu zem „%s” — %s"
 
 #: src/librygel-server/rygel-object-creator.vala:552
 #, c-format
 msgid "DLNA profile “%s” not supported"
-msgstr "Nav atbalstīts DLNA profils “%s”"
+msgstr "Nav atbalstīts DLNA profils „%s”"
 
 #: src/librygel-server/rygel-object-creator.vala:656
 #, c-format
 msgid "Cannot create object of class “%s”: Not supported"
-msgstr "Nevar izveidot klases “%s” objektu — nav atbalstīts"
+msgstr "Nevar izveidot klases „%s” objektu — nav atbalstīts"
 
 #: src/librygel-server/rygel-object-creator.vala:752
 #, c-format
-msgid ""
-"Error from container “%s” on trying to find the newly added child object "
-"“%s” in it: %s"
-msgstr ""
-"Kļūda no konteinera “%s”, mēģinot tajā atrast nesen pievienoto bērna objektu "
-"“%s” — %s"
+msgid "Error from container “%s” on trying to find the newly added child object “%s” in it: %s"
+msgstr "Kļūda no konteinera „%s”, mēģinot tajā atrast nesen pievienoto bērna objektu „%s” — %s"
 
 #: src/librygel-server/rygel-reference-creator.vala:50
 msgid "“ContainerID” agument missing."
-msgstr "Trūkst “ContainerID” parametra."
+msgstr "Trūkst „ContainerID” parametra."
 
 #: src/librygel-server/rygel-reference-creator.vala:55
 msgid "“ObjectID” argument missing."
-msgstr "Trūkst “ObjectID” parametra."
+msgstr "Trūkst „ObjectID” parametra."
 
 #: src/librygel-server/rygel-reference-creator.vala:86
 #, c-format
 msgid "Failed to create object under “%s”: %s"
-msgstr "Neizdevās izveidot objektu zem “%s” — %s"
+msgstr "Neizdevās izveidot objektu zem „%s” — %s"
 
 #: src/librygel-server/rygel-search.vala:70
 msgid "Invalid search criteria given"
@@ -921,17 +700,16 @@ msgstr "Dots nederīgs meklēšanas kritērijs"
 #: src/librygel-server/rygel-search.vala:94
 #, c-format
 msgid "Failed to search in “%s”: %s"
-msgstr "Neizdevās meklēt iekš “%s” — %s"
+msgstr "Neizdevās meklēt konteinerā „%s” — %s"
 
-#: src/librygel-server/rygel-subtitle-manager.vala:49
-#: src/librygel-server/rygel-subtitle-manager.vala:96
+#: src/librygel-server/rygel-subtitle-manager.vala:49 src/librygel-server/rygel-subtitle-manager.vala:96
 msgid "No subtitle available"
 msgstr "Subtitri nav pieejami"
 
 #: src/librygel-server/rygel-thumbnailer.vala:61
 #, c-format
 msgid "No thumbnailer available: %s"
-msgstr "Nav pieejams sīktēls: %s"
+msgstr "Nav pieejams sīktēlu veidotājs: %s"
 
 #: src/librygel-server/rygel-thumbnailer.vala:74
 msgid "Thumbnailing not supported"
@@ -939,9 +717,7 @@ msgstr "Sīktēlu veidošana nav atbalstīta"
 
 #. Thumbnailing failed previously, so there's no current thumbnail
 #. and it doesn't make any sense to request one.
-#: src/librygel-server/rygel-thumbnailer.vala:88
-#: src/librygel-server/rygel-thumbnailer.vala:102
-#: src/librygel-server/rygel-thumbnailer.vala:113
+#: src/librygel-server/rygel-thumbnailer.vala:88 src/librygel-server/rygel-thumbnailer.vala:102 src/librygel-server/rygel-thumbnailer.vala:113
 msgid "No thumbnail available"
 msgstr "Nav pieejams sīktēls"
 
@@ -951,15 +727,14 @@ msgstr "Nav pieejams sīktēls. Pieprasa ģenerēšanu."
 
 #: src/librygel-server/rygel-thumbnailer.vala:132
 msgid "No D-Bus thumbnailer available"
-msgstr "Nav pieejama D-Bus sīktēla veidotāja"
+msgstr "Nav pieejams D-Bus sīktēlu veidotājs"
 
 #: src/media-engines/gstreamer/rygel-gst-data-source.vala:46
 #, c-format
 msgid "Could not create GstElement for URI %s"
-msgstr "Nevarēja izveidot GstElement priekš URI %s"
+msgstr "Nevarēja izveidot URI %s GstElement elementu"
 
-#: src/media-engines/gstreamer/rygel-gst-data-source.vala:78
-#: src/media-engines/simple/rygel-simple-data-source.vala:84
+#: src/media-engines/gstreamer/rygel-gst-data-source.vala:78 src/media-engines/simple/rygel-simple-data-source.vala:84
 msgid "Playspeed not supported"
 msgstr "Atskaņošanas ātrums nav atbalstīts"
 
@@ -971,11 +746,10 @@ msgstr "HTTPSeekRequest tips %s nav atbalstīts"
 
 #: src/media-engines/gstreamer/rygel-gst-data-source.vala:152
 msgid "Failed to create pipeline"
-msgstr "Neizdevās izveidot konveijeru"
+msgstr "Neizdevās izveidot cauruļvadu"
 
 #. static pads? easy!
-#: src/media-engines/gstreamer/rygel-gst-data-source.vala:163
-#: src/media-engines/gstreamer/rygel-gst-data-source.vala:184
+#: src/media-engines/gstreamer/rygel-gst-data-source.vala:163 src/media-engines/gstreamer/rygel-gst-data-source.vala:184
 #, c-format
 msgid "Failed to link %s to %s"
 msgstr "Neizdevās savienot %s ar %s"
@@ -988,12 +762,12 @@ msgstr "Neizdevās savienot kontaktu %s ar %s"
 #: src/media-engines/gstreamer/rygel-gst-data-source.vala:263
 #, c-format
 msgid "Error from pipeline %s: %s"
-msgstr "Kļūda no konveijera %s: %s"
+msgstr "Kļūda no cauruļvada %s: %s"
 
 #: src/media-engines/gstreamer/rygel-gst-data-source.vala:270
 #, c-format
 msgid "Warning from pipeline %s: %s"
-msgstr "Brīdinājums no konveijera %s: %s"
+msgstr "Brīdinājums no cauruļvada %s: %s"
 
 #: src/media-engines/gstreamer/rygel-gst-data-source.vala:323
 msgid "Unsupported seek type"
@@ -1008,99 +782,51 @@ msgstr "Neizdevās pozicionēties uz nobīdēm %lld:%lld"
 msgid "Failed to seek"
 msgstr "Neizdevās pozicionēt"
 
-#: src/media-engines/gstreamer/rygel-gst-media-engine.vala:131
+#: src/media-engines/gstreamer/rygel-gst-media-engine.vala:140
 #, c-format
 msgid "Invalid URI without prefix: %s"
 msgstr "Nederīgs URI bez prefiksa — %s"
 
-#: src/media-engines/gstreamer/rygel-gst-media-engine.vala:142
+#: src/media-engines/gstreamer/rygel-gst-media-engine.vala:151
 #, c-format
 msgid "Can’t process URI %s with protocol %s"
 msgstr "Nevar apstrādāt URI %s ar protokolu %s"
 
-#: src/media-engines/gstreamer/rygel-gst-media-engine.vala:247
+#: src/media-engines/gstreamer/rygel-gst-media-engine.vala:256
 #, c-format
 msgid "Failed to create GStreamer data source for %s: %s"
-msgstr "Neizdevās izveidot “%s” GStreamer datu avotu — %s"
+msgstr "Neizdevās izveidot „%s” GStreamer datu avotu — %s"
 
 #: src/media-engines/gstreamer/rygel-gst-transcoding-data-source.vala:29
-msgid ""
-"Could not create a transcoder configuration. Your GStreamer installation "
-"might be missing a plug-in"
-msgstr ""
-"Nevarēja izveidot pārkodētāja konfigurāciju. Iespējams, ka GStreamer "
-"instalācijai trūkst spraudņa"
+msgid "Could not create a transcoder configuration. Your GStreamer installation might be missing a plug-in"
+msgstr "Nevarēja izveidot pārkodētāja konfigurāciju. Iespējams, ka GStreamer instalācijai trūkst spraudņa"
 
 #: src/media-engines/gstreamer/rygel-gst-utils.vala:39
 #, c-format
 msgid "Required element %s missing"
-msgstr "Trūkst nepieciešamais elements %s"
+msgstr "Trūkst nepieciešamā elementa %s"
 
 #: src/media-engines/gstreamer/rygel-gst-utils.vala:58
 msgid "GStreamer element “dvdreadsrc” not found. DVD support does not work"
-msgstr "Nav atrasts GStreamer elements “dvdreadsrc”. DVD atbalsts nedarbojas"
+msgstr "Nav atrasts GStreamer elements „dvdreadsrc”. DVD atbalsts nedarbojas"
 
 #: src/media-engines/simple/rygel-simple-data-source.vala:64
 msgid "Only byte-based seek supported"
 msgstr "Atbalsta tikai uz baitiem balstītu pozicionēšanu"
 
-#: src/media-engines/simple/rygel-simple-media-engine.vala:57
-#: src/media-engines/simple/rygel-simple-media-engine.vala:99
+#: src/media-engines/simple/rygel-simple-media-engine.vala:57 src/media-engines/simple/rygel-simple-media-engine.vala:99
 msgid "Can only process file-based MediaObjects (MediaFileItems)"
 msgstr "Var apstrādāt tikai uz datnēm balstītus MediaObjects (MediaFileItems)"
 
-#: src/plugins/external/rygel-external-plugin-factory.vala:35
-#: src/plugins/mpris/rygel-mpris-plugin-factory.vala:35
+#: src/plugins/external/rygel-external-plugin-factory.vala:35 src/plugins/mpris/rygel-mpris-plugin-factory.vala:35
 #, c-format
 msgid "Module “%s” could not connect to D-Bus session bus. Ignoring…"
-msgstr "Modulis “%s” nevarēja savienoties ar D-Bus sesijas kopni. Ignorē…"
+msgstr "Modulis „%s” nevarēja savienoties ar D-Bus sesijas kopni. Ignorē…"
 
 #: src/plugins/external/rygel-external-variant-util.vala:23
 #, c-format
 msgid "External provider %s did not provide mandatory property “%s”"
-msgstr "Ārējais pakalpojuma sniedzējs %s nenorādīja obligāto īpašību “%s”"
-
-#: src/plugins/lms/rygel-lms-albums.vala:166
-#: src/plugins/tracker3/rygel-tracker-albums.vala:31
-#: src/plugins/tracker/rygel-tracker-albums.vala:31
-msgid "Albums"
-msgstr "Albumi"
-
-#: src/plugins/lms/rygel-lms-all-images.vala:89
-#: src/plugins/lms/rygel-lms-all-music.vala:171
-#: src/plugins/media-export/rygel-media-export-node-query-container.vala:63
-#: src/plugins/media-export/rygel-media-export-root-container.vala:33
-msgid "All"
-msgstr "Visi"
-
-#: src/plugins/lms/rygel-lms-image-years.vala:53
-msgid "Years"
-msgstr "Gadi"
-
-#: src/plugins/lms/rygel-lms-music-root.vala:35
-#: src/plugins/tracker3/rygel-tracker-artists.vala:31
-#: src/plugins/tracker/rygel-tracker-artists.vala:31
-msgid "Artists"
-msgstr "Izpildītāji"
-
-#: src/plugins/lms/rygel-lms-root-container.vala:33
-msgid "Shared media"
-msgstr "Koplietoti multimediji"
-
-#: src/plugins/lms/rygel-lms-root-container.vala:45
-#: src/plugins/media-export/rygel-media-export-root-container.vala:605
-msgid "Music"
-msgstr "Mūzika"
-
-#: src/plugins/lms/rygel-lms-root-container.vala:49
-#: src/plugins/media-export/rygel-media-export-root-container.vala:610
-msgid "Videos"
-msgstr "Video"
-
-#: src/plugins/lms/rygel-lms-root-container.vala:53
-#: src/plugins/media-export/rygel-media-export-root-container.vala:608
-msgid "Pictures"
-msgstr "Attēli"
+msgstr "Ārējais pakalpojuma sniedzējs %s nenorādīja obligāto īpašību „%s”"
 
 #: src/plugins/media-export/rygel-media-export-dvd-container.vala:127
 #, c-format
@@ -1108,10 +834,8 @@ msgid "Title %d"
 msgstr "Nosaukums %d"
 
 #: src/plugins/media-export/rygel-media-export-dvd-parser.vala:39
-msgid ""
-"Failed to find lsdvd binary in path. DVD extraction will not be available"
-msgstr ""
-"Ceļā neizdevās atrast lsdvd bināro datni. DVD izvilkšana nebūs pieejama"
+msgid "Failed to find lsdvd binary in path. DVD extraction will not be available"
+msgstr "Ceļā neizdevās atrast lsdvd bināro datni. DVD izvilkšana nebūs pieejama"
 
 #: src/plugins/media-export/rygel-media-export-extract.vala:73
 msgid "Invalid command received, ignoring"
@@ -1125,17 +849,16 @@ msgstr "Neizdevās atklāt URI %s — %s"
 #: src/plugins/media-export/rygel-media-export-extract.vala:105
 #, c-format
 msgid "Failed to read from pipe: %s"
-msgstr "Neizdevās ielasīt no konveijera — %s"
+msgstr "Neizdevās nolasīt no cauruļvada — %s"
 
-#: src/plugins/media-export/rygel-media-export-extract.vala:132
-#: src/plugins/media-export/rygel-media-export-extract.vala:144
+#: src/plugins/media-export/rygel-media-export-extract.vala:132 src/plugins/media-export/rygel-media-export-extract.vala:144
 #, c-format
 msgid "Failed to send error to parent: %s"
 msgstr "Neizdevās nosūtīt kļūdu vecākam — %s"
 
 #: src/plugins/media-export/rygel-media-export-extract.vala:157
 msgid "— helper binary for Rygel to extract metadata"
-msgstr "— Rygel palīg-binārijs metadatu izvilkšanai"
+msgstr "— Rygel palīgprogramma metadatu izvilkšanai"
 
 #: src/plugins/media-export/rygel-media-export-extract.vala:164
 #, c-format
@@ -1147,60 +870,60 @@ msgstr "Neizdevās parsēt komandrindas parametrus — %s"
 msgid "Failed to create media art extractor: %s"
 msgstr "Neizdevās izveidot medija dizaina izvilcēju: %s"
 
-#: src/plugins/media-export/rygel-media-export-harvester.vala:150
+#: src/plugins/media-export/rygel-media-export-harvester.vala:158
 #, c-format
 msgid "“%s” harvested"
-msgstr "“%s” ievākts"
+msgstr "„%s” ievākts"
 
-#: src/plugins/media-export/rygel-media-export-harvester.vala:205
+#: src/plugins/media-export/rygel-media-export-harvester.vala:214
 #, c-format
 msgid "Error fetching object “%s” from database: %s"
-msgstr "Kļūda, saņemot objektu “%s” no datubāzes: %s"
+msgstr "Kļūda, saņemot objektu „%s” no datubāzes: %s"
 
-#: src/plugins/media-export/rygel-media-export-harvester.vala:213
+#: src/plugins/media-export/rygel-media-export-harvester.vala:222
 #, c-format
 msgid "Failed to query info of a file %s: %s"
 msgstr "Neizdevās vaicāt informāciju no datnes %s — %s"
 
-#: src/plugins/media-export/rygel-media-export-harvester.vala:248
+#: src/plugins/media-export/rygel-media-export-harvester.vala:257
 #, c-format
 msgid "Could not find object %s or its parent. Database is inconsistent"
-msgstr "Neizdevās atrast objektu %s vai tā vecāku. Datubāze ir nekonsekventa"
+msgstr "Neizdevās atrast objektu %s vai tā vecākobjektu. Datubāze ir nekonsistenta"
 
-#: src/plugins/media-export/rygel-media-export-harvester.vala:252
+#: src/plugins/media-export/rygel-media-export-harvester.vala:261
 #, c-format
 msgid "Error removing object from database: %s"
-msgstr "Kļūda, izņemto objektu no datu bāzes: %s"
+msgstr "Kļūda, noņemot objektu no datubāzes: %s"
 
-#: src/plugins/media-export/rygel-media-export-harvesting-task.vala:127
+#: src/plugins/media-export/rygel-media-export-harvesting-task.vala:128
 #, c-format
 msgid "Failed to harvest file %s: %s"
 msgstr "Neizdevās ievākt datni %s — %s"
 
-#: src/plugins/media-export/rygel-media-export-harvesting-task.vala:191
+#: src/plugins/media-export/rygel-media-export-harvesting-task.vala:194
 #, c-format
 msgid "Failed to query database: %s"
 msgstr "Neizdevās vaicāt datubāzi: %s"
 
-#: src/plugins/media-export/rygel-media-export-harvesting-task.vala:272
+#: src/plugins/media-export/rygel-media-export-harvesting-task.vala:275
 #, c-format
 msgid "Failed to enumerate folder “%s”: %s"
-msgstr "Neizdevās uzskaitīt mapi “%s”: %s"
+msgstr "Neizdevās uzskaitīt mapi „%s”: %s"
 
-#: src/plugins/media-export/rygel-media-export-harvesting-task.vala:290
+#: src/plugins/media-export/rygel-media-export-harvesting-task.vala:293
 #, c-format
 msgid "Failed to get children of container %s: %s"
-msgstr "Neizdevās saņemt konteinera bērnus %s — %s"
+msgstr "Neizdevās saņemt konteinera %s bērnus — %s"
 
-#: src/plugins/media-export/rygel-media-export-harvesting-task.vala:349
+#: src/plugins/media-export/rygel-media-export-harvesting-task.vala:352
 #, c-format
 msgid "Failed to extract meta-data for file %s"
-msgstr "Neizdevās izvilkt metadatus datnei %s"
+msgstr "Neizdevās izvilkt datnes %s metadatus"
 
 #. error is only emitted if even the basic information extraction
 #. failed; there's not much to do here, just print the information and
 #. go to the next file
-#: src/plugins/media-export/rygel-media-export-harvesting-task.vala:362
+#: src/plugins/media-export/rygel-media-export-harvesting-task.vala:365
 #, c-format
 msgid "Skipping URI %s; extraction completely failed: %s"
 msgstr "Izlaiž URI %s; izvilkšana neizdevās: %s"
@@ -1218,22 +941,22 @@ msgstr "Neizdevās piespiest pārindeksēšanu, lai salabotu datubāzi: %s"
 #: src/plugins/media-export/rygel-media-export-media-cache-upgrader.vala:78
 #, c-format
 msgid "Failed to create indices: %s"
-msgstr "Neizdevās izveidot indeksu — %s"
+msgstr "Neizdevās izveidot indeksus — %s"
 
 #: src/plugins/media-export/rygel-media-export-media-cache-upgrader.vala:97
 #, c-format
 msgid "Cannot upgrade from version %d"
-msgstr "Nevar uzlabot no versijas %d"
+msgstr "Nevar jaunināt no versijas %d"
 
 #: src/plugins/media-export/rygel-media-export-media-cache-upgrader.vala:117
 #, c-format
 msgid "Database upgrade to v18 failed: %s"
-msgstr "Neizdevās uzlabot datubāzi uz v18 — %s"
+msgstr "Neizdevās jaunināt datubāzi uz v18 — %s"
 
 #: src/plugins/media-export/rygel-media-export-media-cache.vala:135
 #, c-format
 msgid "Failed to add item with ID %s: %s"
-msgstr "Neizdevās pievienot vienību ar ID %s: %s"
+msgstr "Neizdevās pievienot vienumu ar ID %s: %s"
 
 #: src/plugins/media-export/rygel-media-export-media-cache.vala:218
 #, c-format
@@ -1243,21 +966,21 @@ msgstr "Neizdevās saņemt atjauninājuma ID — %s"
 #: src/plugins/media-export/rygel-media-export-media-cache.vala:401
 #, c-format
 msgid "Inconsistent database: item %s does not have parent %s"
-msgstr "Nekonsekventa datubāze: vienumam %s nav vecāka %s"
+msgstr "Nekonsistenta datubāze: vienumam %s nav vecāka %s"
 
 #: src/plugins/media-export/rygel-media-export-media-cache.vala:526
 msgid "Failed to get reset token"
-msgstr "Neizdevās atiestatīt marķieri"
+msgstr "Neizdevās saņemt atiestatīšanas marķieri"
 
 #: src/plugins/media-export/rygel-media-export-media-cache.vala:538
 #, c-format
 msgid "Failed to persist ServiceResetToken: %s"
-msgstr "Neizdevās uzturēt ServiceResetToken — %s"
+msgstr "Neizdevās saglabāt ServiceResetToken — %s"
 
 #: src/plugins/media-export/rygel-media-export-media-cache.vala:548
 #, c-format
 msgid "Failed to remove virtual folders: %s"
-msgstr "Neizdevās izņemt virtuālās mapes — %s"
+msgstr "Neizdevās noņemt virtuālās mapes — %s"
 
 #: src/plugins/media-export/rygel-media-export-media-cache.vala:562
 #, c-format
@@ -1266,7 +989,7 @@ msgstr "Neizdevās atzīmēt vienumu %s kā aizsargātu (%d) — %s"
 
 #: src/plugins/media-export/rygel-media-export-media-cache.vala:572
 msgid "Cannot create references to containers"
-msgstr "Neizdevās izveidot atsauces uz konteineriem"
+msgstr "Nevar izveidot atsauces uz konteineriem"
 
 #: src/plugins/media-export/rygel-media-export-media-cache.vala:598
 #, c-format
@@ -1285,10 +1008,8 @@ msgstr "Neizdevās noskaidrot, vai vienums %s ir aizsargāts — %s"
 
 #: src/plugins/media-export/rygel-media-export-media-cache.vala:667
 #, c-format
-msgid ""
-"The version “%d” of the detected database is newer than our supported "
-"version “%d”"
-msgstr "Atrastās datubāzes versija “%d” ir jaunāka kā atbalstītā versija “%d”"
+msgid "The version “%d” of the detected database is newer than our supported version “%d”"
+msgstr "Atrastās datubāzes versija „%d” ir jaunāka par atbalstīto versiju „%d”"
 
 #: src/plugins/media-export/rygel-media-export-media-cache.vala:689
 msgid "Incompatible schema… cannot proceed"
@@ -1304,10 +1025,10 @@ msgstr "Nederīga datubāze, nevar vaicāt sqlite_master tabulu: %s"
 msgid "Failed to create database schema: %s"
 msgstr "Neizdevās izveidot datubāzes shēmu — %s"
 
-#: src/plugins/media-export/rygel-media-export-media-cache.vala:1233
+#: src/plugins/media-export/rygel-media-export-media-cache.vala:1234
 #, c-format
 msgid "Skipping unsupported sort field: %s"
-msgstr "Izlaiž neatbalstītus kārtošanas laukus — %s"
+msgstr "Izlaiž neatbalstītu kārtošanas lauku — %s"
 
 #: src/plugins/media-export/rygel-media-export-metadata-extractor.vala:104
 msgid "Failed to gracefully stop the process. Using KILL"
@@ -1315,53 +1036,56 @@ msgstr "Neizdevās saudzīgi apturēt procesu. Izmanto KILL"
 
 #. Process exitted properly -> That shouldn't really
 #. happen
-#: src/plugins/media-export/rygel-media-export-metadata-extractor.vala:152
+#: src/plugins/media-export/rygel-media-export-metadata-extractor.vala:159
 #, c-format
 msgid "Process check_async failed: %s"
 msgstr "Process check_async cieta neveiksmi — %s"
 
-#: src/plugins/media-export/rygel-media-export-metadata-extractor.vala:158
+#: src/plugins/media-export/rygel-media-export-metadata-extractor.vala:165
 #, c-format
 msgid "Process died while handling URI %s"
 msgstr "Process apstājās, apstrādājot URI %s"
 
-#: src/plugins/media-export/rygel-media-export-metadata-extractor.vala:164
+#: src/plugins/media-export/rygel-media-export-metadata-extractor.vala:171
 #, c-format
 msgid "Setting up extraction subprocess failed: %s"
 msgstr "Neizdevās izveidot izvilkšanas apakšprocesu — %s"
 
-#: src/plugins/media-export/rygel-media-export-metadata-extractor.vala:186
+#: src/plugins/media-export/rygel-media-export-metadata-extractor.vala:193
 #, c-format
 msgid "Received invalid string from child: %s"
 msgstr "No bērna saņemta nederīga virkne — %s"
 
-#: src/plugins/media-export/rygel-media-export-metadata-extractor.vala:193
+#: src/plugins/media-export/rygel-media-export-metadata-extractor.vala:200
 #, c-format
 msgid "Received ill-formed response string %s from child…"
 msgstr "No bērna saņemta slikti formatēta atbildes virkne %s…"
 
 #. No error signalling, this was done in the part that called
 #. cancel
-#: src/plugins/media-export/rygel-media-export-metadata-extractor.vala:243
+#: src/plugins/media-export/rygel-media-export-metadata-extractor.vala:250
 #, c-format
 msgid "Read from child failed: %s"
 msgstr "Neizdevās nolasīt no bērna — %s"
 
-#: src/plugins/media-export/rygel-media-export-metadata-extractor.vala:270
+#: src/plugins/media-export/rygel-media-export-metadata-extractor.vala:277
 #, c-format
 msgid "Failed to send command to child: %s"
 msgstr "Neizdevās nosūtīt komandu bērnam — %s"
+
+#: src/plugins/media-export/rygel-media-export-node-query-container.vala:63 src/plugins/media-export/rygel-media-export-root-container.vala:33
+msgid "All"
+msgstr "Visi"
 
 #: src/plugins/media-export/rygel-media-export-node-query-container.vala:93
 #, c-format
 msgid "Failed to get child count: %s"
 msgstr "Neizdevās saņemt bērnu skaitu — %s"
 
-#: src/plugins/media-export/rygel-media-export-playlist-container.vala:70
-#: src/plugins/media-export/rygel-media-export-playlist-root-container.vala:75
+#: src/plugins/media-export/rygel-media-export-playlist-container.vala:70 src/plugins/media-export/rygel-media-export-playlist-root-container.vala:75
 #, c-format
 msgid "Can’t create items in %s"
-msgstr "Nevar izveidot %s vienumus"
+msgstr "%s nevar izveidot vienumus"
 
 #: src/plugins/media-export/rygel-media-export-playlist-container.vala:91
 #, c-format
@@ -1371,17 +1095,16 @@ msgstr "%s nevar pievienot konteinerus"
 #: src/plugins/media-export/rygel-media-export-playlist-container.vala:99
 #, c-format
 msgid "Can’t remove containers in %s"
-msgstr "%s nevar izņemt konteinerus"
+msgstr "%s nevar noņemt konteinerus"
 
-#: src/plugins/media-export/rygel-media-export-playlist-root-container.vala:43
-#: src/plugins/media-export/rygel-media-export-root-container.vala:612
+#: src/plugins/media-export/rygel-media-export-playlist-root-container.vala:43 src/plugins/media-export/rygel-media-export-root-container.vala:612
 msgid "Playlists"
-msgstr "Repertuāri"
+msgstr "Atskaņošanas saraksti"
 
 #: src/plugins/media-export/rygel-media-export-playlist-root-container.vala:83
 #, c-format
 msgid "Can’t remove items in %s"
-msgstr "Nevar izņemt %s vienumus"
+msgstr "%s nevar noņemt vienumus"
 
 #: src/plugins/media-export/rygel-media-export-playlist-root-container.vala:93
 #, c-format
@@ -1395,20 +1118,18 @@ msgstr "Nevarēja ielādēt spraudni %s — %s"
 
 #: src/plugins/media-export/rygel-media-export-recursive-file-monitor.vala:36
 msgid "Will not monitor file changes"
-msgstr "Neuzraudzītas datņu izmaiņas"
+msgstr "Datņu izmaiņas netiks pārraudzītas"
 
 #. Avoid warning when file is removed in the meantime, e.g. in
 #. upload case.
 #: src/plugins/media-export/rygel-media-export-recursive-file-monitor.vala:105
 #, c-format
 msgid "Failed to setup up file monitor for %s: %s"
-msgstr "Neizdevās iestatīt %s datņu pārraudzību — %s"
+msgstr "Neizdevās iestatīt datnes %s pārraudzību — %s"
 
 #. Titles and definitions of some virtual folders,
 #. for use with QueryContainer.
-#: src/plugins/media-export/rygel-media-export-root-container.vala:32
-#: src/plugins/tracker3/rygel-tracker-years.vala:33
-#: src/plugins/tracker/rygel-tracker-years.vala:33
+#: src/plugins/media-export/rygel-media-export-root-container.vala:32 src/plugins/localsearch/localsearch-years.vala:33
 msgid "Year"
 msgstr "Gads"
 
@@ -1422,31 +1143,38 @@ msgstr "Izpildītājs"
 msgid "Album"
 msgstr "Albums"
 
-#: src/plugins/media-export/rygel-media-export-root-container.vala:41
-#: src/plugins/tracker3/rygel-tracker-genre.vala:31
-#: src/plugins/tracker/rygel-tracker-genre.vala:31
+#: src/plugins/media-export/rygel-media-export-root-container.vala:41 src/plugins/localsearch/localsearch-genre.vala:31
 msgid "Genre"
 msgstr "Žanrs"
 
-#: src/plugins/media-export/rygel-media-export-root-container.vala:56
-msgid "Files & Folders"
+#: src/plugins/media-export/rygel-media-export-root-container.vala:57
+msgid "Files and Folders"
 msgstr "Datnes un mapes"
 
-#. translators: @REALNAME@ is substituted for user's real name and it doesn't need translation.
-#: src/plugins/media-export/rygel-media-export-root-container.vala:366
-#: src/plugins/tracker3/rygel-tracker-plugin.vala:34
-#: src/plugins/tracker/rygel-tracker-plugin.vala:33
+#. translators: @REALNAME@ is substituted for user's real name and it doesn't
+#. need translation.
+#: src/plugins/media-export/rygel-media-export-root-container.vala:366 src/plugins/localsearch/localsearch-plugin.vala:34
 msgid "@REALNAME@’s media"
-msgstr "@REALNAME@ medijs"
+msgstr "@REALNAME@ — multivide"
 
-#: src/plugins/media-export/rygel-media-export-root-container.vala:457
-#: src/plugins/media-export/rygel-media-export-root-container.vala:524
+#: src/plugins/media-export/rygel-media-export-root-container.vala:457 src/plugins/media-export/rygel-media-export-root-container.vala:524
 #, c-format
 msgid "Failed to remove entry: %s"
-msgstr "Neizdevās izņemt ierakstu: %s"
+msgstr "Neizdevās noņemt ierakstu: %s"
 
-#: src/plugins/media-export/rygel-media-export-trackable-db-container.vala:56
-#: src/plugins/media-export/rygel-media-export-trackable-db-container.vala:64
+#: src/plugins/media-export/rygel-media-export-root-container.vala:605
+msgid "Music"
+msgstr "Mūzika"
+
+#: src/plugins/media-export/rygel-media-export-root-container.vala:608
+msgid "Pictures"
+msgstr "Attēli"
+
+#: src/plugins/media-export/rygel-media-export-root-container.vala:610
+msgid "Videos"
+msgstr "Video"
+
+#: src/plugins/media-export/rygel-media-export-trackable-db-container.vala:56 src/plugins/media-export/rygel-media-export-trackable-db-container.vala:64
 #, c-format
 msgid "Failed to save object: %s"
 msgstr "Neizdevās saglabāt objektu — %s"
@@ -1459,12 +1187,12 @@ msgstr "Neizdevās pievienot objektu — %s"
 #: src/plugins/media-export/rygel-media-export-trackable-db-container.vala:87
 #, c-format
 msgid "Failed to remove object: %s"
-msgstr "Neizdevās izņemt objektu — %s"
+msgstr "Neizdevās noņemt objektu — %s"
 
 #: src/plugins/media-export/rygel-media-export-writable-db-container.vala:108
 #, c-format
 msgid "Failed to remove file %s: %s"
-msgstr "Neizdevās izņemt datni %s — %s"
+msgstr "Neizdevās noņemt datni %s — %s"
 
 #: src/plugins/media-export/rygel-media-export-writable-db-container.vala:120
 #, c-format
@@ -1482,90 +1210,81 @@ msgstr "GStreamer atskaņotājs"
 
 #: src/plugins/playbin/rygel-playbin-plugin.vala:43
 msgid "Could not create GStreamer player"
-msgstr "Nevarēja izveidot GStreamer atskaņotāju "
+msgstr "Nevarēja izveidot GStreamer atskaņotāju"
 
-#: src/plugins/tracker3/rygel-tracker-category-all-container.vala:55
-#: src/plugins/tracker/rygel-tracker-category-all-container.vala:63
+#: src/plugins/localsearch/localsearch-albums.vala:31
+msgid "Albums"
+msgstr "Albumi"
+
+#: src/plugins/localsearch/localsearch-artists.vala:31
+msgid "Artists"
+msgstr "Izpildītāji"
+
+#: src/plugins/localsearch/localsearch-category-all-container.vala:56
 #, c-format
 msgid "Failed to construct URI for folder “%s”: %s"
-msgstr "Neizdevās izveidot URI mapei “%s” — %s"
+msgstr "Neizdevās izveidot URI mapei „%s” — %s"
 
-#: src/plugins/tracker3/rygel-tracker-category-all-container.vala:71
-#: src/plugins/tracker/rygel-tracker-category-all-container.vala:79
+#: src/plugins/localsearch/localsearch-category-all-container.vala:67
 #, c-format
-msgid "Could not subscribe to Tracker signals: %s"
-msgstr "Nevarēja pierakstīties pie Tracker signāliem — %s"
+msgid "Could not subscribe to LocalSearch signals: %s"
+msgstr "Nevarēja abonēt LocalSearch signālus — %s"
 
-#: src/plugins/tracker3/rygel-tracker-category-all-container.vala:94
-#: src/plugins/tracker/rygel-tracker-category-all-container.vala:97
+#: src/plugins/localsearch/localsearch-category-all-container.vala:92
 msgid "Not supported"
 msgstr "Nav atbalstīts"
 
-#: src/plugins/tracker3/rygel-tracker-metadata-container.vala:102
-#: src/plugins/tracker/rygel-tracker-metadata-container.vala:110
+#: src/plugins/localsearch/localsearch-metadata-container.vala:99
 #, c-format
 msgid "Error getting all values for “%s”: %s"
-msgstr "Kļūda, saņemot visas “%s” vērtības — %s"
+msgstr "Kļūda, saņemot visas „%s” vērtības — %s"
 
-#: src/plugins/tracker3/rygel-tracker-plugin-factory.vala:35
-#: src/plugins/tracker/rygel-tracker-plugin-factory.vala:35
+#: src/plugins/localsearch/localsearch-plugin-factory.vala:35
 #, c-format
-msgid "Failed to start Tracker service: %s. Plugin disabled."
-msgstr "Neizdevās palaist Tracker servisu: %s. Spraudnis atslēgts."
+msgid "Failed to start LocalSearch service: %s. Plugin disabled."
+msgstr "Neizdevās palaist LocalSearch pakalpojumu: %s. Spraudnis atspējots."
 
-#: src/plugins/tracker3/rygel-tracker-search-container.vala:228
-#: src/plugins/tracker/rygel-tracker-search-container.vala:228
+#: src/plugins/localsearch/localsearch-root-container.vala:46
+#, c-format
+msgid "Could not connect to %s, falling back to old Tracker3 service"
+msgstr "Nevarēja savienoties ar %s, izmanto veco Tracker3 pakalpojumu"
+
+#: src/plugins/localsearch/localsearch-search-container.vala:228
 #, c-format
 msgid "Error getting item count under category “%s”: %s"
-msgstr "Kļūda, saņemot priekšmetu skaitu kategorijā “%s” — %s"
+msgstr "Kļūda, saņemot vienumu skaitu kategorijā „%s” — %s"
 
-#: src/plugins/tracker3/rygel-tracker-titles.vala:58
-#: src/plugins/tracker/rygel-tracker-titles.vala:58
+#: src/plugins/localsearch/localsearch-titles.vala:58
 msgid "Titles"
 msgstr "Nosaukumi"
 
-#: src/plugins/tracker/rygel-tracker-category-all-container.vala:54
-#, c-format
-msgid "Failed to create a Tracker connection: %s"
-msgstr "Neizdevās izveidot Tracker savienojumu — %s"
-
-#: src/plugins/tracker/rygel-tracker-metadata-container.vala:58
-#, c-format
-msgid "Failed to create Tracker connection: %s"
-msgstr "Neizdevās izveidot Tracker savienojumu — %s"
-
-#: src/plugins/tracker/rygel-tracker-search-container.vala:104
-#, c-format
-msgid "Failed to get Tracker connection: %s"
-msgstr "Neizdevās saņemt Tracker savienojumu — %s"
-
-#: src/rygel/application.vala:88
+#: src/rygel/application.vala:90
 #, c-format
 msgid "Failed to load user configuration: %s"
 msgstr "Neizdevās ielādēt lietotāja konfigurāciju: %s"
 
-#: src/rygel/application.vala:125
+#: src/rygel/application.vala:126
 #, c-format
 msgid "No plugins found in %d second; giving up…"
 msgid_plural "No plugins found in %d seconds; giving up…"
-msgstr[0] "Neizdevās atrast spraudni %d sekundē; padodos..."
-msgstr[1] "Neizdevās atrast spraudni %d sekundēs; padodos..."
-msgstr[2] "Neizdevās atrast spraudni %d sekundēs; padodos..."
+msgstr[0] "Neizdevās atrast spraudni %d sekundēs; padodos…"
+msgstr[1] "Neizdevās atrast spraudni %d sekundē; padodos…"
+msgstr[2] "Neizdevās atrast spraudni %d sekundēs; padodos…"
 
-#: src/rygel/application.vala:154
+#: src/rygel/application.vala:155
 #, c-format
 msgid "Rygel v%s starting…"
-msgstr "Rygel v%s startējas…"
+msgstr "Rygel v%s sāk darbu…"
 
-#: src/rygel/application.vala:202
+#: src/rygel/application.vala:203
 #, c-format
 msgid "Failed to create RootDevice for %s. Reason: %s"
 msgstr "Neizdevās izveidot %s RootDevice. Iemesls: %s"
 
-#: src/rygel/application.vala:283
+#: src/rygel/application.vala:284
 #, c-format
 msgid "Failed to create root device factory: %s"
-msgstr "Neizdevās izveidot saknes ierīci ražotnei: %s"
+msgstr "Neizdevās izveidot saknes ierīces ražotni: %s"
 
 #: src/rygel/rygel-acl.vala:110
 #, c-format
@@ -1579,59 +1298,28 @@ msgstr "Kļūda, veidojot ACL D-Bus starpnieku — %s"
 
 #: src/rygel/rygel-acl.vala:145
 msgid "No ACL fallback policy found. Using “allow”"
-msgstr "Nav atrasta ACL atkāpšanās politika. Izmanto “allow”"
+msgstr "Nav atrasta ACL rezerves politika. Izmanto „allow”"
 
 #: src/rygel/rygel-acl.vala:147
 msgid "No ACL fallback policy found. Using “deny”"
-msgstr "Nav atrasta ACL atkāpšanās politika. Izmanto “deny”"
+msgstr "Nav atrasta ACL rezerves politika. Izmanto „deny”"
 
-#: src/ui/rygel-preferences-dialog.vala:109
+#: src/ui/rygel-preferences-dialog.vala:101
 #, c-format
 msgid "Failed to create preferences dialog: %s"
-msgstr "Neizdevās izveidot iestatījumu dialogu: %s"
+msgstr "Neizdevās izveidot iestatījumu dialoglodziņu: %s"
 
 #: src/ui/rygel-writable-user-config.vala:119
 #, c-format
 msgid "Failed to save configuration data to file “%s”: %s"
-msgstr "Neizdevās saglabāt konfigurācijas datus datnē “%s” — %s"
+msgstr "Neizdevās saglabāt konfigurācijas datus datnē „%s” — %s"
 
 #: src/ui/rygel-writable-user-config.vala:214
 #, c-format
 msgid "Failed to start Rygel service: %s"
-msgstr "Neizdevās palaist Rygel servisu: %s"
+msgstr "Neizdevās palaist Rygel pakalpojumu: %s"
 
 #: src/ui/rygel-writable-user-config.vala:216
 #, c-format
 msgid "Failed to stop Rygel service: %s"
-msgstr "Neizdevās apturēt Rygel servisu: %s"
-
-#~ msgid "Replace currently running instance of Rygel"
-#~ msgstr "Aizstāt pašlaik palaisto Rygel instanci"
-
-#~ msgid "Shutting down remote Rygel instance\n"
-#~ msgstr "Izslēdz attālināto Rygel instanci\n"
-
-#, c-format
-#~ msgid "Failed to shut down other Rygel instance: %s"
-#~ msgstr "Neizdevās izslēgt citu Rygel instanci — %s"
-
-#~ msgid "Another instance of Rygel is already running. Not starting."
-#~ msgstr "Jau ir palaista cita Rygel instance. Nestartē."
-
-#~ msgid "rygel"
-#~ msgstr "rygel"
-
-#~ msgid "'ObjectID' argument missing."
-#~ msgstr "Trūkst “ObjectID” parametra."
-
-#~ msgid "column"
-#~ msgstr "kolonna"
-
-#~ msgid "Failed to probe protocol for URI %s. Assuming '%s'"
-#~ msgstr "Neizdevās zondēt URI %s protokolu. Pieņem “%s”"
-
-#~ msgid "Can't process non-file URI %s"
-#~ msgstr "Nevar apstrādāt ne-datņu URI %s"
-
-#~ msgid "Failed to start metadata discoverer: %s"
-#~ msgstr "Neizdevās palaist metadatu atklājēju — %s"
+msgstr "Neizdevās apturēt Rygel pakalpojumu: %s"
